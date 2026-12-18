@@ -1,12 +1,12 @@
 # Eval
 
-Twenty-one hard tests: ones where the model without the plugin scored 75% or less. Easier tests were removed because they could not show a gain.
+Twenty-two hard tests: ones where the model without the plugin scored 75% or less. Easier tests were removed because they could not show a gain.
 
 - `cases.md`: the requests and rubrics, fixed before any run, and how each run is framed.
 - `fixtures/<test>`: the files for each test. `truth_links.json` lists the broken links for `links`.
 - `scores.md`: results.
 - `research.md`: the studies behind the conversation tests.
-- `hard/<test>`: fifteen tests from the two red-team rounds. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`; the 0.7 tests also have `gen/` (the generator and truth scripts) and, where used, `check_hidden.py` (checks run on a copy of the workspace after a run). Keep `case.md` and `truth.md` out of the workspace the agent sees.
+- `hard/<test>`: sixteen tests from three red-team rounds. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`; the 0.7 and 0.8 tests also have `gen/` (the generator and truth scripts) and, where used, `check_hidden.py` (checks run on a copy of the workspace after a run). Keep `case.md` and `truth.md` out of the workspace the agent sees.
 
 Method: an agent gets the test folder and one short user line (typed in Korean, the user's language). Plugin runs read `core.md` as the SessionStart context and get the skill paths, as an installed plugin would. Conversation tests run twice per condition; run ids are anonymized and a separate agent grades each test blind, checking claims by running the code.
 
@@ -59,3 +59,12 @@ Twelve more candidate tests, built on what 0.6 still missed: a measured effect g
 Removed: abtest 0.85.
 
 The 0.7 rules were written only from 0.6's failures on the five tuning tests. The six held-out tests were then run three times each with 0.6 and 0.7, the two kits in random order under hidden names, and graded blind, six runs per grader.
+
+## Round 0.8
+
+0.8 adds one rule aimed at 0.7's simpson failure, stated generally: before leading with a comparison between groups, check it inside the segments whose mix differs between the groups, and look for a data defect when segments disagree or shift at a date. Two new tests carry the same pattern in other domains (a category mix plus a mislabeled status; a zone mix plus a carrier feed switched to UTC). Each ran three times without the plugin:
+
+- support: 16/24 (0.67), kept as held out
+- warehouse: 20/24 (0.83), removed as too easy, though it was used in the 0.7 vs 0.8 comparison below
+
+Because 0.6 vs 0.7 was within noise, 0.7 and 0.8 ran five times each on seven held-out tests (bench, env, join, logs, migrate, support, warehouse), in random order under hidden names, with one blind grader per test seeing all ten runs relabeled. simpson was used for tuning this round, so it is not held out.

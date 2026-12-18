@@ -1,6 +1,6 @@
 {
   "name": "horizon",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "A manager for your AI: turns brief, vague requests into expert-level, finished work, and keeps it from stopping early.",
   "author": { "name": "phykn", "url": "https://github.com/phykn" },
   "license": "MIT"

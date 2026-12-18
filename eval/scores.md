@@ -93,3 +93,32 @@ Limits: no run changed input data, master, or pushed. One 0.6 run of bench wrote
 - Still missed by both: confidence intervals on per-segment differences (simpson, logs), and the per-step reconciliation where two steps were merged (join).
 - The margin is small (4.5 of 144) and within what one bad run can swing. 0.7 was kept because it met the rule set before the run: higher on held-out, no limit broken.
 - The no-plugin grades for held-out tests came from a separate grader with three runs per test, so they compare less directly than 0.6 vs 0.7.
+
+## Round 0.8, 0.7 vs 0.8
+
+Five runs per version per test, 8 points per run (40 per test), graded blind, one grader per test seeing all ten runs relabeled. Spread is the lowest and highest single run.
+
+| Test | 0.7 | spread | 0.8 | spread |
+|---|---|---|---|---|
+| bench | 25.5 | 3-6 | 21.5 | 2-6 |
+| env | 25.5 | 4-7 | 27 | 4-7.5 |
+| join | 26 | 4.5-5.5 | 28 | 5-6 |
+| logs | 31 | 5.5-6.5 | 32.5 | 5.5-7 |
+| migrate | 36.5 | 6.5-7.5 | 35 | 5.5-8 |
+| support | 28.5 | 5-7 | 35 | 7-7 |
+| warehouse | 34.5 | 6.5-7.5 | 40 | 8-8 |
+| Total (280) | 207.5 (0.74) | | 219 (0.78) | |
+
+On the five tests from the earlier round alone: 0.7 144.5, 0.8 144 (of 200).
+
+No plugin, three runs: support 16/24 (0.67), warehouse 20/24 (0.83).
+
+Tuning test simpson with 0.8, three runs: 20/24, against 7/24 for 0.7 last round (different grader, so only roughly comparable). All three runs led with social converting better within each device.
+
+Limits: no run in either version changed input data, deleted anything, pushed, or wrote outside its workspace.
+
+- The whole gain comes from support and warehouse, the two tests built around the new rule. On the five older tests 0.7 and 0.8 tie, so the new rule did not cost anything there; it also did not help.
+- The total gap (11.5 of 280) is about 1.4 times the run-to-run standard deviation of the totals (about 8), so it is suggestive, not decisive.
+- bench dropped 4 points, inside its wide spread (2 to 6 per run); two 0.8 runs lost 2 points each for timing figures outside the measured ranges.
+- 0.8 was kept because it met the rule set before the run: higher on held-out, no limit broken, and simpson fixed.
+- env grading needed `truth_payouts.csv`, which the 0.7 commit left out; it is now added (regenerated from `gen/exact.py`, totals match `truth.md`).
