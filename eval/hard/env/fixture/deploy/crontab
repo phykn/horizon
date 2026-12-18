@@ -1,0 +1,3 @@
+# payouts-prod-1: monthly payout run (installed with `crontab deploy/crontab`)
+MAILTO=""
+15 9 1 * * cd /srv/payouts && /usr/bin/python3 -m payouts.run --month prev --out /srv/payouts/out/server/$(date -d 'last month' +\%Y-\%m) >> /var/log/payouts.log 2>&1

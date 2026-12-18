@@ -1,0 +1,7 @@
+# collector host settings
+host: collector-01.internal
+region: us-west
+timezone: America/Los_Angeles
+export:
+  partition_by: receipt_date_utc
+  path: /exports/events_{date}.csv.gz

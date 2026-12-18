@@ -1,0 +1,45 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+H202602-0025,2026-02-01,Westmoor Campus Dining,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0030,2026-02-01,Millbrook Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,refunded
+H202602-0008,2026-02-04,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0009,2026-02-04,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0012,2026-02-04,Hollow Creek Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202602-0026,2026-02-04,Southgate Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202602-0031,2026-02-04,Northfield Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0035,2026-02-05,Harbourside Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0001,2026-02-06,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202602-0014,2026-02-06,Ironbridge Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0032,2026-02-06,Northfield Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0005,2026-02-07,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0010,2026-02-07,Épicerie Fine Dupré,PL-BEV-01,Pallet - Beverage,1,612.50,0,refunded
+H202602-0004,2026-02-08,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0022,2026-02-08,Eastport Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0044,2026-02-08,Lakeside Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0003,2026-02-09,Großhandel Weiß,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202602-0011,2026-02-09,Whitecliff Campus Dining,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,2.5,paid
+H202602-0018,2026-02-09,Oakridge Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0020,2026-02-09,Prairie Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0015,2026-02-10,Highgate Catering Supply,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0002,2026-02-11,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0036,2026-02-11,Crossroads Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202602-0007,2026-02-12,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0013,2026-02-12,Ironbridge Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0023,2026-02-15,Westmoor Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202602-0029,2026-02-16,Ironbridge Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202602-0024,2026-02-18,Westmoor Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0028,2026-02-18,Ironbridge Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0017,2026-02-19,Highgate Catering Supply,PL-STD-MIX,Pallet - Standard Mix,2,480.00,2.5,paid
+H202602-0006,2026-02-20,Épicerie Fine Dupré,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,2.5,paid
+H202602-0016,2026-02-20,Highgate Catering Supply,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202602-0033,2026-02-21,Harbourside Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202602-0042,2026-02-21,Lakeside Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202602-0019,2026-02-22,Prairie Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0037,2026-02-22,Hollow Creek Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0027,2026-02-23,Southgate Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0043,2026-02-23,Lakeside Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202602-0040,2026-02-24,Westmoor Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0021,2026-02-25,Eastport Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202602-0038,2026-02-27,Hollow Creek Foodservice,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202602-0041,2026-02-27,Westmoor Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202602-0034,2026-02-28,Fairhaven Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202602-0039,2026-02-28,Westmoor Vending Ltd,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid

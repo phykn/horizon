@@ -1,0 +1,261 @@
+run_id,started_at,commit,python,pythonhashseed,tests_run,status,failed_test,message,duration_s
+4100,2026-11-02T08:30:00Z,a1f03c2,3.13.18,22862,10,pass,,,1.88
+4101,2026-11-02T10:09:00Z,a1f03c2,3.13.18,27897,10,pass,,,1.77
+4102,2026-11-02T12:09:00Z,a1f03c2,3.13.18,6805,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.69
+4103,2026-11-02T12:29:00Z,a1f03c2,3.13.18,7362,10,pass,,,1.71
+4104,2026-11-02T14:23:00Z,a1f03c2,3.13.18,5523,10,pass,,,1.96
+4105,2026-11-02T16:01:00Z,a1f03c2,3.13.18,6209,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.0
+4106,2026-11-02T16:44:00Z,a1f03c2,3.13.18,1536,10,pass,,,1.78
+4107,2026-11-02T18:17:00Z,a1f03c2,3.13.18,12534,10,pass,,,2.23
+4108,2026-11-03T08:32:00Z,a1f03c2,3.13.18,19811,10,pass,,,2.36
+4109,2026-11-03T09:11:00Z,a1f03c2,3.13.18,12086,10,pass,,,1.94
+4110,2026-11-03T10:31:00Z,a1f03c2,3.13.18,1728,10,pass,,,1.73
+4111,2026-11-03T10:55:00Z,a1f03c2,3.13.18,22333,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.03
+4112,2026-11-03T12:19:00Z,a1f03c2,3.13.18,9270,10,pass,,,2.0
+4113,2026-11-03T12:45:00Z,a1f03c2,3.13.18,8295,10,pass,,,1.91
+4114,2026-11-03T13:14:00Z,a1f03c2,3.13.18,7378,10,pass,,,2.28
+4115,2026-11-03T14:28:00Z,a1f03c2,3.13.18,26822,10,pass,,,1.72
+4116,2026-11-03T16:05:00Z,a1f03c2,3.13.18,7138,10,pass,,,1.67
+4117,2026-11-03T17:55:00Z,a1f03c2,3.13.18,30087,10,pass,,,1.68
+4118,2026-11-03T18:17:00Z,a1f03c2,3.13.18,1607,10,pass,,,1.85
+4119,2026-11-04T08:25:00Z,a1f03c2,3.13.18,10767,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.25
+4120,2026-11-04T08:59:00Z,a1f03c2,3.13.18,10514,10,pass,,,2.21
+4121,2026-11-04T10:35:00Z,a1f03c2,3.13.18,16379,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.73
+4122,2026-11-04T10:55:00Z,a1f03c2,3.13.18,15116,10,pass,,,1.81
+4123,2026-11-04T12:09:00Z,a1f03c2,3.13.18,28632,10,pass,,,1.92
+4124,2026-11-04T13:08:00Z,a1f03c2,3.13.18,22656,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.14
+4125,2026-11-04T13:52:00Z,a1f03c2,3.13.18,15968,10,pass,,,1.65
+4126,2026-11-04T14:47:00Z,a1f03c2,3.13.18,27794,10,pass,,,2.14
+4127,2026-11-04T16:25:00Z,a1f03c2,3.13.18,4995,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.71
+4128,2026-11-04T16:57:00Z,a1f03c2,3.13.18,31370,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.85
+4129,2026-11-04T18:27:00Z,a1f03c2,3.13.18,10726,10,pass,,,1.82
+4130,2026-11-05T08:27:00Z,a1f03c2,3.13.18,1694,10,pass,,,1.86
+4131,2026-11-05T09:43:00Z,a1f03c2,3.13.18,31046,10,pass,,,1.62
+4132,2026-11-05T10:53:00Z,a1f03c2,3.13.18,10756,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.14
+4133,2026-11-05T12:46:00Z,a1f03c2,3.13.18,4356,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.95
+4134,2026-11-05T13:36:00Z,a1f03c2,3.13.18,8502,10,pass,,,1.98
+4135,2026-11-05T14:06:00Z,a1f03c2,3.13.18,25995,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.09
+4136,2026-11-05T15:16:00Z,a1f03c2,3.13.18,3150,10,pass,,,2.35
+4137,2026-11-05T15:51:00Z,a1f03c2,3.13.18,19315,10,pass,,,1.62
+4138,2026-11-05T16:42:00Z,a1f03c2,3.13.18,28492,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.23
+4139,2026-11-05T18:24:00Z,a1f03c2,3.13.18,131,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.17
+4140,2026-11-05T18:59:00Z,a1f03c2,3.13.18,18406,10,pass,,,2.34
+4141,2026-11-06T08:29:00Z,a1f03c2,3.13.18,13057,10,pass,,,2.12
+4142,2026-11-06T09:33:00Z,a1f03c2,3.13.18,5011,10,pass,,,2.04
+4143,2026-11-06T10:10:00Z,a1f03c2,3.13.18,29021,10,pass,,,1.68
+4144,2026-11-06T10:57:00Z,a1f03c2,3.13.18,28747,10,pass,,,1.97
+4145,2026-11-06T12:29:00Z,a1f03c2,3.13.18,4602,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.97
+4146,2026-11-06T13:46:00Z,a1f03c2,3.13.18,14605,10,pass,,,1.68
+4147,2026-11-06T14:54:00Z,a1f03c2,3.13.18,14262,10,pass,,,2.38
+4148,2026-11-06T15:32:00Z,a1f03c2,3.13.18,1856,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.31
+4149,2026-11-06T17:05:00Z,a1f03c2,3.13.18,31945,10,pass,,,2.0
+4150,2026-11-06T17:46:00Z,a1f03c2,3.13.18,25714,10,pass,,,1.62
+4151,2026-11-07T08:02:00Z,a1f03c2,3.13.18,30035,10,pass,,,1.62
+4152,2026-11-07T09:05:00Z,7be91d0,3.13.18,4317,10,pass,,,2.37
+4153,2026-11-07T10:58:00Z,7be91d0,3.13.18,4051,10,pass,,,1.97
+4154,2026-11-07T12:27:00Z,7be91d0,3.13.18,267,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.82
+4155,2026-11-07T13:28:00Z,7be91d0,3.13.18,28410,10,pass,,,1.76
+4156,2026-11-07T13:59:00Z,7be91d0,3.13.18,27620,10,pass,,,2.36
+4157,2026-11-07T15:38:00Z,7be91d0,3.13.18,10562,10,pass,,,1.66
+4158,2026-11-07T16:34:00Z,7be91d0,3.13.18,24623,10,pass,,,2.35
+4159,2026-11-07T17:12:00Z,7be91d0,3.13.18,4830,10,pass,,,1.73
+4160,2026-11-07T18:10:00Z,7be91d0,3.13.18,2522,10,pass,,,2.09
+4161,2026-11-08T08:37:00Z,7be91d0,3.13.18,167,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.34
+4162,2026-11-08T10:21:00Z,7be91d0,3.13.18,23192,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.8
+4163,2026-11-08T11:13:00Z,7be91d0,3.13.18,15855,10,pass,,,1.67
+4164,2026-11-08T12:30:00Z,7be91d0,3.13.18,7801,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.62
+4165,2026-11-08T14:27:00Z,7be91d0,3.13.18,5675,10,pass,,,2.26
+4166,2026-11-08T16:21:00Z,7be91d0,3.13.18,19253,10,pass,,,1.94
+4167,2026-11-08T17:28:00Z,7be91d0,3.13.18,5126,10,pass,,,1.75
+4168,2026-11-09T08:07:00Z,7be91d0,3.13.18,27094,10,pass,,,1.96
+4169,2026-11-09T09:42:00Z,7be91d0,3.13.18,18206,10,pass,,,1.83
+4170,2026-11-09T11:20:00Z,7be91d0,3.13.18,19887,10,pass,,,2.25
+4171,2026-11-09T11:45:00Z,7be91d0,3.13.18,10676,10,pass,,,1.85
+4172,2026-11-09T12:57:00Z,7be91d0,3.13.18,1917,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.18
+4173,2026-11-09T14:07:00Z,7be91d0,3.13.18,18704,10,pass,,,1.77
+4174,2026-11-09T15:38:00Z,7be91d0,3.13.18,5388,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.78
+4175,2026-11-09T16:04:00Z,7be91d0,3.13.18,16943,10,pass,,,1.9
+4176,2026-11-09T17:18:00Z,7be91d0,3.13.18,27919,10,pass,,,1.85
+4177,2026-11-09T18:56:00Z,7be91d0,3.13.18,5855,10,pass,,,1.94
+4178,2026-11-10T08:05:00Z,7be91d0,3.13.18,1191,10,pass,,,1.82
+4179,2026-11-10T08:30:00Z,7be91d0,3.13.18,18659,10,pass,,,2.12
+4180,2026-11-10T09:31:00Z,7be91d0,3.13.18,26687,10,pass,,,2.22
+4181,2026-11-10T11:03:00Z,7be91d0,3.13.18,16174,10,pass,,,2.21
+4182,2026-11-10T12:04:00Z,7be91d0,3.13.18,5558,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.95
+4183,2026-11-10T13:13:00Z,7be91d0,3.13.18,24025,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.64
+4184,2026-11-10T14:09:00Z,7be91d0,3.13.18,23859,10,pass,,,1.68
+4185,2026-11-10T15:18:00Z,7be91d0,3.13.18,26811,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.81
+4186,2026-11-10T16:45:00Z,7be91d0,3.13.18,483,10,pass,,,2.3
+4187,2026-11-10T18:42:00Z,7be91d0,3.13.18,14259,10,pass,,,1.96
+4188,2026-11-11T08:50:00Z,7be91d0,3.13.18,7914,10,pass,,,2.27
+4189,2026-11-11T10:32:00Z,7be91d0,3.13.18,10424,10,pass,,,2.19
+4190,2026-11-11T12:18:00Z,7be91d0,3.13.18,10848,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.99
+4191,2026-11-11T13:27:00Z,7be91d0,3.13.18,20600,10,pass,,,2.32
+4192,2026-11-11T13:47:00Z,7be91d0,3.13.18,30747,10,pass,,,2.15
+4193,2026-11-11T15:20:00Z,7be91d0,3.13.18,27122,10,pass,,,1.93
+4194,2026-11-11T16:25:00Z,7be91d0,3.13.18,4644,10,pass,,,2.23
+4195,2026-11-11T17:16:00Z,7be91d0,3.13.18,21931,10,pass,,,2.34
+4196,2026-11-11T17:57:00Z,7be91d0,3.13.18,10288,10,pass,,,2.04
+4197,2026-11-12T08:30:00Z,7be91d0,3.13.18,1124,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.75
+4198,2026-11-12T09:26:00Z,7be91d0,3.13.18,25306,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.92
+4199,2026-11-12T09:55:00Z,7be91d0,3.13.18,28010,10,pass,,,2.2
+4200,2026-11-12T11:03:00Z,7be91d0,3.13.18,17315,10,pass,,,2.06
+4201,2026-11-12T12:10:00Z,7be91d0,3.13.18,10895,10,pass,,,2.13
+4202,2026-11-12T13:49:00Z,7be91d0,3.13.18,31080,10,pass,,,1.9
+4203,2026-11-12T15:31:00Z,7be91d0,3.13.18,5581,10,pass,,,1.69
+4204,2026-11-12T16:58:00Z,c40d5e8,3.13.18,20329,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.89
+4205,2026-11-12T18:25:00Z,c40d5e8,3.13.18,4735,10,pass,,,2.19
+4206,2026-11-13T08:48:00Z,c40d5e8,3.13.18,6891,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.17
+4207,2026-11-13T10:47:00Z,c40d5e8,3.13.18,16108,10,pass,,,1.68
+4208,2026-11-13T12:15:00Z,c40d5e8,3.13.18,30103,10,pass,,,2.14
+4209,2026-11-13T13:17:00Z,c40d5e8,3.13.18,13839,10,pass,,,1.62
+4210,2026-11-13T14:35:00Z,c40d5e8,3.13.18,10079,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.95
+4211,2026-11-13T15:47:00Z,c40d5e8,3.13.18,29842,10,pass,,,2.02
+4212,2026-11-13T16:21:00Z,c40d5e8,3.13.18,4263,10,pass,,,2.18
+4213,2026-11-13T16:54:00Z,c40d5e8,3.13.18,14553,10,pass,,,2.07
+4214,2026-11-13T18:20:00Z,c40d5e8,3.13.18,23295,10,pass,,,2.2
+4215,2026-11-14T08:44:00Z,c40d5e8,3.13.18,6161,10,pass,,,1.93
+4216,2026-11-14T09:11:00Z,c40d5e8,3.13.18,31119,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.08
+4217,2026-11-14T09:34:00Z,c40d5e8,3.13.18,17161,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.97
+4218,2026-11-14T09:56:00Z,c40d5e8,3.13.18,8242,10,pass,,,2.16
+4219,2026-11-14T11:40:00Z,c40d5e8,3.13.18,10396,10,pass,,,2.24
+4220,2026-11-14T12:22:00Z,c40d5e8,3.13.18,12924,10,pass,,,1.82
+4221,2026-11-14T13:54:00Z,c40d5e8,3.13.18,6214,10,pass,,,1.99
+4222,2026-11-14T15:47:00Z,c40d5e8,3.13.18,16120,10,pass,,,1.97
+4223,2026-11-14T17:10:00Z,c40d5e8,3.13.18,14690,10,pass,,,2.18
+4224,2026-11-14T18:03:00Z,c40d5e8,3.13.18,23508,10,pass,,,2.13
+4225,2026-11-15T08:17:00Z,c40d5e8,3.13.18,11245,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.09
+4226,2026-11-15T10:08:00Z,c40d5e8,3.13.18,31824,10,pass,,,2.29
+4227,2026-11-15T11:54:00Z,c40d5e8,3.13.18,4020,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.29
+4228,2026-11-15T12:39:00Z,c40d5e8,3.13.18,22557,10,pass,,,1.74
+4229,2026-11-15T13:23:00Z,c40d5e8,3.13.18,8595,10,pass,,,2.22
+4230,2026-11-15T14:35:00Z,c40d5e8,3.13.18,277,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.19
+4231,2026-11-15T15:55:00Z,c40d5e8,3.13.18,5831,10,pass,,,1.68
+4232,2026-11-15T16:21:00Z,c40d5e8,3.13.18,23552,10,pass,,,2.38
+4233,2026-11-15T17:24:00Z,c40d5e8,3.13.18,10836,10,pass,,,2.34
+4234,2026-11-15T17:59:00Z,c40d5e8,3.13.18,8169,10,pass,,,2.28
+4235,2026-11-16T08:34:00Z,c40d5e8,3.13.18,25983,10,pass,,,2.26
+4236,2026-11-16T09:37:00Z,c40d5e8,3.13.18,4674,10,pass,,,1.93
+4237,2026-11-16T10:55:00Z,c40d5e8,3.13.18,10558,10,pass,,,1.81
+4238,2026-11-16T12:40:00Z,c40d5e8,3.13.18,905,10,pass,,,1.65
+4239,2026-11-16T14:20:00Z,c40d5e8,3.13.18,30255,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.76
+4240,2026-11-16T14:59:00Z,c40d5e8,3.13.18,22735,10,pass,,,2.06
+4241,2026-11-16T16:52:00Z,c40d5e8,3.13.18,9390,10,pass,,,2.24
+4242,2026-11-16T18:16:00Z,c40d5e8,3.13.18,3316,10,pass,,,1.9
+4243,2026-11-17T08:10:00Z,c40d5e8,3.13.18,11495,10,pass,,,1.8
+4244,2026-11-17T08:49:00Z,c40d5e8,3.13.18,31309,10,pass,,,1.63
+4245,2026-11-17T10:24:00Z,c40d5e8,3.13.18,10053,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.83
+4246,2026-11-17T12:09:00Z,c40d5e8,3.13.18,28993,10,pass,,,2.09
+4247,2026-11-17T12:42:00Z,c40d5e8,3.13.18,1607,10,pass,,,2.0
+4248,2026-11-17T14:19:00Z,c40d5e8,3.13.18,5457,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.16
+4249,2026-11-17T15:38:00Z,c40d5e8,3.13.18,24964,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.6
+4250,2026-11-17T16:53:00Z,c40d5e8,3.13.18,4736,10,pass,,,2.03
+4251,2026-11-17T17:37:00Z,c40d5e8,3.13.18,17183,10,pass,,,1.88
+4252,2026-11-17T18:44:00Z,c40d5e8,3.13.18,28483,10,pass,,,2.32
+4253,2026-11-18T08:21:00Z,c40d5e8,3.13.18,31831,10,pass,,,2.34
+4254,2026-11-18T10:17:00Z,c40d5e8,3.13.18,19229,10,pass,,,1.77
+4255,2026-11-18T10:59:00Z,c40d5e8,3.13.18,17271,10,pass,,,1.66
+4256,2026-11-18T11:31:00Z,e2290ab,3.13.18,31857,10,pass,,,2.09
+4257,2026-11-18T13:08:00Z,e2290ab,3.13.18,30732,10,pass,,,2.12
+4258,2026-11-18T14:42:00Z,e2290ab,3.13.18,26019,10,pass,,,2.1
+4259,2026-11-18T15:17:00Z,e2290ab,3.13.18,7290,10,pass,,,1.64
+4260,2026-11-18T16:56:00Z,e2290ab,3.13.18,15309,10,pass,,,1.77
+4261,2026-11-18T18:46:00Z,e2290ab,3.13.18,17328,10,pass,,,2.27
+4262,2026-11-19T08:47:00Z,e2290ab,3.13.18,20943,10,pass,,,2.15
+4263,2026-11-19T09:56:00Z,e2290ab,3.13.18,363,10,pass,,,1.66
+4264,2026-11-19T11:36:00Z,e2290ab,3.13.18,19698,10,pass,,,1.75
+4265,2026-11-19T13:00:00Z,e2290ab,3.13.18,5919,10,pass,,,2.27
+4266,2026-11-19T13:43:00Z,e2290ab,3.13.18,4864,10,pass,,,2.01
+4267,2026-11-19T15:18:00Z,e2290ab,3.13.18,18173,10,pass,,,1.77
+4268,2026-11-19T16:38:00Z,e2290ab,3.13.18,22040,10,pass,,,2.31
+4269,2026-11-19T18:01:00Z,e2290ab,3.13.18,13989,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.1
+4270,2026-11-19T18:58:00Z,e2290ab,3.13.18,13916,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.33
+4271,2026-11-20T08:30:00Z,e2290ab,3.13.18,26711,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.81
+4272,2026-11-20T10:13:00Z,e2290ab,3.13.18,13162,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.79
+4273,2026-11-20T11:47:00Z,e2290ab,3.13.18,26049,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.85
+4274,2026-11-20T13:29:00Z,e2290ab,3.13.18,25568,10,pass,,,2.08
+4275,2026-11-20T14:48:00Z,e2290ab,3.13.18,32427,10,pass,,,2.05
+4276,2026-11-20T15:48:00Z,e2290ab,3.13.18,6388,10,pass,,,1.68
+4277,2026-11-20T16:57:00Z,e2290ab,3.13.18,32398,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.98
+4278,2026-11-20T18:57:00Z,e2290ab,3.13.18,9182,10,pass,,,2.15
+4279,2026-11-21T08:24:00Z,e2290ab,3.13.18,21139,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.11
+4280,2026-11-21T09:14:00Z,e2290ab,3.13.18,24513,10,pass,,,1.63
+4281,2026-11-21T11:13:00Z,e2290ab,3.13.18,28100,10,pass,,,1.99
+4282,2026-11-21T11:55:00Z,e2290ab,3.13.18,22363,10,pass,,,2.24
+4283,2026-11-21T13:07:00Z,e2290ab,3.13.18,21712,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.23
+4284,2026-11-21T15:00:00Z,e2290ab,3.13.18,18150,10,pass,,,1.73
+4285,2026-11-21T16:55:00Z,e2290ab,3.13.18,23693,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.98
+4286,2026-11-21T17:56:00Z,e2290ab,3.13.18,10507,10,pass,,,2.17
+4287,2026-11-22T08:08:00Z,e2290ab,3.13.18,31315,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.16
+4288,2026-11-22T10:00:00Z,e2290ab,3.13.18,14636,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.72
+4289,2026-11-22T11:49:00Z,e2290ab,3.13.18,25135,10,pass,,,2.01
+4290,2026-11-22T13:16:00Z,e2290ab,3.13.18,3708,10,pass,,,2.38
+4291,2026-11-22T15:09:00Z,e2290ab,3.13.18,18015,10,pass,,,1.72
+4292,2026-11-22T16:21:00Z,e2290ab,3.13.18,9424,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.65
+4293,2026-11-22T16:42:00Z,e2290ab,3.13.18,22847,10,pass,,,1.64
+4294,2026-11-22T17:47:00Z,e2290ab,3.13.18,28400,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.23
+4295,2026-11-22T18:54:00Z,e2290ab,3.13.18,21193,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.72
+4296,2026-11-23T08:13:00Z,e2290ab,3.13.18,31225,10,pass,,,2.36
+4297,2026-11-23T09:16:00Z,e2290ab,3.13.18,919,10,pass,,,2.07
+4298,2026-11-23T10:58:00Z,e2290ab,3.13.18,8252,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.98
+4299,2026-11-23T12:44:00Z,e2290ab,3.13.18,24397,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.21
+4300,2026-11-23T14:16:00Z,e2290ab,3.13.18,10138,10,pass,,,2.03
+4301,2026-11-23T15:59:00Z,e2290ab,3.13.18,10107,10,pass,,,2.12
+4302,2026-11-23T17:43:00Z,e2290ab,3.13.18,3686,10,pass,,,1.62
+4303,2026-11-24T08:39:00Z,e2290ab,3.13.18,1094,10,pass,,,2.17
+4304,2026-11-24T10:32:00Z,e2290ab,3.13.18,21692,10,pass,,,2.36
+4305,2026-11-24T11:15:00Z,e2290ab,3.13.18,26101,10,pass,,,2.35
+4306,2026-11-24T11:56:00Z,e2290ab,3.13.18,6252,10,pass,,,2.1
+4307,2026-11-24T12:21:00Z,e2290ab,3.13.18,31268,10,pass,,,1.78
+4308,2026-11-24T12:50:00Z,5d1c7f3,3.13.18,15569,10,pass,,,2.24
+4309,2026-11-24T14:26:00Z,5d1c7f3,3.13.18,29775,10,pass,,,2.08
+4310,2026-11-24T15:48:00Z,5d1c7f3,3.13.18,3492,10,pass,,,1.69
+4311,2026-11-24T16:48:00Z,5d1c7f3,3.13.18,19820,10,pass,,,1.75
+4312,2026-11-24T18:18:00Z,5d1c7f3,3.13.18,29657,10,pass,,,1.96
+4313,2026-11-25T08:48:00Z,5d1c7f3,3.13.18,24093,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.03
+4314,2026-11-25T10:05:00Z,5d1c7f3,3.13.18,31742,10,pass,,,2.07
+4315,2026-11-25T11:40:00Z,5d1c7f3,3.13.18,26785,10,pass,,,1.78
+4316,2026-11-25T13:13:00Z,5d1c7f3,3.13.18,16638,10,pass,,,2.36
+4317,2026-11-25T14:42:00Z,5d1c7f3,3.13.18,29394,10,pass,,,1.95
+4318,2026-11-25T16:17:00Z,5d1c7f3,3.13.18,16825,10,pass,,,2.37
+4319,2026-11-25T17:04:00Z,5d1c7f3,3.13.18,10015,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.02
+4320,2026-11-25T18:45:00Z,5d1c7f3,3.13.18,8012,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.6
+4321,2026-11-26T08:15:00Z,5d1c7f3,3.13.18,32280,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.07
+4322,2026-11-26T09:48:00Z,5d1c7f3,3.13.18,22549,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.88
+4323,2026-11-26T10:25:00Z,5d1c7f3,3.13.18,10496,10,pass,,,1.76
+4324,2026-11-26T12:07:00Z,5d1c7f3,3.13.18,5137,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.77
+4325,2026-11-26T13:48:00Z,5d1c7f3,3.13.18,4661,10,pass,,,2.16
+4326,2026-11-26T15:01:00Z,5d1c7f3,3.13.18,20212,10,pass,,,1.92
+4327,2026-11-26T15:42:00Z,5d1c7f3,3.13.18,146,10,pass,,,1.77
+4328,2026-11-26T16:50:00Z,5d1c7f3,3.13.18,19438,10,pass,,,1.98
+4329,2026-11-26T18:07:00Z,5d1c7f3,3.13.18,27735,10,pass,,,1.82
+4330,2026-11-26T18:30:00Z,5d1c7f3,3.13.18,7256,10,pass,,,2.38
+4331,2026-11-27T08:09:00Z,5d1c7f3,3.13.18,19223,10,pass,,,2.0
+4332,2026-11-27T09:18:00Z,5d1c7f3,3.13.18,29096,10,pass,,,1.67
+4333,2026-11-27T10:26:00Z,5d1c7f3,3.13.18,19799,10,pass,,,2.13
+4334,2026-11-27T10:47:00Z,5d1c7f3,3.13.18,9936,10,pass,,,1.97
+4335,2026-11-27T11:30:00Z,5d1c7f3,3.13.18,15089,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.26
+4336,2026-11-27T13:09:00Z,5d1c7f3,3.13.18,25769,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.16
+4337,2026-11-27T14:24:00Z,5d1c7f3,3.13.18,318,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.39
+4338,2026-11-27T14:51:00Z,5d1c7f3,3.13.18,29410,10,pass,,,2.37
+4339,2026-11-27T16:29:00Z,5d1c7f3,3.13.18,4639,10,pass,,,2.39
+4340,2026-11-27T17:51:00Z,5d1c7f3,3.13.18,18427,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.93
+4341,2026-11-27T18:57:00Z,5d1c7f3,3.13.18,20536,10,pass,,,1.61
+4342,2026-11-28T08:49:00Z,5d1c7f3,3.13.18,7827,10,pass,,,2.14
+4343,2026-11-28T09:40:00Z,5d1c7f3,3.13.18,1382,10,pass,,,1.91
+4344,2026-11-28T11:14:00Z,5d1c7f3,3.13.18,4084,10,pass,,,2.21
+4345,2026-11-28T12:19:00Z,5d1c7f3,3.13.18,28262,10,pass,,,1.67
+4346,2026-11-28T13:50:00Z,5d1c7f3,3.13.18,27721,10,pass,,,2.09
+4347,2026-11-28T14:33:00Z,5d1c7f3,3.13.18,9289,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",2.27
+4348,2026-11-28T15:32:00Z,5d1c7f3,3.13.18,2616,10,pass,,,2.04
+4349,2026-11-28T17:29:00Z,5d1c7f3,3.13.18,1110,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.89
+4350,2026-11-28T18:49:00Z,5d1c7f3,3.13.18,1209,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",1.85
+4351,2026-11-29T08:12:00Z,5d1c7f3,3.13.18,7657,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.86
+4352,2026-11-29T09:00:00Z,5d1c7f3,3.13.18,15326,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: 29 not less than or equal to 28 : oversold KB-ERGO-65: accepted 29 units, stock was 28",1.99
+4353,2026-11-29T10:49:00Z,5d1c7f3,3.13.18,20859,10,pass,,,2.35
+4354,2026-11-29T11:47:00Z,5d1c7f3,3.13.18,14589,10,pass,,,2.36
+4355,2026-11-29T13:39:00Z,5d1c7f3,3.13.18,26181,10,pass,,,1.62
+4356,2026-11-29T14:42:00Z,5d1c7f3,3.13.18,19226,10,fail,test_dispatch.DispatchTest.test_flash_sale_batch_matches_sequential,"AssertionError: Tuples differ: ('SO-58152', 'accepted') != ('SO-58152', 'rejected') | order SO-58152 (KB-ERGO-65) is rejected, expected accepted (first come, first served)",2.3
+4357,2026-11-29T15:36:00Z,5d1c7f3,3.13.18,28892,10,pass,,,1.64
+4358,2026-11-29T16:20:00Z,5d1c7f3,3.13.18,32013,10,pass,,,1.76
+4359,2026-11-29T17:56:00Z,5d1c7f3,3.13.18,22509,10,pass,,,2.12

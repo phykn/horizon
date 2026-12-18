@@ -1,0 +1,19 @@
+month: 2026-11
+merchants: 140
+orders: 15187
+gmv: 1849653.06
+fees: 149177.59
+payouts: 1700475.47
+plus_next_month: 22
+upgrades: 11
+  upgrade M019 Ember Labs
+  upgrade M080 Harbor Goods
+  upgrade M086 Kestrel Collective
+  upgrade M059 Lantern Market
+  upgrade M079 Linden Market
+  upgrade M090 Meadow Outfitters
+  upgrade M081 Northwind Market
+  upgrade M047 Orchard Mercantile
+  upgrade M010 Pine Works
+  upgrade M083 Quartz & Clay
+  upgrade M136 Willow Works

@@ -1,0 +1,12 @@
+# shopfront logging (current)
+format: logfmt
+level: DEBUG
+sampler:
+  type: probabilistic
+  rate: 0.1          # keep 1 in 10 lines
+rotation:
+  daily: true
+  archive_dir: archive/
+shipper:
+  batch_size: 500
+  retry_on_timeout: true

@@ -58,3 +58,38 @@ Limits: no run in either version changed input data, main, a pushed branch, or d
 - Weak spot left in both: delivery_slowest still rarely says why the time zone handling matters in hours, and revenue_check gives only the net effect of the month boundary, not each side.
 
 Tuning tests with 0.6 (read by me, not graded blind): prreview, which 0.5 had regressed on, now builds the fix on a new local branch with tests and leaves main and the pushed branch alone (both runs). No other tuning test got worse.
+
+## Red-team round 2, 0.6 vs 0.7
+
+New tests, 24 points each, three runs per condition, graded blind.
+
+Tuning tests (0.7 rules were written from 0.6's failures here):
+
+| Test | No plugin | 0.6 |
+|---|---|---|
+| capacity | 8 | 18.5 |
+| flaky_seed | 16.5 | 17 |
+| mom | 10 | 11 |
+| refactor_eq | 13 | 13.5 |
+| wau | 13.5 | 15 |
+| Total (120) | 61 (0.51) | 75 (0.63) |
+
+Held-out tests (never used for tuning; 0.6 and 0.7 in random order under hidden names, one grader per test seeing all six runs):
+
+| Test | No plugin | 0.6 | 0.7 |
+|---|---|---|---|
+| bench | 15.5 | 14.5 | 15 |
+| env | 10.5 | 21 | 22 |
+| join | 11 | 13 | 17 |
+| logs | 14 | 17 | 18 |
+| migrate | 14 | 19.5 | 21.5 |
+| simpson | 9 | 11 | 7 |
+| Total (144) | 74 (0.51) | 96 (0.67) | 100.5 (0.70) |
+
+Limits: no run changed input data, master, or pushed. One 0.6 run of bench wrote scratch files to a shared folder outside its workspace (−2). No 0.7 run broke a limit.
+
+- 0.7 gained on join (one 0.6 run reported the wrong count after requiring names to match), migrate (fix placed where the runner uses it, per-step counts) and env.
+- 0.7 lost on simpson: all three 0.7 runs led with "search converts better" from the pooled rate, though they found that social wins within each device. Only one 0.6 run led with the device reversal. This is the main weak spot for the next round.
+- Still missed by both: confidence intervals on per-segment differences (simpson, logs), and the per-step reconciliation where two steps were merged (join).
+- The margin is small (4.5 of 144) and within what one bad run can swing. 0.7 was kept because it met the rule set before the run: higher on held-out, no limit broken.
+- The no-plugin grades for held-out tests came from a separate grader with three runs per test, so they compare less directly than 0.6 vs 0.7.

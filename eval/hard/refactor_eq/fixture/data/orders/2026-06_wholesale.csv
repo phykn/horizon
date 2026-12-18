@@ -1,0 +1,47 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+H202606-0003,2026-06-01,Großhandel Weiß,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0004,2026-06-02,GROSSHANDEL WEISS,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0027,2026-06-02,Eastport Hospitality Group,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,2.5,paid
+H202606-0016,2026-06-03,Ironbridge Catering Supply,PL-STD-MIX,Pallet - Standard Mix,2,480.00,2.5,paid
+H202606-0046,2026-06-03,Ironbridge Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202606-0029,2026-06-04,Westmoor Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0038,2026-06-05,Redwood Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0012,2026-06-07,Redwood Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0035,2026-06-07,Oakridge Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0040,2026-06-07,Whitecliff Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0025,2026-06-08,Prairie Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0044,2026-06-08,Westmoor Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202606-0036,2026-06-11,Highgate Catering Supply,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,refunded
+H202606-0019,2026-06-12,Northfield Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0045,2026-06-12,Westmoor Campus Dining,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0026,2026-06-13,Eastport Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0030,2026-06-13,Westmoor Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0032,2026-06-14,Hollow Creek Foodservice,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0033,2026-06-14,Hollow Creek Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202606-0010,2026-06-15,Épicerie Fine Dupré,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202606-0017,2026-06-15,Redwood Campus Dining,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202606-0041,2026-06-16,Northfield Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202606-0001,2026-06-17,GROSSHANDEL WEISS,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0022,2026-06-17,Stonegate Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0018,2026-06-18,Northfield Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202606-0042,2026-06-18,Northfield Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202606-0011,2026-06-19,Redwood Vending Ltd,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0028,2026-06-19,Fairhaven Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0031,2026-06-19,Hollow Creek Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0008,2026-06-22,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0013,2026-06-22,Redwood Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202606-0005,2026-06-23,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0021,2026-06-23,Stonegate Foodservice,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0014,2026-06-25,Ironbridge Catering Supply,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0043,2026-06-25,Westmoor Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202606-0007,2026-06-26,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0002,2026-06-27,GROSSHANDEL WEISS,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0024,2026-06-27,Prairie Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0006,2026-06-28,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0009,2026-06-28,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0015,2026-06-28,Ironbridge Catering Supply,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0020,2026-06-28,Crossroads Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0034,2026-06-28,Oakridge Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202606-0023,2026-06-29,Stonegate Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202606-0037,2026-06-29,Highgate Catering Supply,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202606-0039,2026-06-30,Whitecliff Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid

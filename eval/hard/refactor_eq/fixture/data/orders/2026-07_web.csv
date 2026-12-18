@@ -1,0 +1,743 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+W202607-00073,2026-07-01,Silver Roasters,CF-ES-500,Espresso Roast 500g,2,16.30,0,paid
+W202607-00073,2026-07-01,Silver Roasters,TE-CH-050,Chamomile Tea 50g,5,4.30,0,paid
+W202607-00123,2026-07-01,Willow Juice Bar,MI-AL-1L,Almond Drink 1L,2,2.90,0,paid
+W202607-00123,2026-07-01,Willow Juice Bar,CF-DC-250,Decaf Beans 250g,2,9.70,0,paid
+W202607-00128,2026-07-01,Tidewater Kitchen,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+W202607-00140,2026-07-01,Juniper Eatery,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00167,2026-07-01,Lantern Market,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00167,2026-07-01,Lantern Market,CF-HB-250,House Blend Beans 250g,1,8.90,0,paid
+W202607-00171,2026-07-01,North Gate Cafe,FI-PA-100,Paper Filters x100,2,3.90,5,paid
+W202607-00171,2026-07-01,North Gate Cafe,CU-LI-12,Cup Lids 12oz x50,8,3.15,5,paid
+W202607-00179,2026-07-01,Corner Canteen,EQ-JU-600,Milk Jug 600ml,2,18.75,0,paid
+W202607-00274,2026-07-01,Meadow Diner,EQ-JU-600,Milk Jug 600ml,3,18.75,0,paid
+W202607-00308,2026-07-01,Thistle Roasters,CF-ES-500,Espresso Roast 500g,4,16.30,0,paid
+W202607-00350,2026-07-01,Saffron Deli,SY-VA-750,Vanilla Syrup 750ml,1,11.10,5,paid
+W202607-00375,2026-07-01,Kettle Eatery,CF-DC-250,Decaf Beans 250g,1,9.70,0,refunded
+W202607-00420,2026-07-01,Tidewater Pantry,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00420,2026-07-01,Tidewater Pantry,BI-AL-200,Almond Biscotti 200g,7,5.30,0,paid
+W202607-00457,2026-07-01,Blue Market,MI-AL-1L,Almond Drink 1L,5,2.90,10,paid
+W202607-00036,2026-07-02,Crêperie Belle-Île,BI-CH-200,Chocolate Cookies 200g,3,4.70,15,refunded
+W202607-00038,2026-07-02,Café Lumière,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00038,2026-07-02,Café Lumière,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00038,2026-07-02,Café Lumière,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00183,2026-07-02,Copper Coffee Bar,CF-HB-1K,House Blend Beans 1kg,2,29.50,5,paid
+W202607-00183,2026-07-02,Copper Coffee Bar,EQ-GR-01,Hand Grinder,1,64.90,5,paid
+W202607-00208,2026-07-02,Tidewater Pantry,CF-HB-250,House Blend Beans 250g,2,8.90,15,paid
+W202607-00264,2026-07-02,Cedar Market,TE-CH-050,Chamomile Tea 50g,7,4.30,0,paid
+W202607-00266,2026-07-02,Elm Street Roasters,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00266,2026-07-02,Elm Street Roasters,CF-ES-500,Espresso Roast 500g,3,16.30,0,paid
+W202607-00318,2026-07-02,Willow Pantry,CU-PA-12,Paper Cups 12oz x50,4,7.45,0,paid
+W202607-00318,2026-07-02,Willow Pantry,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00322,2026-07-02,Cedar Espresso,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00322,2026-07-02,Cedar Espresso,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00322,2026-07-02,Cedar Espresso,CL-DE-500,Descaler 500ml,7,12.50,0,paid
+W202607-00348,2026-07-02,Elm Street Roasters,EQ-TA-58,Tamper 58mm,2,24.00,15,paid
+W202607-00358,2026-07-02,Crêperie Belle-Île,EQ-GR-01,Hand Grinder,4,64.90,0,paid
+W202607-00358,2026-07-02,Crêperie Belle-Île,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00358,2026-07-02,Crêperie Belle-Île,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00359,2026-07-02,Willow Juice Bar,MI-OA-1L,Oat Drink Barista 1L,4,2.70,0,paid
+W202607-00359,2026-07-02,Willow Juice Bar,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00386,2026-07-02,Little Cafe,CF-HB-250,House Blend Beans 250g,2,8.90,12.5,paid
+W202607-00386,2026-07-02,Little Cafe,FI-PA-100,Paper Filters x100,3,3.90,12.5,paid
+W202607-00394,2026-07-02,Bramble Deli,CF-ES-500,Espresso Roast 500g,2,16.30,5,paid
+W202607-00438,2026-07-02,Corner Bistro,FI-PA-100,Paper Filters x100,2,3.90,12.5,paid
+W202607-00438,2026-07-02,Corner Bistro,BI-AL-200,Almond Biscotti 200g,2,5.30,12.5,paid
+W202607-00438,2026-07-02,Corner Bistro,BI-CH-200,Chocolate Cookies 200g,5,4.70,12.5,paid
+W202607-00447,2026-07-02,Willow Pantry,EQ-TA-58,Tamper 58mm,1,24.00,10,paid
+W202607-00447,2026-07-02,Willow Pantry,CF-HB-250,House Blend Beans 250g,4,8.90,10,paid
+W202607-00029,2026-07-03,Brick Lane Bakery,CF-DC-250,Decaf Beans 250g,2,9.70,10,paid
+W202607-00077,2026-07-03,Blue Market,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00094,2026-07-03,North Gate Canteen,SY-CA-750,Caramel Syrup 750ml,6,11.10,0,paid
+W202607-00129,2026-07-03,Silver Bistro,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,10,paid
+W202607-00129,2026-07-03,Silver Bistro,EQ-JU-600,Milk Jug 600ml,8,18.75,10,paid
+W202607-00129,2026-07-03,Silver Bistro,CF-HB-1K,House Blend Beans 1kg,1,29.50,10,paid
+W202607-00131,2026-07-03,Tidewater Pantry,MI-AL-1L,Almond Drink 1L,2,2.90,0,paid
+W202607-00132,2026-07-03,Tidewater Pantry,TE-GR-100,Green Tea Loose 100g,2,6.90,5,paid
+W202607-00154,2026-07-03,Kettle Coffee Bar,CL-DE-500,Descaler 500ml,3,12.50,0,paid
+W202607-00154,2026-07-03,Kettle Coffee Bar,FI-PA-100,Paper Filters x100,3,3.90,0,paid
+W202607-00214,2026-07-03,Cedar Market,TE-CH-050,Chamomile Tea 50g,1,4.30,12.5,paid
+W202607-00277,2026-07-03,Granite Eatery,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00284,2026-07-03,Harbor Bistro,BI-AL-200,Almond Biscotti 200g,3,5.30,10,paid
+W202607-00324,2026-07-03,Pebble Pantry,CL-DE-500,Descaler 500ml,7,12.50,0,paid
+W202607-00353,2026-07-03,North Gate Canteen,FI-PA-100,Paper Filters x100,2,3.90,15,refunded
+W202607-00354,2026-07-03,Juniper Diner,TE-CH-050,Chamomile Tea 50g,5,4.30,0,paid
+W202607-00354,2026-07-03,Juniper Diner,FI-PA-100,Paper Filters x100,3,3.90,0,paid
+W202607-00402,2026-07-03,Foxglove Bistro,FI-PA-100,Paper Filters x100,8,3.90,12.5,paid
+W202607-00402,2026-07-03,Foxglove Bistro,MI-AL-1L,Almond Drink 1L,1,2.90,12.5,paid
+W202607-00040,2026-07-04,Elm Street Juice Bar,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00040,2026-07-04,Elm Street Juice Bar,BI-AL-200,Almond Biscotti 200g,1,5.30,0,paid
+W202607-00040,2026-07-04,Elm Street Juice Bar,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00107,2026-07-04,Hilltop Diner,BI-AL-200,Almond Biscotti 200g,6,5.30,0,paid
+W202607-00107,2026-07-04,Hilltop Diner,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00107,2026-07-04,Hilltop Diner,SY-VA-750,Vanilla Syrup 750ml,4,11.10,0,paid
+W202607-00133,2026-07-04,Blue Coffee Bar,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00133,2026-07-04,Blue Coffee Bar,EQ-JU-600,Milk Jug 600ml,5,18.75,0,paid
+W202607-00133,2026-07-04,Blue Coffee Bar,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00169,2026-07-04,Foxglove Eatery,MI-AL-1L,Almond Drink 1L,3,2.90,0,paid
+W202607-00169,2026-07-04,Foxglove Eatery,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00169,2026-07-04,Foxglove Eatery,BI-CH-200,Chocolate Cookies 200g,1,4.70,0,paid
+W202607-00204,2026-07-04,Blue Bistro,CF-HB-1K,House Blend Beans 1kg,3,29.50,5,paid
+W202607-00257,2026-07-04,Lantern Juice Bar,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00281,2026-07-04,Willow Juice Bar,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00281,2026-07-04,Willow Juice Bar,BI-CH-200,Chocolate Cookies 200g,6,4.70,0,paid
+W202607-00287,2026-07-04,Tèa & Toast,MI-OA-1L,Oat Drink Barista 1L,8,2.70,12.5,paid
+W202607-00310,2026-07-04,Foxglove Coffee Bar,TE-GR-100,Green Tea Loose 100g,1,6.90,0,paid
+W202607-00340,2026-07-04,Blue Market,MI-AL-1L,Almond Drink 1L,4,2.90,0,paid
+W202607-00340,2026-07-04,Blue Market,SY-CA-750,Caramel Syrup 750ml,5,11.10,0,paid
+W202607-00341,2026-07-04,Tidewater Pantry,CU-PA-12,Paper Cups 12oz x50,3,7.45,12.5,paid
+W202607-00341,2026-07-04,Tidewater Pantry,MI-OA-1L,Oat Drink Barista 1L,3,2.70,12.5,paid
+W202607-00377,2026-07-04,Bramble Canteen,BI-CH-200,Chocolate Cookies 200g,1,4.70,0,paid
+W202607-00387,2026-07-04,Thistle Cafe,CU-PA-12,Paper Cups 12oz x50,1,7.45,15,paid
+W202607-00387,2026-07-04,Thistle Cafe,TE-GR-100,Green Tea Loose 100g,3,6.90,15,paid
+W202607-00393,2026-07-04,Tèa & Toast,CF-DC-250,Decaf Beans 250g,2,9.70,5,paid
+W202607-00393,2026-07-04,Tèa & Toast,SY-CA-750,Caramel Syrup 750ml,8,11.10,5,paid
+W202607-00399,2026-07-04,,CF-ES-500,Espresso Roast 500g,3,16.30,5,paid
+W202607-00441,2026-07-04,Tidewater Pantry,EQ-JU-600,Milk Jug 600ml,2,18.75,15,paid
+W202607-00055,2026-07-05,Foxglove Coffee Bar,BI-CH-200,Chocolate Cookies 200g,4,4.70,0,paid
+W202607-00055,2026-07-05,Foxglove Coffee Bar,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00060,2026-07-05,Sunny Cafe,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00060,2026-07-05,Sunny Cafe,CF-HB-250,House Blend Beans 250g,4,8.90,0,paid
+W202607-00060,2026-07-05,Sunny Cafe,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00142,2026-07-05,Amber Canteen,TE-CH-050,Chamomile Tea 50g,3,4.30,10,paid
+W202607-00164,2026-07-05,Granite Juice Bar,CF-HB-1K,House Blend Beans 1kg,2,29.50,15,paid
+W202607-00164,2026-07-05,Granite Juice Bar,EQ-GR-01,Hand Grinder,1,64.90,15,paid
+W202607-00232,2026-07-05,Cedar Market,CF-HB-1K,House Blend Beans 1kg,4,29.50,0,paid
+W202607-00232,2026-07-05,Cedar Market,EQ-GR-01,Hand Grinder,2,64.90,0,paid
+W202607-00232,2026-07-05,Cedar Market,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,0,paid
+W202607-00247,2026-07-05,Cedar Cafe,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00247,2026-07-05,Cedar Cafe,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00247,2026-07-05,Cedar Cafe,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00250,2026-07-05,Sunny Eatery,FI-PA-100,Paper Filters x100,2,3.90,5,paid
+W202607-00250,2026-07-05,Sunny Eatery,TE-GR-100,Green Tea Loose 100g,1,6.90,5,paid
+W202607-00263,2026-07-05,North Gate Canteen,FI-PA-100,Paper Filters x100,1,3.90,5,paid
+W202607-00263,2026-07-05,North Gate Canteen,MI-OA-1L,Oat Drink Barista 1L,1,2.70,5,paid
+W202607-00293,2026-07-05,Blue Market,CF-ES-500,Espresso Roast 500g,2,16.30,10,paid
+W202607-00293,2026-07-05,Blue Market,FI-PA-100,Paper Filters x100,5,3.90,10,paid
+W202607-00293,2026-07-05,Blue Market,EQ-TA-58,Tamper 58mm,3,24.00,10,paid
+W202607-00301,2026-07-05,Thistle Kitchen,MI-AL-1L,Almond Drink 1L,3,2.90,15,paid
+W202607-00390,2026-07-05,Tidewater Pantry,TE-EB-100,Breakfast Tea Loose 100g,6,5.70,12.5,paid
+W202607-00037,2026-07-06,Sunny Eatery,FI-PA-100,Paper Filters x100,1,3.90,5,paid
+W202607-00037,2026-07-06,Sunny Eatery,SY-CA-750,Caramel Syrup 750ml,1,11.10,5,paid
+W202607-00147,2026-07-06,North Gate Canteen,BI-AL-200,Almond Biscotti 200g,7,5.30,0,paid
+W202607-00173,2026-07-06,Golden Diner,TE-CH-050,Chamomile Tea 50g,6,4.30,0,paid
+W202607-00261,2026-07-06,Harbor Bistro,EQ-TA-58,Tamper 58mm,5,24.00,15,paid
+W202607-00276,2026-07-06,Tidewater Pantry,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,0,paid
+W202607-00276,2026-07-06,Tidewater Pantry,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00290,2026-07-06,Blue Bistro,MI-AL-1L,Almond Drink 1L,3,2.90,10,paid
+W202607-00338,2026-07-06,Pebble Deli,CL-DE-500,Descaler 500ml,2,12.50,5,paid
+W202607-00356,2026-07-06,Thistle Cafe,CF-ES-500,Espresso Roast 500g,2,16.30,0,paid
+W202607-00365,2026-07-06,North Gate Canteen,TE-CH-050,Chamomile Tea 50g,2,4.30,12.5,paid
+W202607-00365,2026-07-06,North Gate Canteen,BI-AL-200,Almond Biscotti 200g,3,5.30,12.5,paid
+W202607-00365,2026-07-06,North Gate Canteen,FI-PA-100,Paper Filters x100,2,3.90,12.5,paid
+W202607-00419,2026-07-06,Silver Deli,MI-AL-1L,Almond Drink 1L,3,2.90,5,paid
+W202607-00461,2026-07-06,Old Mill Eatery,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00461,2026-07-06,Old Mill Eatery,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00030,2026-07-07,North Gate Cafe,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,paid
+W202607-00056,2026-07-07,Café Lumière,TE-EB-100,Breakfast Tea Loose 100g,4,5.70,0,paid
+W202607-00080,2026-07-07,North Gate Canteen,CU-PA-12,Paper Cups 12oz x50,1,7.45,15,paid
+W202607-00091,2026-07-07,Pebble Diner,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+W202607-00093,2026-07-07,Harbor Canteen,TE-GR-100,Green Tea Loose 100g,2,6.90,0,refunded
+W202607-00101,2026-07-07,Tidewater Kitchen,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00103,2026-07-07,Granite Kitchen,CU-LI-12,Cup Lids 12oz x50,3,3.15,15,paid
+W202607-00181,2026-07-07,Amber Tea Room,CF-HB-1K,House Blend Beans 1kg,3,29.50,10,paid
+W202607-00181,2026-07-07,Amber Tea Room,TE-EB-100,Breakfast Tea Loose 100g,4,5.70,10,paid
+W202607-00190,2026-07-07,Kettle Eatery,CF-DC-250,Decaf Beans 250g,2,9.70,0,paid
+W202607-00201,2026-07-07,Willow Juice Bar,TE-GR-100,Green Tea Loose 100g,5,6.90,0,paid
+W202607-00201,2026-07-07,Willow Juice Bar,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00230,2026-07-07,Tidewater Cafe,CF-ES-500,Espresso Roast 500g,5,16.30,0,paid
+W202607-00234,2026-07-07,Kettle Eatery,CF-ES-500,Espresso Roast 500g,1,16.30,0,paid
+W202607-00234,2026-07-07,Kettle Eatery,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00298,2026-07-07,North Gate Canteen,BI-CH-200,Chocolate Cookies 200g,2,4.70,5,paid
+W202607-00298,2026-07-07,North Gate Canteen,EQ-JU-600,Milk Jug 600ml,1,18.75,5,paid
+W202607-00381,2026-07-07,Elm Street Roasters,CU-PA-12,Paper Cups 12oz x50,5,7.45,0,paid
+W202607-00413,2026-07-07,Tidewater Pantry,BI-CH-200,Chocolate Cookies 200g,1,4.70,15,paid
+W202607-00433,2026-07-07,Granite Market,EQ-JU-600,Milk Jug 600ml,6,18.75,5,paid
+W202607-00433,2026-07-07,Granite Market,CF-HB-1K,House Blend Beans 1kg,3,29.50,5,paid
+W202607-00007,2026-07-08,Willow Canteen,BI-CH-200,Chocolate Cookies 200g,5,4.70,5,paid
+W202607-00013,2026-07-08,Little Canteen,BI-AL-200,Almond Biscotti 200g,1,5.30,0,refunded
+W202607-00022,2026-07-08,Saffron Kitchen,CF-HB-250,House Blend Beans 250g,8,8.90,0,paid
+W202607-00022,2026-07-08,Saffron Kitchen,EQ-GR-01,Hand Grinder,2,64.90,0,paid
+W202607-00022,2026-07-08,Saffron Kitchen,TE-CH-050,Chamomile Tea 50g,4,4.30,0,paid
+W202607-00041,2026-07-08,Lantern Market,CU-LI-12,Cup Lids 12oz x50,2,3.15,0,paid
+W202607-00092,2026-07-08,Golden Diner,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00110,2026-07-08,Golden Diner,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00110,2026-07-08,Golden Diner,CU-LI-12,Cup Lids 12oz x50,2,3.15,0,paid
+W202607-00144,2026-07-08,North Gate Canteen,EQ-GR-01,Hand Grinder,1,64.90,15,paid
+W202607-00144,2026-07-08,North Gate Canteen,CL-DE-500,Descaler 500ml,4,12.50,15,paid
+W202607-00161,2026-07-08,Hilltop Cafe,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00162,2026-07-08,Cedar Canteen,FI-PA-100,Paper Filters x100,1,3.90,10,paid
+W202607-00162,2026-07-08,Cedar Canteen,CF-DC-250,Decaf Beans 250g,2,9.70,10,paid
+W202607-00222,2026-07-08,Willow Roasters,EQ-JU-600,Milk Jug 600ml,2,18.75,0,paid
+W202607-00244,2026-07-08,Willow Juice Bar,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,paid
+W202607-00256,2026-07-08,Juniper Kitchen,SY-VA-750,Vanilla Syrup 750ml,4,11.10,15,paid
+W202607-00256,2026-07-08,Juniper Kitchen,SY-CA-750,Caramel Syrup 750ml,7,11.10,15,paid
+W202607-00256,2026-07-08,Juniper Kitchen,CF-DC-250,Decaf Beans 250g,2,9.70,15,paid
+W202607-00272,2026-07-08,Crêperie Belle-Île,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00272,2026-07-08,Crêperie Belle-Île,EQ-TA-58,Tamper 58mm,3,24.00,0,paid
+W202607-00313,2026-07-08,Old Mill Canteen,SY-CA-750,Caramel Syrup 750ml,1,11.10,5,paid
+W202607-00351,2026-07-08,Amber Canteen,SY-VA-750,Vanilla Syrup 750ml,5,11.10,12.5,paid
+W202607-00352,2026-07-08,Cedar Deli,CU-LI-12,Cup Lids 12oz x50,3,3.15,0,refunded
+W202607-00391,2026-07-08,Kettle Eatery,CF-HB-1K,House Blend Beans 1kg,5,29.50,0,paid
+W202607-00391,2026-07-08,Kettle Eatery,CF-HB-250,House Blend Beans 250g,1,8.90,0,paid
+W202607-00411,2026-07-08,Brick Lane Canteen,BI-CH-200,Chocolate Cookies 200g,3,4.70,5,paid
+W202607-00411,2026-07-08,Brick Lane Canteen,TE-CH-050,Chamomile Tea 50g,2,4.30,5,paid
+W202607-00411,2026-07-08,Brick Lane Canteen,EQ-JU-600,Milk Jug 600ml,1,18.75,5,paid
+W202607-00459,2026-07-08,Tidewater Roasters,CU-LI-12,Cup Lids 12oz x50,2,3.15,10,paid
+W202607-00019,2026-07-09,Juniper Bistro,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00019,2026-07-09,Juniper Bistro,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00087,2026-07-09,Old Mill Tea Room,CF-DC-250,Decaf Beans 250g,2,9.70,15,refunded
+W202607-00125,2026-07-09,Willow Diner,TE-CH-050,Chamomile Tea 50g,5,4.30,15,paid
+W202607-00172,2026-07-09,Granite Market,TE-GR-100,Green Tea Loose 100g,7,6.90,0,paid
+W202607-00180,2026-07-09,Elm Street Bakery,BI-AL-200,Almond Biscotti 200g,2,5.30,10,paid
+W202607-00236,2026-07-09,Granite Bakery,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,paid
+W202607-00236,2026-07-09,Granite Bakery,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00236,2026-07-09,Granite Bakery,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00243,2026-07-09,Orchard Canteen,BI-AL-200,Almond Biscotti 200g,5,5.30,15,paid
+W202607-00252,2026-07-09,Bramble Deli,CF-ES-500,Espresso Roast 500g,2,16.30,0,paid
+W202607-00252,2026-07-09,Bramble Deli,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00286,2026-07-09,Willow Bistro,CF-DC-250,Decaf Beans 250g,2,9.70,10,paid
+W202607-00326,2026-07-09,Thistle Canteen,SY-CA-750,Caramel Syrup 750ml,2,11.10,10,paid
+W202607-00326,2026-07-09,Thistle Canteen,CF-HB-1K,House Blend Beans 1kg,5,29.50,10,paid
+W202607-00422,2026-07-09,Blue Coffee Bar,BI-AL-200,Almond Biscotti 200g,3,5.30,0,paid
+W202607-00064,2026-07-10,Sunny Eatery,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00064,2026-07-10,Sunny Eatery,CF-HB-250,House Blend Beans 250g,3,8.90,0,paid
+W202607-00095,2026-07-10,North Gate Bakery,CU-LI-12,Cup Lids 12oz x50,2,3.15,12.5,refunded
+W202607-00095,2026-07-10,North Gate Bakery,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,12.5,refunded
+W202607-00097,2026-07-10,Tèa & Toast,SY-VA-750,Vanilla Syrup 750ml,1,11.10,15,paid
+W202607-00106,2026-07-10,Willow Juice Bar,BI-AL-200,Almond Biscotti 200g,1,5.30,5,paid
+W202607-00106,2026-07-10,Willow Juice Bar,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,5,paid
+W202607-00106,2026-07-10,Willow Juice Bar,FI-PA-100,Paper Filters x100,1,3.90,5,paid
+W202607-00121,2026-07-10,Hilltop Kitchen,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00121,2026-07-10,Hilltop Kitchen,CU-PA-12,Paper Cups 12oz x50,5,7.45,0,paid
+W202607-00150,2026-07-10,Crêperie Belle-Île,CU-LI-12,Cup Lids 12oz x50,4,3.15,0,paid
+W202607-00150,2026-07-10,Crêperie Belle-Île,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00207,2026-07-10,Golden Espresso,MI-AL-1L,Almond Drink 1L,3,2.90,0,paid
+W202607-00207,2026-07-10,Golden Espresso,CF-HB-250,House Blend Beans 250g,4,8.90,0,paid
+W202607-00209,2026-07-10,Orchard Roasters,TE-GR-100,Green Tea Loose 100g,4,6.90,0,paid
+W202607-00216,2026-07-10,Thistle Roasters,TE-GR-100,Green Tea Loose 100g,2,6.90,5,paid
+W202607-00216,2026-07-10,Thistle Roasters,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,5,paid
+W202607-00221,2026-07-10,Amber Canteen,MI-AL-1L,Almond Drink 1L,4,2.90,0,paid
+W202607-00221,2026-07-10,Amber Canteen,CF-HB-250,House Blend Beans 250g,8,8.90,0,paid
+W202607-00227,2026-07-10,Willow Juice Bar,EQ-GR-01,Hand Grinder,5,64.90,0,paid
+W202607-00241,2026-07-10,Granite Juice Bar,BI-CH-200,Chocolate Cookies 200g,4,4.70,5,paid
+W202607-00280,2026-07-10,Bramble Deli,MI-AL-1L,Almond Drink 1L,3,2.90,10,paid
+W202607-00280,2026-07-10,Bramble Deli,CU-PA-12,Paper Cups 12oz x50,2,7.45,10,paid
+W202607-00331,2026-07-10,North Gate Canteen,SY-CA-750,Caramel Syrup 750ml,1,11.10,15,paid
+W202607-00337,2026-07-10,Lantern Market,CF-ES-500,Espresso Roast 500g,4,16.30,15,paid
+W202607-00361,2026-07-10,Bramble Canteen,TE-GR-100,Green Tea Loose 100g,2,6.90,0,paid
+W202607-00440,2026-07-10,Willow Juice Bar,CF-HB-1K,House Blend Beans 1kg,4,29.50,0,refunded
+W202607-00440,2026-07-10,Willow Juice Bar,EQ-JU-600,Milk Jug 600ml,2,18.75,0,refunded
+W202607-00454,2026-07-10,North Gate Canteen,MI-AL-1L,Almond Drink 1L,2,2.90,10,paid
+W202607-00047,2026-07-11,Blue Kitchen,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00049,2026-07-11,Kettle Pantry,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00057,2026-07-11,Willow Juice Bar,TE-EB-100,Breakfast Tea Loose 100g,3,5.70,12.5,paid
+W202607-00085,2026-07-11,Café Lumière,CU-PA-12,Paper Cups 12oz x50,4,7.45,12.5,paid
+W202607-00085,2026-07-11,Café Lumière,MI-OA-1L,Oat Drink Barista 1L,1,2.70,12.5,paid
+W202607-00115,2026-07-11,Bramble Tea Room,SY-VA-750,Vanilla Syrup 750ml,2,11.10,5,paid
+W202607-00122,2026-07-11,Thistle Kitchen,BI-AL-200,Almond Biscotti 200g,3,5.30,0,paid
+W202607-00175,2026-07-11,Little Espresso,SY-CA-750,Caramel Syrup 750ml,3,11.10,0,paid
+W202607-00175,2026-07-11,Little Espresso,MI-OA-1L,Oat Drink Barista 1L,3,2.70,0,paid
+W202607-00184,2026-07-11,Old Mill Roasters,EQ-GR-01,Hand Grinder,1,64.90,10,paid
+W202607-00184,2026-07-11,Old Mill Roasters,MI-OA-1L,Oat Drink Barista 1L,2,2.70,10,paid
+W202607-00184,2026-07-11,Old Mill Roasters,CF-HB-250,House Blend Beans 250g,1,8.90,10,paid
+W202607-00238,2026-07-11,Granite Juice Bar,FI-PA-100,Paper Filters x100,5,3.90,0,paid
+W202607-00364,2026-07-11,Golden Coffee Bar,EQ-GR-01,Hand Grinder,6,64.90,5,paid
+W202607-00414,2026-07-11,Willow Juice Bar,SY-VA-750,Vanilla Syrup 750ml,2,11.10,15,paid
+W202607-00010,2026-07-12,North Gate Canteen,BI-AL-200,Almond Biscotti 200g,1,5.30,15,paid
+W202607-00010,2026-07-12,North Gate Canteen,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,15,paid
+W202607-00010,2026-07-12,North Gate Canteen,CF-DC-250,Decaf Beans 250g,4,9.70,15,paid
+W202607-00044,2026-07-12,Sunny Diner,BI-AL-200,Almond Biscotti 200g,7,5.30,0,paid
+W202607-00044,2026-07-12,Sunny Diner,TE-GR-100,Green Tea Loose 100g,6,6.90,0,paid
+W202607-00068,2026-07-12,Old Mill Canteen,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00068,2026-07-12,Old Mill Canteen,CF-HB-1K,House Blend Beans 1kg,3,29.50,0,paid
+W202607-00082,2026-07-12,Hilltop Diner,CU-LI-12,Cup Lids 12oz x50,6,3.15,0,paid
+W202607-00082,2026-07-12,Hilltop Diner,EQ-JU-600,Milk Jug 600ml,8,18.75,0,paid
+W202607-00082,2026-07-12,Hilltop Diner,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00086,2026-07-12,Brick Lane Bakery,FI-PA-100,Paper Filters x100,5,3.90,0,paid
+W202607-00098,2026-07-12,Blue Coffee Bar,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,15,paid
+W202607-00098,2026-07-12,Blue Coffee Bar,CU-LI-12,Cup Lids 12oz x50,5,3.15,15,paid
+W202607-00155,2026-07-12,Hilltop Pantry,CU-LI-12,Cup Lids 12oz x50,3,3.15,0,paid
+W202607-00199,2026-07-12,Juniper Coffee Bar,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00373,2026-07-12,Lantern Market,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00373,2026-07-12,Lantern Market,SY-VA-750,Vanilla Syrup 750ml,8,11.10,0,paid
+W202607-00373,2026-07-12,Lantern Market,MI-OA-1L,Oat Drink Barista 1L,3,2.70,0,paid
+W202607-00405,2026-07-12,Juniper Juice Bar,EQ-GR-01,Hand Grinder,2,64.90,0,paid
+W202607-00034,2026-07-13,Granite Juice Bar,CL-DE-500,Descaler 500ml,3,12.50,0,paid
+W202607-00034,2026-07-13,Granite Juice Bar,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00048,2026-07-13,Little Juice Bar,EQ-TA-58,Tamper 58mm,2,24.00,5,paid
+W202607-00048,2026-07-13,Little Juice Bar,MI-AL-1L,Almond Drink 1L,8,2.90,5,paid
+W202607-00152,2026-07-13,Bäckerei Sonnenhof,CF-HB-1K,House Blend Beans 1kg,8,29.50,0,paid
+W202607-00159,2026-07-13,Thistle Kitchen,TE-CH-050,Chamomile Tea 50g,5,4.30,10,paid
+W202607-00159,2026-07-13,Thistle Kitchen,EQ-JU-600,Milk Jug 600ml,1,18.75,10,paid
+W202607-00160,2026-07-13,Harbor Canteen,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00186,2026-07-13,Meadow Roasters,SY-CA-750,Caramel Syrup 750ml,1,11.10,15,paid
+W202607-00186,2026-07-13,Meadow Roasters,TE-GR-100,Green Tea Loose 100g,2,6.90,15,paid
+W202607-00240,2026-07-13,Kettle Eatery,BI-CH-200,Chocolate Cookies 200g,4,4.70,0,refunded
+W202607-00240,2026-07-13,Kettle Eatery,FI-PA-100,Paper Filters x100,1,3.90,0,refunded
+W202607-00240,2026-07-13,Kettle Eatery,MI-OA-1L,Oat Drink Barista 1L,4,2.70,0,refunded
+W202607-00267,2026-07-13,Willow Bistro,CU-PA-12,Paper Cups 12oz x50,1,7.45,0,paid
+W202607-00397,2026-07-13,Crêperie Belle-Île,SY-CA-750,Caramel Syrup 750ml,4,11.10,10,paid
+W202607-00021,2026-07-14,Café Lumière,CL-DE-500,Descaler 500ml,2,12.50,0,paid
+W202607-00021,2026-07-14,Café Lumière,MI-AL-1L,Almond Drink 1L,2,2.90,0,paid
+W202607-00045,2026-07-14,Café Lumière,SY-CA-750,Caramel Syrup 750ml,7,11.10,0,paid
+W202607-00045,2026-07-14,Café Lumière,SY-VA-750,Vanilla Syrup 750ml,4,11.10,0,paid
+W202607-00045,2026-07-14,Café Lumière,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00100,2026-07-14,Pebble Diner,EQ-GR-01,Hand Grinder,4,64.90,10,paid
+W202607-00119,2026-07-14,Willow Deli,SY-CA-750,Caramel Syrup 750ml,3,11.10,15,paid
+W202607-00135,2026-07-14,Juniper Kitchen,TE-GR-100,Green Tea Loose 100g,7,6.90,12.5,paid
+W202607-00174,2026-07-14,Bramble Deli,CF-ES-500,Espresso Roast 500g,4,16.30,0,paid
+W202607-00182,2026-07-14,Juniper Eatery,BI-AL-200,Almond Biscotti 200g,2,5.30,5,paid
+W202607-00192,2026-07-14,Willow Diner,BI-CH-200,Chocolate Cookies 200g,4,4.70,0,paid
+W202607-00218,2026-07-14,Meadow Diner,CF-DC-250,Decaf Beans 250g,2,9.70,0,paid
+W202607-00242,2026-07-14,Willow Canteen,EQ-TA-58,Tamper 58mm,4,24.00,0,paid
+W202607-00246,2026-07-14,Sunny Eatery,CF-DC-250,Decaf Beans 250g,2,9.70,5,paid
+W202607-00246,2026-07-14,Sunny Eatery,EQ-GR-01,Hand Grinder,1,64.90,5,paid
+W202607-00246,2026-07-14,Sunny Eatery,SY-VA-750,Vanilla Syrup 750ml,1,11.10,5,paid
+W202607-00251,2026-07-14,Brick Lane Tea Room,BI-AL-200,Almond Biscotti 200g,1,5.30,5,paid
+W202607-00251,2026-07-14,Brick Lane Tea Room,CU-LI-12,Cup Lids 12oz x50,5,3.15,5,paid
+W202607-00321,2026-07-14,Tidewater Cafe,MI-OA-1L,Oat Drink Barista 1L,4,2.70,0,paid
+W202607-00321,2026-07-14,Tidewater Cafe,CL-DE-500,Descaler 500ml,2,12.50,0,paid
+W202607-00327,2026-07-14,Crêperie Belle-Île,SY-CA-750,Caramel Syrup 750ml,1,11.10,5,paid
+W202607-00333,2026-07-14,Crêperie Belle-Île,EQ-GR-01,Hand Grinder,3,64.90,5,paid
+W202607-00333,2026-07-14,Crêperie Belle-Île,MI-AL-1L,Almond Drink 1L,8,2.90,5,paid
+W202607-00333,2026-07-14,Crêperie Belle-Île,TE-CH-050,Chamomile Tea 50g,2,4.30,5,paid
+W202607-00392,2026-07-14,Elm Street Tea Room,EQ-JU-600,Milk Jug 600ml,3,18.75,0,paid
+W202607-00398,2026-07-14,Corner Bistro,BI-CH-200,Chocolate Cookies 200g,1,4.70,0,paid
+W202607-00417,2026-07-14,North Gate Canteen,FI-PA-100,Paper Filters x100,4,3.90,10,paid
+W202607-00417,2026-07-14,North Gate Canteen,TE-GR-100,Green Tea Loose 100g,1,6.90,10,paid
+W202607-00004,2026-07-15,Tidewater Pantry,CU-LI-12,Cup Lids 12oz x50,2,3.15,12.5,paid
+W202607-00039,2026-07-15,Bramble Canteen,TE-EB-100,Breakfast Tea Loose 100g,4,5.70,0,paid
+W202607-00051,2026-07-15,Crêperie Belle-Île,CF-ES-500,Espresso Roast 500g,1,16.30,10,paid
+W202607-00051,2026-07-15,Crêperie Belle-Île,TE-GR-100,Green Tea Loose 100g,2,6.90,10,paid
+W202607-00051,2026-07-15,Crêperie Belle-Île,MI-OA-1L,Oat Drink Barista 1L,1,2.70,10,paid
+W202607-00052,2026-07-15,Crêperie Belle-Île,TE-GR-100,Green Tea Loose 100g,2,6.90,0,paid
+W202607-00076,2026-07-15,North Gate Canteen,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00136,2026-07-15,Sunny Diner,CL-DE-500,Descaler 500ml,3,12.50,15,paid
+W202607-00225,2026-07-15,Tidewater Pantry,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00225,2026-07-15,Tidewater Pantry,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00299,2026-07-15,Harbor Canteen,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+W202607-00299,2026-07-15,Harbor Canteen,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00299,2026-07-15,Harbor Canteen,SY-VA-750,Vanilla Syrup 750ml,8,11.10,0,paid
+W202607-00312,2026-07-15,Cedar Espresso,CF-HB-250,House Blend Beans 250g,1,8.90,0,paid
+W202607-00343,2026-07-15,Old Mill Canteen,CL-DE-500,Descaler 500ml,2,12.50,5,paid
+W202607-00343,2026-07-15,Old Mill Canteen,BI-CH-200,Chocolate Cookies 200g,6,4.70,5,paid
+W202607-00369,2026-07-15,Saffron Cafe,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,paid
+W202607-00429,2026-07-15,Café Lumière,EQ-JU-600,Milk Jug 600ml,8,18.75,0,paid
+W202607-00429,2026-07-15,Café Lumière,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00435,2026-07-15,Foxglove Eatery,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00435,2026-07-15,Foxglove Eatery,TE-GR-100,Green Tea Loose 100g,1,6.90,0,paid
+W202607-00027,2026-07-16,Kettle Market,CF-ES-500,Espresso Roast 500g,1,16.30,5,paid
+W202607-00027,2026-07-16,Kettle Market,BI-AL-200,Almond Biscotti 200g,6,5.30,5,paid
+W202607-00066,2026-07-16,Kettle Kitchen,CL-DE-500,Descaler 500ml,2,12.50,10,paid
+W202607-00066,2026-07-16,Kettle Kitchen,CF-HB-1K,House Blend Beans 1kg,1,29.50,10,paid
+W202607-00078,2026-07-16,Willow Canteen,SY-CA-750,Caramel Syrup 750ml,2,11.10,15,paid
+W202607-00084,2026-07-16,North Gate Espresso,SY-CA-750,Caramel Syrup 750ml,5,11.10,0,paid
+W202607-00109,2026-07-16,Thistle Roasters,TE-GR-100,Green Tea Loose 100g,3,6.90,0,paid
+W202607-00109,2026-07-16,Thistle Roasters,BI-CH-200,Chocolate Cookies 200g,3,4.70,0,paid
+W202607-00153,2026-07-16,Brick Lane Tea Room,MI-AL-1L,Almond Drink 1L,2,2.90,0,paid
+W202607-00170,2026-07-16,Cedar Deli,CF-ES-500,Espresso Roast 500g,7,16.30,0,paid
+W202607-00170,2026-07-16,Cedar Deli,CU-LI-12,Cup Lids 12oz x50,2,3.15,0,paid
+W202607-00170,2026-07-16,Cedar Deli,CF-DC-250,Decaf Beans 250g,5,9.70,0,paid
+W202607-00215,2026-07-16,Tèa & Toast,CF-DC-250,Decaf Beans 250g,3,9.70,15,paid
+W202607-00249,2026-07-16,Tidewater Pantry,CU-LI-12,Cup Lids 12oz x50,1,3.15,12.5,refunded
+W202607-00249,2026-07-16,Tidewater Pantry,SY-VA-750,Vanilla Syrup 750ml,4,11.10,12.5,refunded
+W202607-00320,2026-07-16,Corner Canteen,CF-DC-250,Decaf Beans 250g,2,9.70,5,paid
+W202607-00320,2026-07-16,Corner Canteen,FI-PA-100,Paper Filters x100,1,3.90,5,paid
+W202607-00320,2026-07-16,Corner Canteen,MI-AL-1L,Almond Drink 1L,5,2.90,5,paid
+W202607-00344,2026-07-16,Hilltop Pantry,EQ-GR-01,Hand Grinder,1,64.90,15,paid
+W202607-00403,2026-07-16,Foxglove Cafe,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00407,2026-07-16,Willow Juice Bar,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00426,2026-07-16,Crêperie Belle-Île,BI-AL-200,Almond Biscotti 200g,2,5.30,0,paid
+W202607-00432,2026-07-16,Bramble Canteen,EQ-TA-58,Tamper 58mm,5,24.00,5,paid
+W202607-00432,2026-07-16,Bramble Canteen,CU-PA-12,Paper Cups 12oz x50,6,7.45,5,paid
+W202607-00432,2026-07-16,Bramble Canteen,BI-CH-200,Chocolate Cookies 200g,1,4.70,5,paid
+W202607-00460,2026-07-16,Tidewater Pantry,MI-AL-1L,Almond Drink 1L,5,2.90,0,paid
+W202607-00006,2026-07-17,Meadow Diner,TE-EB-100,Breakfast Tea Loose 100g,3,5.70,0,paid
+W202607-00006,2026-07-17,Meadow Diner,CL-DE-500,Descaler 500ml,8,12.50,0,paid
+W202607-00028,2026-07-17,Hilltop Deli,TE-CH-050,Chamomile Tea 50g,3,4.30,5,paid
+W202607-00028,2026-07-17,Hilltop Deli,EQ-JU-600,Milk Jug 600ml,2,18.75,5,paid
+W202607-00042,2026-07-17,Juniper Bistro,CF-HB-1K,House Blend Beans 1kg,1,29.50,15,paid
+W202607-00042,2026-07-17,Juniper Bistro,EQ-TA-58,Tamper 58mm,2,24.00,15,paid
+W202607-00099,2026-07-17,Tidewater Espresso,MI-OA-1L,Oat Drink Barista 1L,2,2.70,12.5,paid
+W202607-00099,2026-07-17,Tidewater Espresso,EQ-TA-58,Tamper 58mm,3,24.00,12.5,paid
+W202607-00148,2026-07-17,Thistle Roasters,TE-EB-100,Breakfast Tea Loose 100g,7,5.70,5,paid
+W202607-00148,2026-07-17,Thistle Roasters,CF-HB-250,House Blend Beans 250g,1,8.90,5,paid
+W202607-00177,2026-07-17,Cedar Cafe,TE-CH-050,Chamomile Tea 50g,2,4.30,5,paid
+W202607-00189,2026-07-17,Bramble Canteen,SY-VA-750,Vanilla Syrup 750ml,6,11.10,0,paid
+W202607-00226,2026-07-17,Thistle Juice Bar,CF-HB-250,House Blend Beans 250g,3,8.90,0,paid
+W202607-00226,2026-07-17,Thistle Juice Bar,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00226,2026-07-17,Thistle Juice Bar,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00248,2026-07-17,Kettle Pantry,CF-HB-250,House Blend Beans 250g,4,8.90,0,paid
+W202607-00302,2026-07-17,Cedar Market,MI-OA-1L,Oat Drink Barista 1L,3,2.70,12.5,paid
+W202607-00302,2026-07-17,Cedar Market,FI-PA-100,Paper Filters x100,8,3.90,12.5,paid
+W202607-00302,2026-07-17,Cedar Market,CU-PA-12,Paper Cups 12oz x50,2,7.45,12.5,paid
+W202607-00307,2026-07-17,Juniper Coffee Bar,EQ-TA-58,Tamper 58mm,6,24.00,0,paid
+W202607-00336,2026-07-17,Juniper Canteen,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00355,2026-07-17,Bramble Canteen,EQ-TA-58,Tamper 58mm,2,24.00,12.5,paid
+W202607-00395,2026-07-17,Meadow Eatery,BI-CH-200,Chocolate Cookies 200g,2,4.70,0,paid
+W202607-00396,2026-07-17,Willow Diner,MI-OA-1L,Oat Drink Barista 1L,5,2.70,0,paid
+W202607-00401,2026-07-17,Amber Tea Room,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00059,2026-07-18,Willow Bistro,CF-HB-1K,House Blend Beans 1kg,3,29.50,12.5,paid
+W202607-00185,2026-07-18,Willow Pantry,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00219,2026-07-18,Brick Lane Pantry,EQ-GR-01,Hand Grinder,3,64.90,5,paid
+W202607-00219,2026-07-18,Brick Lane Pantry,MI-AL-1L,Almond Drink 1L,2,2.90,5,paid
+W202607-00220,2026-07-18,Riverside Juice Bar,CL-DE-500,Descaler 500ml,1,12.50,10,paid
+W202607-00220,2026-07-18,Riverside Juice Bar,SY-CA-750,Caramel Syrup 750ml,2,11.10,10,paid
+W202607-00220,2026-07-18,Riverside Juice Bar,CU-LI-12,Cup Lids 12oz x50,1,3.15,10,paid
+W202607-00231,2026-07-18,Elm Street Kitchen,EQ-GR-01,Hand Grinder,4,64.90,0,paid
+W202607-00231,2026-07-18,Elm Street Kitchen,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00237,2026-07-18,Cedar Market,MI-OA-1L,Oat Drink Barista 1L,4,2.70,0,paid
+W202607-00278,2026-07-18,Cedar Market,MI-AL-1L,Almond Drink 1L,4,2.90,0,paid
+W202607-00303,2026-07-18,Old Mill Kitchen,MI-AL-1L,Almond Drink 1L,3,2.90,5,paid
+W202607-00303,2026-07-18,Old Mill Kitchen,TE-GR-100,Green Tea Loose 100g,2,6.90,5,paid
+W202607-00303,2026-07-18,Old Mill Kitchen,MI-OA-1L,Oat Drink Barista 1L,6,2.70,5,paid
+W202607-00304,2026-07-18,Maple Bistro,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00317,2026-07-18,Harbor Bistro,TE-CH-050,Chamomile Tea 50g,6,4.30,15,paid
+W202607-00317,2026-07-18,Harbor Bistro,BI-AL-200,Almond Biscotti 200g,6,5.30,15,paid
+W202607-00317,2026-07-18,Harbor Bistro,MI-AL-1L,Almond Drink 1L,3,2.90,15,paid
+W202607-00328,2026-07-18,Riverside Bakery,CU-PA-12,Paper Cups 12oz x50,1,7.45,0,paid
+W202607-00328,2026-07-18,Riverside Bakery,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00378,2026-07-18,Riverside Bakery,SY-VA-750,Vanilla Syrup 750ml,1,11.10,10,paid
+W202607-00378,2026-07-18,Riverside Bakery,MI-AL-1L,Almond Drink 1L,3,2.90,10,paid
+W202607-00378,2026-07-18,Riverside Bakery,SY-CA-750,Caramel Syrup 750ml,6,11.10,10,paid
+W202607-00409,2026-07-18,Café Lumière,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00409,2026-07-18,Café Lumière,CU-PA-12,Paper Cups 12oz x50,3,7.45,0,paid
+W202607-00409,2026-07-18,Café Lumière,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00428,2026-07-18,Blue Coffee Bar,CF-ES-500,Espresso Roast 500g,2,16.30,5,paid
+W202607-00428,2026-07-18,Blue Coffee Bar,BI-CH-200,Chocolate Cookies 200g,1,4.70,5,paid
+W202607-00443,2026-07-18,Tidewater Pantry,MI-AL-1L,Almond Drink 1L,4,2.90,0,paid
+W202607-00443,2026-07-18,Tidewater Pantry,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00456,2026-07-18,Riverside Roasters,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00020,2026-07-19,Saffron Cafe,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,0,paid
+W202607-00026,2026-07-19,Brick Lane Canteen,BI-AL-200,Almond Biscotti 200g,2,5.30,15,paid
+W202607-00031,2026-07-19,Old Mill Canteen,FI-PA-100,Paper Filters x100,3,3.90,12.5,paid
+W202607-00031,2026-07-19,Old Mill Canteen,EQ-TA-58,Tamper 58mm,2,24.00,12.5,paid
+W202607-00054,2026-07-19,Silver Deli,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00096,2026-07-19,Foxglove Coffee Bar,CL-DE-500,Descaler 500ml,3,12.50,0,paid
+W202607-00096,2026-07-19,Foxglove Coffee Bar,CF-DC-250,Decaf Beans 250g,5,9.70,0,paid
+W202607-00096,2026-07-19,Foxglove Coffee Bar,FI-PA-100,Paper Filters x100,4,3.90,0,paid
+W202607-00102,2026-07-19,Juniper Eatery,EQ-GR-01,Hand Grinder,5,64.90,0,paid
+W202607-00102,2026-07-19,Juniper Eatery,CF-HB-1K,House Blend Beans 1kg,4,29.50,0,paid
+W202607-00165,2026-07-19,Tidewater Espresso,BI-AL-200,Almond Biscotti 200g,1,5.30,0,paid
+W202607-00165,2026-07-19,Tidewater Espresso,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00166,2026-07-19,Elm Street Cafe,CU-LI-12,Cup Lids 12oz x50,5,3.15,0,paid
+W202607-00194,2026-07-19,Willow Canteen,EQ-JU-600,Milk Jug 600ml,3,18.75,0,paid
+W202607-00194,2026-07-19,Willow Canteen,BI-AL-200,Almond Biscotti 200g,6,5.30,0,paid
+W202607-00271,2026-07-19,Old Mill Canteen,CF-ES-500,Espresso Roast 500g,3,16.30,0,paid
+W202607-00279,2026-07-19,Sunny Coffee Bar,SY-CA-750,Caramel Syrup 750ml,5,11.10,5,paid
+W202607-00288,2026-07-19,Brick Lane Tea Room,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00292,2026-07-19,Blue Coffee Bar,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00305,2026-07-19,Bäckerei Sonnenhof,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00305,2026-07-19,Bäckerei Sonnenhof,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00305,2026-07-19,Bäckerei Sonnenhof,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00368,2026-07-19,Tidewater Coffee Bar,SY-CA-750,Caramel Syrup 750ml,1,11.10,10,paid
+W202607-00371,2026-07-19,Cedar Market,CF-ES-500,Espresso Roast 500g,4,16.30,0,paid
+W202607-00380,2026-07-19,Willow Juice Bar,CU-LI-12,Cup Lids 12oz x50,5,3.15,0,paid
+W202607-00050,2026-07-20,Kettle Eatery,EQ-JU-600,Milk Jug 600ml,3,18.75,15,paid
+W202607-00118,2026-07-20,Sunny Eatery,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00130,2026-07-20,Granite Juice Bar,SY-CA-750,Caramel Syrup 750ml,2,11.10,5,paid
+W202607-00145,2026-07-20,Riverside Bakery,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00146,2026-07-20,Sunny Cafe,CU-LI-12,Cup Lids 12oz x50,2,3.15,5,refunded
+W202607-00157,2026-07-20,Little Tea Room,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00176,2026-07-20,Golden Cafe,EQ-GR-01,Hand Grinder,2,64.90,10,paid
+W202607-00176,2026-07-20,Golden Cafe,CU-PA-12,Paper Cups 12oz x50,5,7.45,10,paid
+W202607-00176,2026-07-20,Golden Cafe,MI-AL-1L,Almond Drink 1L,1,2.90,10,paid
+W202607-00200,2026-07-20,Cedar Market,TE-CH-050,Chamomile Tea 50g,3,4.30,0,paid
+W202607-00200,2026-07-20,Cedar Market,EQ-GR-01,Hand Grinder,3,64.90,0,paid
+W202607-00239,2026-07-20,Hilltop Deli,CU-PA-12,Paper Cups 12oz x50,1,7.45,0,paid
+W202607-00239,2026-07-20,Hilltop Deli,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00239,2026-07-20,Hilltop Deli,SY-CA-750,Caramel Syrup 750ml,2,11.10,0,paid
+W202607-00283,2026-07-20,Sunny Eatery,CL-DE-500,Descaler 500ml,3,12.50,10,paid
+W202607-00296,2026-07-20,North Gate Market,FI-PA-100,Paper Filters x100,4,3.90,10,paid
+W202607-00296,2026-07-20,North Gate Market,TE-GR-100,Green Tea Loose 100g,3,6.90,10,paid
+W202607-00296,2026-07-20,North Gate Market,MI-AL-1L,Almond Drink 1L,5,2.90,10,paid
+W202607-00315,2026-07-20,Granite Juice Bar,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,0,paid
+W202607-00315,2026-07-20,Granite Juice Bar,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00388,2026-07-20,Juniper Kitchen,CF-DC-250,Decaf Beans 250g,1,9.70,5,paid
+W202607-00388,2026-07-20,Juniper Kitchen,EQ-JU-600,Milk Jug 600ml,3,18.75,5,paid
+W202607-00388,2026-07-20,Juniper Kitchen,EQ-GR-01,Hand Grinder,1,64.90,5,paid
+W202607-00449,2026-07-20,Café Lumière,CF-HB-250,House Blend Beans 250g,5,8.90,10,paid
+W202607-00462,2026-07-20,Brick Lane Pantry,MI-OA-1L,Oat Drink Barista 1L,2,2.70,0,paid
+W202607-00005,2026-07-21,Tidewater Kitchen,CF-DC-250,Decaf Beans 250g,2,9.70,0,paid
+W202607-00062,2026-07-21,Café Lumière,SY-CA-750,Caramel Syrup 750ml,2,11.10,10,paid
+W202607-00081,2026-07-21,North Gate Canteen,CU-PA-12,Paper Cups 12oz x50,1,7.45,0,paid
+W202607-00081,2026-07-21,North Gate Canteen,CF-ES-500,Espresso Roast 500g,1,16.30,0,paid
+W202607-00088,2026-07-21,Saffron Pantry,SY-VA-750,Vanilla Syrup 750ml,5,11.10,10,paid
+W202607-00088,2026-07-21,Saffron Pantry,EQ-GR-01,Hand Grinder,5,64.90,10,paid
+W202607-00088,2026-07-21,Saffron Pantry,TE-CH-050,Chamomile Tea 50g,1,4.30,10,paid
+W202607-00108,2026-07-21,Little Cafe,MI-AL-1L,Almond Drink 1L,2,2.90,0,paid
+W202607-00117,2026-07-21,Hilltop Espresso,CF-HB-1K,House Blend Beans 1kg,1,29.50,15,paid
+W202607-00141,2026-07-21,North Gate Canteen,FI-PA-100,Paper Filters x100,4,3.90,5,paid
+W202607-00149,2026-07-21,Golden Coffee Bar,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,refunded
+W202607-00149,2026-07-21,Golden Coffee Bar,EQ-JU-600,Milk Jug 600ml,1,18.75,0,refunded
+W202607-00196,2026-07-21,North Gate Canteen,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00245,2026-07-21,Lantern Coffee Bar,BI-AL-200,Almond Biscotti 200g,1,5.30,12.5,paid
+W202607-00253,2026-07-21,Cedar Cafe,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00285,2026-07-21,Crêperie Belle-Île,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00346,2026-07-21,Tidewater Pantry,CL-DE-500,Descaler 500ml,1,12.50,5,paid
+W202607-00346,2026-07-21,Tidewater Pantry,CF-ES-500,Espresso Roast 500g,1,16.30,5,paid
+W202607-00347,2026-07-21,Juniper Kitchen,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00349,2026-07-21,Willow Juice Bar,CF-HB-250,House Blend Beans 250g,2,8.90,10,paid
+W202607-00379,2026-07-21,Orchard Coffee Bar,CU-PA-12,Paper Cups 12oz x50,5,7.45,15,paid
+W202607-00389,2026-07-21,Tidewater Bakery,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00389,2026-07-21,Tidewater Bakery,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00400,2026-07-21,Blue Eatery,CF-ES-500,Espresso Roast 500g,4,16.30,0,paid
+W202607-00404,2026-07-21,Kettle Tea Room,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00003,2026-07-22,Copper Bakery,CF-HB-250,House Blend Beans 250g,5,8.90,15,paid
+W202607-00032,2026-07-22,Cedar Espresso,EQ-JU-600,Milk Jug 600ml,3,18.75,10,paid
+W202607-00072,2026-07-22,Hilltop Market,CU-LI-12,Cup Lids 12oz x50,1,3.15,10,paid
+W202607-00072,2026-07-22,Hilltop Market,CF-HB-1K,House Blend Beans 1kg,3,29.50,10,paid
+W202607-00072,2026-07-22,Hilltop Market,TE-CH-050,Chamomile Tea 50g,2,4.30,10,paid
+W202607-00075,2026-07-22,Café Lumière,CU-PA-12,Paper Cups 12oz x50,2,7.45,10,paid
+W202607-00075,2026-07-22,Café Lumière,TE-GR-100,Green Tea Loose 100g,5,6.90,10,paid
+W202607-00126,2026-07-22,Tidewater Pantry,CF-HB-250,House Blend Beans 250g,3,8.90,0,paid
+W202607-00126,2026-07-22,Tidewater Pantry,MI-OA-1L,Oat Drink Barista 1L,8,2.70,0,paid
+W202607-00138,2026-07-22,Willow Juice Bar,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00138,2026-07-22,Willow Juice Bar,CU-LI-12,Cup Lids 12oz x50,2,3.15,0,paid
+W202607-00197,2026-07-22,Sunny Deli,CU-LI-12,Cup Lids 12oz x50,2,3.15,0,paid
+W202607-00212,2026-07-22,Crêperie Belle-Île,SY-VA-750,Vanilla Syrup 750ml,2,11.10,0,paid
+W202607-00212,2026-07-22,Crêperie Belle-Île,MI-AL-1L,Almond Drink 1L,5,2.90,0,paid
+W202607-00212,2026-07-22,Crêperie Belle-Île,EQ-TA-58,Tamper 58mm,3,24.00,0,paid
+W202607-00224,2026-07-22,Golden Diner,BI-AL-200,Almond Biscotti 200g,4,5.30,5,paid
+W202607-00224,2026-07-22,Golden Diner,EQ-GR-01,Hand Grinder,2,64.90,5,paid
+W202607-00262,2026-07-22,Old Mill Roasters,CF-ES-500,Espresso Roast 500g,2,16.30,0,paid
+W202607-00268,2026-07-22,Blue Market,CF-ES-500,Espresso Roast 500g,1,16.30,15,paid
+W202607-00268,2026-07-22,Blue Market,MI-OA-1L,Oat Drink Barista 1L,1,2.70,15,paid
+W202607-00269,2026-07-22,Bäckerei Sonnenhof,EQ-JU-600,Milk Jug 600ml,4,18.75,15,refunded
+W202607-00309,2026-07-22,Juniper Eatery,MI-AL-1L,Almond Drink 1L,2,2.90,5,paid
+W202607-00309,2026-07-22,Juniper Eatery,EQ-GR-01,Hand Grinder,3,64.90,5,paid
+W202607-00309,2026-07-22,Juniper Eatery,CF-HB-1K,House Blend Beans 1kg,7,29.50,5,paid
+W202607-00330,2026-07-22,Foxglove Eatery,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00335,2026-07-22,Bramble Deli,BI-CH-200,Chocolate Cookies 200g,4,4.70,0,paid
+W202607-00345,2026-07-22,Cedar Cafe,CU-PA-12,Paper Cups 12oz x50,1,7.45,10,paid
+W202607-00345,2026-07-22,Cedar Cafe,CF-DC-250,Decaf Beans 250g,1,9.70,10,paid
+W202607-00366,2026-07-22,Granite Kitchen,BI-AL-200,Almond Biscotti 200g,1,5.30,5,paid
+W202607-00366,2026-07-22,Granite Kitchen,MI-OA-1L,Oat Drink Barista 1L,2,2.70,5,paid
+W202607-00374,2026-07-22,Tidewater Pantry,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,5,paid
+W202607-00412,2026-07-22,Saffron Eatery,TE-CH-050,Chamomile Tea 50g,3,4.30,0,paid
+W202607-00412,2026-07-22,Saffron Eatery,SY-CA-750,Caramel Syrup 750ml,2,11.10,0,paid
+W202607-00415,2026-07-22,Bramble Deli,EQ-GR-01,Hand Grinder,3,64.90,0,paid
+W202607-00446,2026-07-22,Tidewater Pantry,CL-DE-500,Descaler 500ml,5,12.50,0,refunded
+W202607-00458,2026-07-22,Meadow Tea Room,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,refunded
+W202607-00014,2026-07-23,Tidewater Pantry,SY-VA-750,Vanilla Syrup 750ml,4,11.10,10,paid
+W202607-00014,2026-07-23,Tidewater Pantry,FI-PA-100,Paper Filters x100,7,3.90,10,paid
+W202607-00061,2026-07-23,Tidewater Pantry,CF-ES-500,Espresso Roast 500g,2,16.30,0,refunded
+W202607-00158,2026-07-23,Little Cafe,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00163,2026-07-23,Foxglove Espresso,CF-ES-500,Espresso Roast 500g,3,16.30,5,paid
+W202607-00163,2026-07-23,Foxglove Espresso,TE-CH-050,Chamomile Tea 50g,1,4.30,5,paid
+W202607-00260,2026-07-23,North Gate Canteen,TE-CH-050,Chamomile Tea 50g,4,4.30,15,paid
+W202607-00275,2026-07-23,Willow Juice Bar,CU-LI-12,Cup Lids 12oz x50,1,3.15,10,paid
+W202607-00275,2026-07-23,Willow Juice Bar,BI-CH-200,Chocolate Cookies 200g,1,4.70,10,paid
+W202607-00300,2026-07-23,Sunny Eatery,CF-ES-500,Espresso Roast 500g,3,16.30,5,paid
+W202607-00385,2026-07-23,Crêperie Belle-Île,CF-HB-250,House Blend Beans 250g,1,8.90,0,paid
+W202607-00385,2026-07-23,Crêperie Belle-Île,TE-CH-050,Chamomile Tea 50g,3,4.30,0,paid
+W202607-00406,2026-07-23,Willow Deli,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00406,2026-07-23,Willow Deli,CU-LI-12,Cup Lids 12oz x50,8,3.15,0,paid
+W202607-00421,2026-07-23,Willow Bakery,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00421,2026-07-23,Willow Bakery,EQ-GR-01,Hand Grinder,7,64.90,0,paid
+W202607-00431,2026-07-23,Tidewater Pantry,CU-PA-12,Paper Cups 12oz x50,3,7.45,5,paid
+W202607-00436,2026-07-23,Sunny Kitchen,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00442,2026-07-23,Thistle Coffee Bar,TE-CH-050,Chamomile Tea 50g,2,4.30,5,paid
+W202607-00442,2026-07-23,Thistle Coffee Bar,CU-LI-12,Cup Lids 12oz x50,3,3.15,5,paid
+W202607-00442,2026-07-23,Thistle Coffee Bar,CF-ES-500,Espresso Roast 500g,8,16.30,5,paid
+W202607-00452,2026-07-23,Pebble Diner,BI-AL-200,Almond Biscotti 200g,4,5.30,5,paid
+W202607-00452,2026-07-23,Pebble Diner,TE-EB-100,Breakfast Tea Loose 100g,7,5.70,5,paid
+W202607-00452,2026-07-23,Pebble Diner,MI-OA-1L,Oat Drink Barista 1L,4,2.70,5,paid
+W202607-00023,2026-07-24,Blue Eatery,CF-HB-1K,House Blend Beans 1kg,6,29.50,15,paid
+W202607-00023,2026-07-24,Blue Eatery,SY-VA-750,Vanilla Syrup 750ml,2,11.10,15,paid
+W202607-00046,2026-07-24,Blue Coffee Bar,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00058,2026-07-24,Tidewater Pantry,EQ-GR-01,Hand Grinder,2,64.90,0,paid
+W202607-00071,2026-07-24,Old Mill Bistro,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00111,2026-07-24,Tidewater Pantry,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00112,2026-07-24,Hilltop Canteen,EQ-JU-600,Milk Jug 600ml,8,18.75,12.5,paid
+W202607-00139,2026-07-24,Cedar Market,CF-HB-1K,House Blend Beans 1kg,2,29.50,15,paid
+W202607-00187,2026-07-24,Sunny Juice Bar,MI-OA-1L,Oat Drink Barista 1L,2,2.70,5,paid
+W202607-00213,2026-07-24,Amber Tea Room,EQ-TA-58,Tamper 58mm,2,24.00,5,paid
+W202607-00229,2026-07-24,Riverside Canteen,TE-CH-050,Chamomile Tea 50g,3,4.30,0,paid
+W202607-00235,2026-07-24,Sunny Canteen,CF-HB-1K,House Blend Beans 1kg,3,29.50,0,paid
+W202607-00297,2026-07-24,Saffron Pantry,CF-ES-500,Espresso Roast 500g,3,16.30,0,paid
+W202607-00311,2026-07-24,Sunny Eatery,MI-OA-1L,Oat Drink Barista 1L,3,2.70,0,paid
+W202607-00362,2026-07-24,Elm Street Espresso,TE-EB-100,Breakfast Tea Loose 100g,3,5.70,0,paid
+W202607-00362,2026-07-24,Elm Street Espresso,FI-PA-100,Paper Filters x100,1,3.90,0,paid
+W202607-00367,2026-07-24,Brick Lane Pantry,BI-CH-200,Chocolate Cookies 200g,3,4.70,0,paid
+W202607-00384,2026-07-24,Hilltop Deli,EQ-JU-600,Milk Jug 600ml,1,18.75,15,paid
+W202607-00384,2026-07-24,Hilltop Deli,MI-OA-1L,Oat Drink Barista 1L,5,2.70,15,paid
+W202607-00384,2026-07-24,Hilltop Deli,EQ-TA-58,Tamper 58mm,2,24.00,15,paid
+W202607-00424,2026-07-24,Lantern Pantry,EQ-JU-600,Milk Jug 600ml,1,18.75,12.5,paid
+W202607-00008,2026-07-25,Maple Diner,MI-OA-1L,Oat Drink Barista 1L,2,2.70,10,refunded
+W202607-00011,2026-07-25,North Gate Canteen,CF-DC-250,Decaf Beans 250g,5,9.70,0,paid
+W202607-00011,2026-07-25,North Gate Canteen,TE-GR-100,Green Tea Loose 100g,1,6.90,0,paid
+W202607-00067,2026-07-25,Tidewater Cafe,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00067,2026-07-25,Tidewater Cafe,BI-AL-200,Almond Biscotti 200g,2,5.30,0,paid
+W202607-00083,2026-07-25,Sunny Kitchen,CU-LI-12,Cup Lids 12oz x50,3,3.15,10,paid
+W202607-00105,2026-07-25,Brick Lane Pantry,SY-CA-750,Caramel Syrup 750ml,3,11.10,0,paid
+W202607-00116,2026-07-25,Hilltop Pantry,EQ-TA-58,Tamper 58mm,7,24.00,0,paid
+W202607-00134,2026-07-25,Café Lumière,CL-DE-500,Descaler 500ml,2,12.50,0,paid
+W202607-00151,2026-07-25,Willow Juice Bar,CL-DE-500,Descaler 500ml,3,12.50,0,paid
+W202607-00151,2026-07-25,Willow Juice Bar,CF-HB-1K,House Blend Beans 1kg,3,29.50,0,paid
+W202607-00151,2026-07-25,Willow Juice Bar,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00258,2026-07-25,Kettle Pantry,SY-CA-750,Caramel Syrup 750ml,1,11.10,0,paid
+W202607-00258,2026-07-25,Kettle Pantry,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00258,2026-07-25,Kettle Pantry,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+W202607-00282,2026-07-25,Foxglove Espresso,SY-VA-750,Vanilla Syrup 750ml,1,11.10,0,paid
+W202607-00282,2026-07-25,Foxglove Espresso,BI-AL-200,Almond Biscotti 200g,3,5.30,0,paid
+W202607-00332,2026-07-25,Willow Deli,EQ-JU-600,Milk Jug 600ml,3,18.75,5,paid
+W202607-00332,2026-07-25,Willow Deli,CU-PA-12,Paper Cups 12oz x50,2,7.45,5,paid
+W202607-00339,2026-07-25,Elm Street Coffee Bar,BI-CH-200,Chocolate Cookies 200g,1,4.70,15,refunded
+W202607-00339,2026-07-25,Elm Street Coffee Bar,SY-CA-750,Caramel Syrup 750ml,4,11.10,15,refunded
+W202607-00339,2026-07-25,Elm Street Coffee Bar,MI-OA-1L,Oat Drink Barista 1L,2,2.70,15,refunded
+W202607-00342,2026-07-25,Golden Eatery,CF-HB-1K,House Blend Beans 1kg,2,29.50,15,paid
+W202607-00382,2026-07-25,Cedar Market,BI-CH-200,Chocolate Cookies 200g,4,4.70,0,paid
+W202607-00427,2026-07-25,Tidewater Pantry,EQ-JU-600,Milk Jug 600ml,6,18.75,10,paid
+W202607-00437,2026-07-25,Thistle Roasters,SY-CA-750,Caramel Syrup 750ml,8,11.10,0,paid
+W202607-00437,2026-07-25,Thistle Roasters,CF-HB-1K,House Blend Beans 1kg,5,29.50,0,paid
+W202607-00444,2026-07-25,North Gate Espresso,MI-AL-1L,Almond Drink 1L,6,2.90,0,paid
+W202607-00002,2026-07-26,Bramble Canteen,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,0,paid
+W202607-00069,2026-07-26,Bramble Pantry,TE-GR-100,Green Tea Loose 100g,3,6.90,15,paid
+W202607-00069,2026-07-26,Bramble Pantry,TE-CH-050,Chamomile Tea 50g,2,4.30,15,paid
+W202607-00089,2026-07-26,Café Lumière,EQ-GR-01,Hand Grinder,3,64.90,0,paid
+W202607-00127,2026-07-26,Maple Diner,MI-AL-1L,Almond Drink 1L,2,2.90,10,paid
+W202607-00127,2026-07-26,Maple Diner,CL-DE-500,Descaler 500ml,5,12.50,10,paid
+W202607-00168,2026-07-26,Tidewater Roasters,CF-HB-1K,House Blend Beans 1kg,2,29.50,5,paid
+W202607-00168,2026-07-26,Tidewater Roasters,MI-AL-1L,Almond Drink 1L,4,2.90,5,paid
+W202607-00168,2026-07-26,Tidewater Roasters,SY-VA-750,Vanilla Syrup 750ml,3,11.10,5,paid
+W202607-00188,2026-07-26,Tidewater Pantry,CU-PA-12,Paper Cups 12oz x50,2,7.45,10,paid
+W202607-00191,2026-07-26,Thistle Coffee Bar,CU-LI-12,Cup Lids 12oz x50,1,3.15,10,paid
+W202607-00191,2026-07-26,Thistle Coffee Bar,CF-DC-250,Decaf Beans 250g,3,9.70,10,paid
+W202607-00193,2026-07-26,Café Lumière,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,0,paid
+W202607-00193,2026-07-26,Café Lumière,CU-PA-12,Paper Cups 12oz x50,1,7.45,0,paid
+W202607-00193,2026-07-26,Café Lumière,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00265,2026-07-26,Elm Street Cafe,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00265,2026-07-26,Elm Street Cafe,CF-ES-500,Espresso Roast 500g,6,16.30,0,paid
+W202607-00265,2026-07-26,Elm Street Cafe,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00273,2026-07-26,Willow Cafe,CU-LI-12,Cup Lids 12oz x50,1,3.15,0,paid
+W202607-00273,2026-07-26,Willow Cafe,MI-AL-1L,Almond Drink 1L,3,2.90,0,paid
+W202607-00273,2026-07-26,Willow Cafe,BI-CH-200,Chocolate Cookies 200g,1,4.70,0,paid
+W202607-00294,2026-07-26,Juniper Kitchen,CL-DE-500,Descaler 500ml,1,12.50,0,paid
+W202607-00408,2026-07-26,Willow Juice Bar,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00430,2026-07-26,Sunny Canteen,CL-DE-500,Descaler 500ml,1,12.50,10,paid
+W202607-00448,2026-07-26,Corner Market,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00450,2026-07-26,Café Lumière,SY-CA-750,Caramel Syrup 750ml,5,11.10,10,paid
+W202607-00451,2026-07-26,Tidewater Pantry,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00451,2026-07-26,Tidewater Pantry,BI-AL-200,Almond Biscotti 200g,4,5.30,0,paid
+W202607-00455,2026-07-26,Elm Street Roasters,FI-PA-100,Paper Filters x100,3,3.90,0,paid
+W202607-00455,2026-07-26,Elm Street Roasters,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00016,2026-07-27,Café Lumière,CU-LI-12,Cup Lids 12oz x50,8,3.15,0,paid
+W202607-00053,2026-07-27,Brick Lane Canteen,BI-AL-200,Almond Biscotti 200g,3,5.30,0,paid
+W202607-00074,2026-07-27,Granite Canteen,EQ-GR-01,Hand Grinder,3,64.90,0,paid
+W202607-00074,2026-07-27,Granite Canteen,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00074,2026-07-27,Granite Canteen,CU-PA-12,Paper Cups 12oz x50,7,7.45,0,paid
+W202607-00079,2026-07-27,,EQ-JU-600,Milk Jug 600ml,1,18.75,15,paid
+W202607-00079,2026-07-27,,BI-AL-200,Almond Biscotti 200g,1,5.30,15,paid
+W202607-00079,2026-07-27,,CF-HB-1K,House Blend Beans 1kg,6,29.50,15,paid
+W202607-00114,2026-07-27,Blue Market,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00143,2026-07-27,Brick Lane Pantry,SY-VA-750,Vanilla Syrup 750ml,1,11.10,10,paid
+W202607-00178,2026-07-27,Granite Juice Bar,EQ-JU-600,Milk Jug 600ml,1,18.75,12.5,paid
+W202607-00178,2026-07-27,Granite Juice Bar,CF-DC-250,Decaf Beans 250g,1,9.70,12.5,paid
+W202607-00178,2026-07-27,Granite Juice Bar,BI-AL-200,Almond Biscotti 200g,3,5.30,12.5,paid
+W202607-00289,2026-07-27,Old Mill Cafe,FI-PA-100,Paper Filters x100,2,3.90,12.5,paid
+W202607-00289,2026-07-27,Old Mill Cafe,BI-CH-200,Chocolate Cookies 200g,8,4.70,12.5,paid
+W202607-00314,2026-07-27,Granite Juice Bar,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00314,2026-07-27,Granite Juice Bar,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00323,2026-07-27,North Gate Market,CL-DE-500,Descaler 500ml,2,12.50,0,paid
+W202607-00325,2026-07-27,Granite Juice Bar,EQ-JU-600,Milk Jug 600ml,5,18.75,0,paid
+W202607-00325,2026-07-27,Granite Juice Bar,BI-AL-200,Almond Biscotti 200g,6,5.30,0,paid
+W202607-00357,2026-07-27,Tidewater Roasters,TE-CH-050,Chamomile Tea 50g,1,4.30,15,paid
+W202607-00357,2026-07-27,Tidewater Roasters,CL-DE-500,Descaler 500ml,4,12.50,15,paid
+W202607-00363,2026-07-27,Juniper Diner,EQ-JU-600,Milk Jug 600ml,1,18.75,0,paid
+W202607-00376,2026-07-27,Tidewater Eatery,CF-ES-500,Espresso Roast 500g,1,16.30,0,paid
+W202607-00416,2026-07-27,Golden Diner,EQ-JU-600,Milk Jug 600ml,2,18.75,0,paid
+W202607-00418,2026-07-27,Meadow Tea Room,MI-OA-1L,Oat Drink Barista 1L,3,2.70,10,paid
+W202607-00009,2026-07-28,Willow Juice Bar,BI-CH-200,Chocolate Cookies 200g,5,4.70,0,paid
+W202607-00012,2026-07-28,Bramble Canteen,TE-GR-100,Green Tea Loose 100g,2,6.90,0,paid
+W202607-00033,2026-07-28,Brick Lane Tea Room,TE-GR-100,Green Tea Loose 100g,1,6.90,15,paid
+W202607-00033,2026-07-28,Brick Lane Tea Room,BI-CH-200,Chocolate Cookies 200g,1,4.70,15,paid
+W202607-00033,2026-07-28,Brick Lane Tea Room,TE-CH-050,Chamomile Tea 50g,4,4.30,15,paid
+W202607-00065,2026-07-28,Sunny Roasters,SY-VA-750,Vanilla Syrup 750ml,5,11.10,10,paid
+W202607-00070,2026-07-28,Tidewater Pantry,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00070,2026-07-28,Tidewater Pantry,CU-LI-12,Cup Lids 12oz x50,4,3.15,0,paid
+W202607-00120,2026-07-28,Foxglove Espresso,CL-DE-500,Descaler 500ml,5,12.50,0,paid
+W202607-00205,2026-07-28,Tidewater Pantry,CF-ES-500,Espresso Roast 500g,2,16.30,5,paid
+W202607-00205,2026-07-28,Tidewater Pantry,SY-CA-750,Caramel Syrup 750ml,1,11.10,5,paid
+W202607-00270,2026-07-28,Old Mill Kitchen,TE-GR-100,Green Tea Loose 100g,3,6.90,10,paid
+W202607-00316,2026-07-28,Blue Diner,FI-PA-100,Paper Filters x100,5,3.90,0,paid
+W202607-00316,2026-07-28,Blue Diner,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00319,2026-07-28,Bramble Canteen,FI-PA-100,Paper Filters x100,2,3.90,0,paid
+W202607-00383,2026-07-28,Crêperie Belle-Île,TE-GR-100,Green Tea Loose 100g,3,6.90,5,paid
+W202607-00410,2026-07-28,Tidewater Coffee Bar,FI-PA-100,Paper Filters x100,1,3.90,10,paid
+W202607-00410,2026-07-28,Tidewater Coffee Bar,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,10,paid
+W202607-00410,2026-07-28,Tidewater Coffee Bar,CF-DC-250,Decaf Beans 250g,6,9.70,10,paid
+W202607-00439,2026-07-28,Sunny Juice Bar,CF-ES-500,Espresso Roast 500g,4,16.30,5,paid
+W202607-00453,2026-07-28,Old Mill Juice Bar,FI-PA-100,Paper Filters x100,4,3.90,0,paid
+W202607-00001,2026-07-29,Thistle Roasters,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00017,2026-07-29,Brick Lane Tea Room,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+W202607-00024,2026-07-29,Tidewater Pantry,MI-OA-1L,Oat Drink Barista 1L,1,2.70,15,paid
+W202607-00035,2026-07-29,Little Roasters,CF-HB-250,House Blend Beans 250g,3,8.90,15,paid
+W202607-00035,2026-07-29,Little Roasters,SY-CA-750,Caramel Syrup 750ml,2,11.10,15,paid
+W202607-00104,2026-07-29,Willow Juice Bar,TE-CH-050,Chamomile Tea 50g,2,4.30,10,paid
+W202607-00104,2026-07-29,Willow Juice Bar,TE-GR-100,Green Tea Loose 100g,1,6.90,10,paid
+W202607-00113,2026-07-29,Granite Juice Bar,SY-VA-750,Vanilla Syrup 750ml,2,11.10,5,paid
+W202607-00113,2026-07-29,Granite Juice Bar,CF-DC-250,Decaf Beans 250g,4,9.70,5,paid
+W202607-00206,2026-07-29,Sunny Deli,SY-CA-750,Caramel Syrup 750ml,5,11.10,0,paid
+W202607-00210,2026-07-29,North Gate Cafe,CU-PA-12,Paper Cups 12oz x50,8,7.45,0,paid
+W202607-00217,2026-07-29,Corner Cafe,TE-GR-100,Green Tea Loose 100g,2,6.90,0,paid
+W202607-00217,2026-07-29,Corner Cafe,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00259,2026-07-29,Juniper Coffee Bar,BI-AL-200,Almond Biscotti 200g,4,5.30,15,paid
+W202607-00295,2026-07-29,Meadow Tea Room,EQ-JU-600,Milk Jug 600ml,4,18.75,15,paid
+W202607-00329,2026-07-29,Harbor Espresso,CU-PA-12,Paper Cups 12oz x50,2,7.45,15,paid
+W202607-00334,2026-07-29,Golden Juice Bar,CU-LI-12,Cup Lids 12oz x50,5,3.15,10,paid
+W202607-00334,2026-07-29,Golden Juice Bar,TE-CH-050,Chamomile Tea 50g,4,4.30,10,paid
+W202607-00334,2026-07-29,Golden Juice Bar,FI-PA-100,Paper Filters x100,2,3.90,10,paid
+W202607-00372,2026-07-29,Willow Juice Bar,SY-CA-750,Caramel Syrup 750ml,1,11.10,10,paid
+W202607-00372,2026-07-29,Willow Juice Bar,CF-DC-250,Decaf Beans 250g,2,9.70,10,paid
+W202607-00015,2026-07-30,Amber Espresso,TE-GR-100,Green Tea Loose 100g,1,6.90,5,paid
+W202607-00090,2026-07-30,Old Mill Eatery,EQ-JU-600,Milk Jug 600ml,4,18.75,0,paid
+W202607-00124,2026-07-30,Sunny Eatery,MI-OA-1L,Oat Drink Barista 1L,2,2.70,5,paid
+W202607-00124,2026-07-30,Sunny Eatery,CF-HB-1K,House Blend Beans 1kg,1,29.50,5,paid
+W202607-00124,2026-07-30,Sunny Eatery,MI-AL-1L,Almond Drink 1L,4,2.90,5,paid
+W202607-00137,2026-07-30,Thistle Roasters,CU-PA-12,Paper Cups 12oz x50,4,7.45,0,paid
+W202607-00137,2026-07-30,Thistle Roasters,BI-AL-200,Almond Biscotti 200g,1,5.30,0,paid
+W202607-00156,2026-07-30,Riverside Canteen,CF-DC-250,Decaf Beans 250g,3,9.70,0,paid
+W202607-00156,2026-07-30,Riverside Canteen,CU-LI-12,Cup Lids 12oz x50,4,3.15,0,paid
+W202607-00156,2026-07-30,Riverside Canteen,CF-ES-500,Espresso Roast 500g,5,16.30,0,paid
+W202607-00195,2026-07-30,Golden Coffee Bar,MI-OA-1L,Oat Drink Barista 1L,1,2.70,10,paid
+W202607-00195,2026-07-30,Golden Coffee Bar,SY-CA-750,Caramel Syrup 750ml,1,11.10,10,paid
+W202607-00202,2026-07-30,Kettle Kitchen,SY-VA-750,Vanilla Syrup 750ml,3,11.10,5,paid
+W202607-00202,2026-07-30,Kettle Kitchen,CF-HB-250,House Blend Beans 250g,2,8.90,5,paid
+W202607-00228,2026-07-30,Willow Pantry,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+W202607-00228,2026-07-30,Willow Pantry,TE-CH-050,Chamomile Tea 50g,1,4.30,0,paid
+W202607-00233,2026-07-30,Café Lumière,CF-HB-1K,House Blend Beans 1kg,5,29.50,0,paid
+W202607-00233,2026-07-30,Café Lumière,BI-CH-200,Chocolate Cookies 200g,3,4.70,0,paid
+W202607-00233,2026-07-30,Café Lumière,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00254,2026-07-30,North Gate Bakery,TE-CH-050,Chamomile Tea 50g,2,4.30,0,paid
+W202607-00255,2026-07-30,Willow Bakery,TE-GR-100,Green Tea Loose 100g,4,6.90,15,paid
+W202607-00255,2026-07-30,Willow Bakery,EQ-GR-01,Hand Grinder,1,64.90,15,paid
+W202607-00291,2026-07-30,Old Mill Canteen,EQ-JU-600,Milk Jug 600ml,3,18.75,5,paid
+W202607-00360,2026-07-30,Maple Market,SY-CA-750,Caramel Syrup 750ml,2,11.10,0,paid
+W202607-00370,2026-07-30,Willow Diner,TE-EB-100,Breakfast Tea Loose 100g,4,5.70,10,paid
+W202607-00423,2026-07-30,Tidewater Pantry,CF-HB-1K,House Blend Beans 1kg,1,29.50,0,paid
+W202607-00423,2026-07-30,Tidewater Pantry,TE-CH-050,Chamomile Tea 50g,3,4.30,0,paid
+W202607-00434,2026-07-30,Tidewater Pantry,SY-VA-750,Vanilla Syrup 750ml,1,11.10,12.5,paid
+W202607-00434,2026-07-30,Tidewater Pantry,CF-HB-250,House Blend Beans 250g,1,8.90,12.5,paid
+W202607-00434,2026-07-30,Tidewater Pantry,BI-AL-200,Almond Biscotti 200g,8,5.30,12.5,paid
+W202607-00018,2026-07-31,Bäckerei Sonnenhof,TE-GR-100,Green Tea Loose 100g,3,6.90,0,paid
+W202607-00025,2026-07-31,Sunny Eatery,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00025,2026-07-31,Sunny Eatery,CU-PA-12,Paper Cups 12oz x50,5,7.45,0,paid
+W202607-00043,2026-07-31,North Gate Canteen,MI-OA-1L,Oat Drink Barista 1L,1,2.70,0,paid
+W202607-00043,2026-07-31,North Gate Canteen,EQ-GR-01,Hand Grinder,1,64.90,0,paid
+W202607-00063,2026-07-31,Amber Tea Room,SY-VA-750,Vanilla Syrup 750ml,3,11.10,0,paid
+W202607-00063,2026-07-31,Amber Tea Room,MI-AL-1L,Almond Drink 1L,1,2.90,0,paid
+W202607-00198,2026-07-31,Sunny Cafe,SY-VA-750,Vanilla Syrup 750ml,6,11.10,5,paid
+W202607-00198,2026-07-31,Sunny Cafe,CF-HB-1K,House Blend Beans 1kg,1,29.50,5,paid
+W202607-00203,2026-07-31,Tidewater Pantry,EQ-JU-600,Milk Jug 600ml,2,18.75,5,paid
+W202607-00203,2026-07-31,Tidewater Pantry,SY-CA-750,Caramel Syrup 750ml,2,11.10,5,paid
+W202607-00211,2026-07-31,Willow Pantry,TE-EB-100,Breakfast Tea Loose 100g,3,5.70,5,paid
+W202607-00223,2026-07-31,Tidewater Pantry,FI-PA-100,Paper Filters x100,3,3.90,10,paid
+W202607-00306,2026-07-31,Kettle Espresso,BI-CH-200,Chocolate Cookies 200g,8,4.70,0,paid
+W202607-00306,2026-07-31,Kettle Espresso,SY-CA-750,Caramel Syrup 750ml,5,11.10,0,paid
+W202607-00306,2026-07-31,Kettle Espresso,CF-HB-250,House Blend Beans 250g,2,8.90,0,paid
+W202607-00425,2026-07-31,Golden Diner,SY-CA-750,Caramel Syrup 750ml,6,11.10,0,paid
+W202607-00425,2026-07-31,Golden Diner,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+W202607-00445,2026-07-31,Blue Market,CU-PA-12,Paper Cups 12oz x50,2,7.45,0,paid
+W202607-00445,2026-07-31,Blue Market,CF-DC-250,Decaf Beans 250g,3,9.70,0,paid

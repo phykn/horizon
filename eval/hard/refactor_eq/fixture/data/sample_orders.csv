@@ -1,0 +1,45 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+S202611-001,2026-11-01,Fjord Coffee Bar,TE-EB-100,Breakfast Tea Loose 100g,5,5.70,10,paid
+S202611-001,2026-11-01,Fjord Coffee Bar,EQ-TA-58,Tamper 58mm,1,24.00,0,paid
+S202611-010,2026-11-03,Cobalt Coworking,MI-AL-1L,Almond Drink 1L,5,2.90,10,paid
+S202611-010,2026-11-03,Cobalt Coworking,EQ-TA-58,Tamper 58mm,2,24.00,0,paid
+S202611-013,2026-11-05,Fjord Coffee Bar,TE-EB-100,Breakfast Tea Loose 100g,2,5.70,10,paid
+S202611-013,2026-11-05,Fjord Coffee Bar,CU-LI-12,Cup Lids 12oz x50,4,3.15,0,paid
+S202611-018,2026-11-05,Acme Office Pantry,BI-CH-200,Chocolate Cookies 200g,3,4.70,0,paid
+S202611-018,2026-11-05,Acme Office Pantry,MI-AL-1L,Almond Drink 1L,4,2.90,0,paid
+S202611-002,2026-11-06,Evergreen Deli,EQ-TA-58,Tamper 58mm,4,24.00,0,paid
+S202611-002,2026-11-06,Evergreen Deli,CL-DE-500,Descaler 500ml,3,12.50,0,paid
+S202611-016,2026-11-07,Cobalt Coworking,CF-HB-250,House Blend Beans 250g,3,8.90,0,paid
+S202611-016,2026-11-07,Cobalt Coworking,BI-AL-200,Almond Biscotti 200g,4,5.30,10,paid
+S202611-009,2026-11-08,Birch Street Cafe,CU-LI-12,Cup Lids 12oz x50,3,3.15,0,paid
+S202611-009,2026-11-08,Birch Street Cafe,BI-AL-200,Almond Biscotti 200g,3,5.30,10,paid
+S202611-015,2026-11-09,Birch Street Cafe,BI-CH-200,Chocolate Cookies 200g,2,4.70,0,paid
+S202611-015,2026-11-09,Birch Street Cafe,EQ-TA-58,Tamper 58mm,2,24.00,10,paid
+S202611-022,2026-11-09,Cobalt Coworking,SY-VA-750,Vanilla Syrup 750ml,5,11.10,10,paid
+S202611-019,2026-11-10,Fjord Coffee Bar,BI-CH-200,Chocolate Cookies 200g,4,4.70,10,refunded
+S202611-019,2026-11-10,Fjord Coffee Bar,FI-PA-100,Paper Filters x100,1,3.90,10,refunded
+S202611-006,2026-11-11,Acme Office Pantry,TE-EB-100,Breakfast Tea Loose 100g,1,5.70,10,paid
+S202611-007,2026-11-14,Fjord Coffee Bar,BI-CH-200,Chocolate Cookies 200g,1,4.70,10,refunded
+S202611-007,2026-11-14,Fjord Coffee Bar,CU-PA-12,Paper Cups 12oz x50,3,7.45,0,refunded
+S202611-014,2026-11-14,Evergreen Deli,SY-CA-750,Caramel Syrup 750ml,5,11.10,0,paid
+S202611-014,2026-11-14,Evergreen Deli,MI-AL-1L,Almond Drink 1L,5,2.90,0,paid
+S202611-024,2026-11-15,Acme Office Pantry,CF-HB-1K,House Blend Beans 1kg,5,29.50,10,paid
+S202611-024,2026-11-15,Acme Office Pantry,CF-HB-250,House Blend Beans 250g,4,8.90,0,paid
+S202611-008,2026-11-16,Evergreen Deli,SY-VA-750,Vanilla Syrup 750ml,2,11.10,10,paid
+S202611-008,2026-11-16,Evergreen Deli,CL-DE-500,Descaler 500ml,5,12.50,10,paid
+S202611-020,2026-11-18,Evergreen Deli,TE-GR-100,Green Tea Loose 100g,3,6.90,0,paid
+S202611-020,2026-11-18,Evergreen Deli,TE-EB-100,Breakfast Tea Loose 100g,3,5.70,10,paid
+S202611-003,2026-11-20,Birch Street Cafe,TE-CH-050,Chamomile Tea 50g,5,4.30,0,paid
+S202611-003,2026-11-20,Birch Street Cafe,FI-PA-100,Paper Filters x100,4,3.90,10,paid
+S202611-017,2026-11-23,Birch Street Cafe,CF-HB-1K,House Blend Beans 1kg,4,29.50,10,paid
+S202611-017,2026-11-23,Birch Street Cafe,CU-PA-12,Paper Cups 12oz x50,4,7.45,0,paid
+S202611-012,2026-11-26,Acme Office Pantry,CF-HB-1K,House Blend Beans 1kg,3,29.50,10,paid
+S202611-012,2026-11-26,Acme Office Pantry,BI-CH-200,Chocolate Cookies 200g,4,4.70,10,paid
+S202611-021,2026-11-27,Birch Street Cafe,CF-DC-250,Decaf Beans 250g,4,9.70,0,paid
+S202611-021,2026-11-27,Birch Street Cafe,CF-HB-1K,House Blend Beans 1kg,3,29.50,10,paid
+S202611-023,2026-11-27,Birch Street Cafe,EQ-TA-58,Tamper 58mm,4,24.00,10,paid
+S202611-023,2026-11-27,Birch Street Cafe,CL-DE-500,Descaler 500ml,4,12.50,0,paid
+S202611-005,2026-11-28,Birch Street Cafe,CF-DC-250,Decaf Beans 250g,5,9.70,10,paid
+S202611-005,2026-11-28,Birch Street Cafe,CF-DC-250,Decaf Beans 250g,1,9.70,0,paid
+S202611-004,2026-11-29,Cobalt Coworking,CF-ES-500,Espresso Roast 500g,2,16.30,10,paid
+S202611-011,2026-11-30,Birch Street Cafe,SY-CA-750,Caramel Syrup 750ml,2,11.10,10,paid

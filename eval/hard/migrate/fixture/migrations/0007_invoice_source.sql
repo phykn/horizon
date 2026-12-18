@@ -1,0 +1,1 @@
+ALTER TABLE invoices ADD COLUMN source TEXT NOT NULL DEFAULT 'app';

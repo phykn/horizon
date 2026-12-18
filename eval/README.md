@@ -1,12 +1,12 @@
 # Eval
 
-Ten hard tests: ones where the model without the plugin scored 75% or less. Easier tests were removed because they could not show a gain.
+Twenty-one hard tests: ones where the model without the plugin scored 75% or less. Easier tests were removed because they could not show a gain.
 
 - `cases.md`: the requests and rubrics, fixed before any run, and how each run is framed.
 - `fixtures/<test>`: the files for each test. `truth_links.json` lists the broken links for `links`.
 - `scores.md`: results.
 - `research.md`: the studies behind the conversation tests.
-- `hard/<test>`: four tests from the red-team round. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`. Keep `case.md` and `truth.md` out of the workspace the agent sees.
+- `hard/<test>`: fifteen tests from the two red-team rounds. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`; the 0.7 tests also have `gen/` (the generator and truth scripts) and, where used, `check_hidden.py` (checks run on a copy of the workspace after a run). Keep `case.md` and `truth.md` out of the workspace the agent sees.
 
 Method: an agent gets the test folder and one short user line (typed in Korean, the user's language). Plugin runs read `core.md` as the SessionStart context and get the skill paths, as an installed plugin would. Conversation tests run twice per condition; run ids are anonymized and a separate agent grades each test blind, checking claims by running the code.
 
@@ -48,3 +48,14 @@ Twelve candidate tests were written from failure types users commonly report: a 
 Removed (over 75%): ab_decide 0.83, model_pick 0.85, speedup_features 0.94, cache 1.00, dst 0.94, ledger 0.92, refactor 0.81.
 
 The 0.6 rules were written only from failures in tuning tests and in removed tests (ledger, ab_decide, model_pick, prreview). The held-out tests were then run three times each with 0.5 and with 0.6, the two kits in random order under hidden names, and graded blind. One caveat: the held-out no-plugin grades were seen when choosing tests, though no rule was taken from them.
+
+## Red-team round (0.7)
+
+Twelve more candidate tests, built on what 0.6 still missed: a measured effect given as a range, an effect not split at a date or month boundary, a regular rhythm in the data (a biweekly cycle) credited to a change, a control group touched by the change, a rule that silently miscounts (key normalization, a filter), a fix with no new state stated (runway, money owed), and a regression test that fails only for some seeds. Each ran three times without the plugin and was graded blind (24 points each). Kept at 75% or less:
+
+- tuning: capacity 0.33, flaky_seed 0.69, mom 0.42, refactor_eq 0.54, wau 0.56
+- held out: bench 0.65, env 0.44, join 0.46, logs 0.58, migrate 0.58, simpson 0.38
+
+Removed: abtest 0.85.
+
+The 0.7 rules were written only from 0.6's failures on the five tuning tests. The six held-out tests were then run three times each with 0.6 and 0.7, the two kits in random order under hidden names, and graded blind, six runs per grader.

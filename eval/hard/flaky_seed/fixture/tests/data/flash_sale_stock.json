@@ -1,0 +1,28 @@
+{
+  "prices": {
+    "CHAIR-MAT-L": 52.0,
+    "CLIP-BIN-32": 0.45,
+    "KB-ERGO-65": 89.0,
+    "LAMP-LED-DK": 39.0,
+    "MOUSE-WL-2": 24.0,
+    "NOTE-A5-DOT": 6.9,
+    "PAD-A4-80": 3.5,
+    "PEN-GEL-05": 1.2,
+    "PEN-GEL-07": 1.2,
+    "STAPLER-24": 11.5,
+    "TAPE-19-CLR": 2.1
+  },
+  "stock": {
+    "CHAIR-MAT-L": 30,
+    "CLIP-BIN-32": 900,
+    "KB-ERGO-65": 28,
+    "LAMP-LED-DK": 45,
+    "MOUSE-WL-2": 80,
+    "NOTE-A5-DOT": 160,
+    "PAD-A4-80": 220,
+    "PEN-GEL-05": 350,
+    "PEN-GEL-07": 400,
+    "STAPLER-24": 60,
+    "TAPE-19-CLR": 300
+  }
+}

@@ -1,0 +1,1093 @@
+# logfile app=shopfront host=app-agg-01 format=logfmt sampler=probabilistic rate=0.1 opened=2026-12-13T00:00:00.000Z
+2026-12-13T00:02:00.811Z level=ERROR service=billing req=b954161b3e5c msg="webhook signature invalid"
+2026-12-13T00:02:12.188Z level=INFO service=worker req=7f6ac2cb9448 msg="job done search.reindex" dur_ms=1755
+2026-12-13T00:07:00.604Z level=INFO service=api req=da67966e4a8e msg="GET /v1/catalog 404" dur_ms=377
+2026-12-13T00:09:24.830Z level=INFO service=api req=549621292b4a msg="GET /v1/orders 200" dur_ms=387
+2026-12-13T00:09:53.730Z level=ERROR service=api req=8f986e715ff7 msg="upstream 503 from inventory"
+2026-12-13T00:13:52.518Z level=INFO service=worker req=8b93730ab769 msg="job done search.reindex" dur_ms=1581
+2026-12-13T00:13:54.307Z level=INFO service=api req=e9d4370708b0 msg="POST /v1/orders 200" dur_ms=12
+2026-12-13T00:14:42.363Z level=WARN service=api req=3af3692ae564 msg="client error 429 rate limited"
+2026-12-13T00:14:43.953Z level=INFO service=auth req=1cfba73d0f99 msg="token refreshed"
+2026-12-13T00:15:33.075Z level=INFO service=worker req=779ee080ff7c msg="job done export.csv" dur_ms=5196
+2026-12-13T00:17:20.310Z level=INFO service=worker req=0d8506cc6b6b msg="job done search.reindex" dur_ms=8431
+2026-12-13T00:23:17.458Z level=INFO service=api req=f94eafe0b691 msg="GET /v1/catalog 200" dur_ms=183
+2026-12-13T00:24:44.564Z level=INFO service=api req=f619a640e52c msg="GET /v1/cart 200" dur_ms=338
+2026-12-13T00:26:27.156Z level=WARN service=auth req=31f848bfc6a4 msg="retrying request after transient error"
+2026-12-13T00:29:24.937Z level=INFO service=api req=b717e26dfe6d msg="GET /v1/cart 200" dur_ms=42
+2026-12-13T00:32:36.661Z level=INFO service=billing req=c310bc1a5f11 msg="invoice issued" amount_cents=2432
+2026-12-13T00:32:44.704Z level=INFO service=api req=5ef16934c606 msg="POST /v1/orders 200" dur_ms=148
+2026-12-13T00:36:45.806Z level=INFO service=api req=7670722c1aea msg="GET /v1/catalog 200" dur_ms=202
+2026-12-13T00:40:21.313Z level=INFO service=api req=c72cb726bbb0 msg="POST /v1/cart/items 201" dur_ms=356
+2026-12-13T00:44:38.527Z level=INFO service=billing req=b6ea980f4c28 msg="invoice issued" amount_cents=3311
+2026-12-13T00:46:02.459Z level=INFO service=api req=0548a9e567a2 msg="POST /v1/cart/items 200" dur_ms=394
+2026-12-13T00:49:50.730Z level=INFO service=worker req=ed995234ffa1 msg="job done email.send" dur_ms=4937
+2026-12-13T00:56:11.551Z level=INFO service=billing req=dd6c95622a37 msg="invoice issued" amount_cents=1041
+2026-12-13T00:57:16.168Z level=INFO service=worker req=30ef1a525437 msg="job done invoice.render" dur_ms=744
+2026-12-13T00:57:48.046Z level=INFO service=billing req=3957eb4f4feb msg="invoice issued" amount_cents=36659
+2026-12-13T01:03:00.596Z level=INFO service=api req=5fb64c7b4cf9 msg="GET /v1/cart 200" dur_ms=251
+2026-12-13T01:03:57.215Z level=INFO service=billing req=5c13e99a6a72 msg="invoice issued" amount_cents=44924
+2026-12-13T01:07:12.567Z level=INFO service=api req=b130c27d19d2 msg="GET /v1/catalog 200" dur_ms=132
+2026-12-13T01:09:36.789Z level=WARN service=auth req=403f2d79b0ea msg="slow ldap response"
+2026-12-13T01:14:46.683Z level=INFO service=api req=d5a82300978c msg="POST /v1/cart/items 200" dur_ms=80
+2026-12-13T01:15:22.826Z level=INFO service=api req=640bc8093dd5 msg="GET /v1/cart 200" dur_ms=11
+2026-12-13T01:18:30.968Z level=INFO service=auth req=a1c24efa66e8 msg="token refreshed"
+2026-12-13T01:18:45.824Z level=INFO service=billing req=ef5487315586 msg="charge ok" amount_cents=9526
+2026-12-13T01:18:50.278Z level=INFO service=api req=738382816fa4 msg="GET /v1/catalog 200" dur_ms=60
+2026-12-13T01:19:25.099Z level=INFO service=api req=20960444d214 msg="POST /v1/cart/items 200" dur_ms=239
+2026-12-13T01:20:10.325Z level=WARN service=auth req=362e058c0062 msg="slow ldap response"
+2026-12-13T01:21:36.417Z level=INFO service=api req=224dfdfe7662 msg="GET /v1/catalog 200" dur_ms=308
+2026-12-13T01:24:21.234Z level=INFO service=api req=dcbb409af8c3 msg="GET /v1/orders/{id} 200" dur_ms=87
+2026-12-13T01:24:25.170Z level=INFO service=billing req=41e8cafc2e7e msg="invoice issued" amount_cents=15315
+2026-12-13T01:24:38.776Z level=INFO service=worker req=b3b252be6d91 msg="job done invoice.render" dur_ms=2144
+2026-12-13T01:25:14.764Z level=WARN service=auth req=9aeaeb345516 msg="slow ldap response"
+2026-12-13T01:25:51.016Z level=INFO service=worker req=7bc3da9165aa msg="cache stats" hit_ratio=0.61
+2026-12-13T01:25:59.219Z level=INFO service=billing req=2b4573ae0a3d msg="invoice issued" amount_cents=11911
+2026-12-13T01:29:52.467Z level=INFO service=worker req=9fefbbf083f5 msg="job done email.send" dur_ms=7531
+2026-12-13T01:30:15.543Z level=INFO service=api req=a9fe5168f234 msg="POST /v1/cart/items 200" dur_ms=107
+2026-12-13T01:32:01.569Z level=INFO service=api req=50d9c285f1a3 msg="GET /v1/orders/{id} 200" dur_ms=148
+2026-12-13T01:32:03.500Z level=INFO service=api req=3645bb648ccc msg="GET /v1/orders/{id} 200" dur_ms=271
+2026-12-13T01:36:57.198Z level=INFO service=billing req=b47390078682 msg="invoice issued" amount_cents=19430
+2026-12-13T01:41:15.517Z level=INFO service=api req=f51c889c7a50 msg="GET /v1/orders/{id} 200" dur_ms=221
+2026-12-13T01:44:42.411Z level=INFO service=worker req=c696ad899662 msg="job done search.reindex" dur_ms=2158
+2026-12-13T01:48:29.511Z level=INFO service=api req=edcac13a8a62 msg="GET /v1/catalog 200" dur_ms=260
+2026-12-13T01:48:48.623Z level=INFO service=worker req=0baefeb8326d msg="job done email.send" dur_ms=8203
+2026-12-13T01:53:06.202Z level=INFO service=worker req=6edc0431433d msg="job done search.reindex" dur_ms=7999
+2026-12-13T01:53:17.395Z level=WARN service=api req=c2a7544df9ae msg="slow request"
+2026-12-13T01:56:03.936Z level=INFO service=api req=b9b8e6ba7c84 msg="GET /v1/orders/{id} 200" dur_ms=17
+2026-12-13T01:57:17.305Z level=INFO service=billing req=b19d49b56ffe msg="refund ok" amount_cents=408
+2026-12-13T01:58:44.293Z level=ERROR service=api req=e3f9c357f675 msg="unhandled exception in handler"
+2026-12-13T01:58:58.100Z level=WARN service=auth req=7b42bee49b21 msg="retrying request after transient error"
+2026-12-13T02:01:00.746Z level=INFO service=api req=5ac5d40e404e msg="GET /v1/orders/{id} 200" dur_ms=194
+2026-12-13T02:01:03.883Z level=INFO service=api req=1af342da6c90 msg="GET /v1/catalog 200" dur_ms=61
+2026-12-13T02:01:30.537Z level=INFO service=worker req=1de7cc5879a5 msg="job done thumb.resize" dur_ms=7278
+2026-12-13T02:08:31.687Z level=INFO service=billing req=5ab0c89015eb msg="charge ok" amount_cents=26512
+2026-12-13T02:09:26.379Z level=WARN service=auth req=1bef84e18a84 msg="slow ldap response"
+2026-12-13T02:12:14.688Z level=INFO service=api req=86b4c51cbe5d msg="POST /v1/cart/items 200" dur_ms=292
+2026-12-13T02:14:38.016Z level=INFO service=api req=f055956f04e3 msg="POST /v1/cart/items 200" dur_ms=341
+2026-12-13T02:16:44.075Z level=INFO service=api req=84731eb0232d msg="GET /v1/orders 200" dur_ms=140
+2026-12-13T02:17:45.629Z level=INFO service=api req=cece94cbf04e msg="GET /v1/orders/{id} 200" dur_ms=152
+2026-12-13T02:18:14.176Z level=INFO service=billing req=b1427cea5b3f msg="charge ok" amount_cents=26182
+2026-12-13T02:22:10.137Z level=WARN service=auth req=25faa2e1be3a msg="retrying request after transient error"
+2026-12-13T02:23:04.359Z level=INFO service=api req=7fa5eedad692 msg="GET /v1/catalog 200" dur_ms=376
+2026-12-13T02:23:34.136Z level=WARN service=auth req=443e04bdf415 msg="retrying request after transient error"
+2026-12-13T02:24:23.686Z level=INFO service=api req=844822740b7c msg="POST /v1/orders 200" dur_ms=365
+2026-12-13T02:24:25.955Z level=INFO service=worker req=fd52c3267cfb msg="job done email.send" dur_ms=3260
+2026-12-13T02:27:00.921Z level=INFO service=api req=a3315fad8850 msg="GET /v1/orders 200" dur_ms=320
+2026-12-13T02:32:20.589Z level=INFO service=api req=a78917a125ff msg="GET /v1/orders/{id} 200" dur_ms=352
+2026-12-13T02:33:27.179Z level=INFO service=worker req=5754b4e6e998 msg="job done export.csv" dur_ms=2284
+2026-12-13T02:36:11.428Z level=WARN service=api req=cd9e83bceef8 msg="client error 429 rate limited"
+2026-12-13T02:37:53.738Z level=INFO service=billing req=009c6a4e7815 msg="refund ok" amount_cents=24302
+2026-12-13T02:38:36.530Z level=ERROR service=api req=d87177c0f07c msg="upstream 503 from inventory"
+2026-12-13T02:39:33.943Z level=INFO service=auth req=07477373e13a msg="logout"
+2026-12-13T02:43:12.375Z level=INFO service=api req=a617d5d5f9bf msg="POST /v1/orders 200" dur_ms=308
+2026-12-13T02:44:40.854Z level=INFO service=api req=954c4c3d050b msg="GET /v1/catalog 200" dur_ms=357
+2026-12-13T02:46:02.993Z level=INFO service=api req=8ba603253c3e msg="cache stats" hit_ratio=0.90
+2026-12-13T02:46:44.636Z level=WARN service=auth req=2042f86cd4fa msg="retrying request after transient error"
+2026-12-13T02:48:14.515Z level=INFO service=worker req=35554bc78a0c msg="job done email.send" dur_ms=8012
+2026-12-13T02:48:29.005Z level=INFO service=api req=aec589ebfcbd msg="cache stats" hit_ratio=0.81
+2026-12-13T02:49:38.387Z level=WARN service=api req=cbd97097c2dc msg="slow request"
+2026-12-13T02:50:53.609Z level=WARN service=auth req=ad14ad74ef83 msg="slow ldap response"
+2026-12-13T02:52:10.619Z level=WARN service=auth req=2375ec2d852a msg="slow ldap response"
+2026-12-13T02:53:15.437Z level=DEBUG service=api req=5943dcc04bc8 msg="cache stats" hit_ratio=0.83
+2026-12-13T02:53:43.066Z level=WARN service=auth req=ebbfab8fc3fc msg="retrying request after transient error"
+2026-12-13T02:54:48.576Z level=WARN service=auth req=ecc67a30863a msg="retrying request after transient error"
+2026-12-13T02:54:55.127Z level=INFO service=api req=e2c3c5f5bee7 msg="GET /v1/orders 200" dur_ms=34
+2026-12-13T02:55:18.524Z level=ERROR service=worker req=27bcb1a2509b msg="job timeout after 30s" job=email.send
+2026-12-13T02:59:37.183Z level=INFO service=billing req=f3999e022cde msg="charge ok" amount_cents=16050
+2026-12-13T02:59:48.759Z level=ERROR service=auth req=430d83117bda msg="ldap bind error"
+2026-12-13T03:00:19.122Z level=INFO service=api req=eadab3ef4772 msg="GET /v1/catalog 200" dur_ms=35
+2026-12-13T03:03:36.670Z level=INFO service=api req=99eeba39ebd4 msg="POST /v1/orders 200" dur_ms=362
+2026-12-13T03:04:33.920Z level=WARN service=auth req=ceb3a3d7c853 msg="retrying request after transient error"
+2026-12-13T03:05:05.563Z level=WARN service=auth req=2013926d2e55 msg="retrying request after transient error"
+2026-12-13T03:06:22.253Z level=WARN service=auth req=7fdab7417081 msg="retrying request after transient error"
+2026-12-13T03:08:22.411Z level=ERROR service=worker req=50614e305e8d msg="job timeout after 30s" job=invoice.render
+2026-12-13T03:09:21.209Z level=INFO service=api req=709960491034 msg="GET /v1/cart 200" dur_ms=173
+2026-12-13T03:09:53.542Z level=INFO service=auth req=a999aec04bb1 msg="logout"
+2026-12-13T03:11:03.586Z level=INFO service=auth req=7341db399cde msg="token refreshed"
+2026-12-13T03:14:25.542Z level=INFO service=api req=b3db3cbd0917 msg="GET /v1/orders 200" dur_ms=23
+2026-12-13T03:16:57.450Z level=INFO service=api req=76e6eada11ed msg="POST /v1/cart/items 200" dur_ms=383
+2026-12-13T03:17:13.605Z level=ERROR service=billing req=4a2a95583676 msg="webhook signature invalid"
+2026-12-13T03:21:41.904Z level=ERROR service=api req=de624ff6e936 msg="unhandled exception in handler"
+2026-12-13T03:21:45.482Z level=INFO service=api req=f7b24e2a2712 msg="GET /v1/catalog 200" dur_ms=322
+2026-12-13T03:22:25.468Z level=INFO service=auth req=d3866cf39bec msg="logout"
+2026-12-13T03:25:56.151Z level=INFO service=auth req=389aeaaa19f4 msg="logout"
+2026-12-13T03:27:06.748Z level=INFO service=worker req=e4a3630ff473 msg="job done email.send" dur_ms=7803
+2026-12-13T03:28:11.734Z level=INFO service=api req=0c3343f0bf99 msg="GET /v1/orders 200" dur_ms=300
+2026-12-13T03:28:15.247Z level=INFO service=api req=6613de298132 msg="GET /v1/orders/{id} 200" dur_ms=235
+2026-12-13T03:28:29.363Z level=WARN service=auth req=db3339f2db16 msg="retrying request after transient error"
+2026-12-13T03:33:09.056Z level=WARN service=auth req=a667484045ed msg="retrying request after transient error"
+2026-12-13T03:33:33.961Z level=INFO service=api req=650112d82c06 msg="GET /v1/catalog 200" dur_ms=290
+2026-12-13T03:35:39.742Z level=INFO service=api req=8a4f8e80cc85 msg="GET /v1/orders 200" dur_ms=272
+2026-12-13T03:35:57.828Z level=ERROR service=worker req=edd299959976 msg="job failed: retries exhausted" job=email.send
+2026-12-13T03:37:34.730Z level=INFO service=api req=e0dc50fa14ac msg="GET /v1/orders 200" dur_ms=199
+2026-12-13T03:38:24.243Z level=WARN service=auth req=fc06c95f14b2 msg="retrying request after transient error"
+2026-12-13T03:39:00.813Z level=INFO service=api req=8f777bec457e msg="GET /v1/catalog 200" dur_ms=30
+2026-12-13T03:44:28.316Z level=INFO service=worker req=0c9e4f0636d2 msg="job done thumb.resize" dur_ms=1195
+2026-12-13T03:45:09.880Z level=ERROR service=api req=dc4d0cb2b3de msg="db query timeout"
+2026-12-13T03:45:28.673Z level=ERROR service=api req=9a197b941c0f msg="upstream 503 from inventory"
+2026-12-13T03:48:49.481Z level=WARN service=auth req=9438989c9b61 msg="slow ldap response"
+2026-12-13T03:53:05.822Z level=INFO service=api req=e1c699b81139 msg="GET /v1/orders 200" dur_ms=368
+2026-12-13T03:53:44.759Z level=WARN service=auth req=cbce181ec0b1 msg="retrying request after transient error"
+2026-12-13T03:54:55.020Z level=INFO service=api req=2e9ed5bf36c8 msg="GET /v1/cart 200" dur_ms=167
+2026-12-13T03:57:46.275Z level=INFO service=api req=1fd2315a9a88 msg="GET /v1/catalog 200" dur_ms=11
+2026-12-13T03:57:52.275Z level=WARN service=api req=bd3533cf262d msg="slow request"
+2026-12-13T04:02:09.524Z level=ERROR service=worker req=a91066962fbf msg="job failed: retries exhausted" job=search.reindex
+2026-12-13T04:05:43.755Z level=INFO service=api req=9a0a73434442 msg="GET /v1/cart 404" dur_ms=343
+2026-12-13T04:05:44.059Z level=ERROR service=auth req=7e17d3c3cdb5 msg="token validation failed"
+2026-12-13T04:05:49.376Z level=INFO service=api req=1baf19137609 msg="cache stats" hit_ratio=0.56
+2026-12-13T04:06:17.392Z level=INFO service=auth req=20bc45a3f620 msg="login ok"
+2026-12-13T04:07:12.736Z level=INFO service=api req=631bf831765c msg="GET /v1/cart 200" dur_ms=308
+2026-12-13T04:08:01.362Z level=INFO service=auth req=011473d87880 msg="token refreshed"
+2026-12-13T04:08:33.352Z level=INFO service=api req=2cb52619a5c3 msg="GET /v1/orders/{id} 200" dur_ms=275
+2026-12-13T04:08:56.073Z level=INFO service=api req=281614b5c793 msg="GET /v1/cart 200" dur_ms=188
+2026-12-13T04:10:45.158Z level=INFO service=worker req=b4ef538e81d6 msg="job done search.reindex" dur_ms=1801
+2026-12-13T04:16:01.480Z level=INFO service=auth req=50ed3b45ceb7 msg="logout"
+2026-12-13T04:17:13.206Z level=INFO service=api req=0ea8f916c052 msg="GET /v1/cart 200" dur_ms=369
+2026-12-13T04:20:18.880Z level=INFO service=worker req=6db6e9550716 msg="job done export.csv" dur_ms=2477
+2026-12-13T04:20:43.134Z level=WARN service=auth req=da85d79542fe msg="retrying request after transient error"
+2026-12-13T04:27:25.673Z level=INFO service=api req=b81c5e166c93 msg="GET /v1/orders/{id} 201" dur_ms=228
+2026-12-13T04:28:08.750Z level=INFO service=api req=9e5d7fb22c34 msg="POST /v1/cart/items 404" dur_ms=181
+2026-12-13T04:28:27.995Z level=ERROR service=worker req=cb945d374783 msg="job failed: retries exhausted" job=invoice.render
+2026-12-13T04:34:36.829Z level=WARN service=auth req=792b42b0f5a4 msg="slow ldap response"
+2026-12-13T04:35:27.981Z level=INFO service=billing req=81a71f3579d0 msg="charge ok" amount_cents=20995
+2026-12-13T04:35:40.972Z level=ERROR service=worker req=c57d6c6d2d15 msg="job failed: retries exhausted" job=thumb.resize
+2026-12-13T04:36:03.515Z level=INFO service=api req=3da17d9ed6c0 msg="GET /v1/cart 200" dur_ms=132
+2026-12-13T04:37:27.878Z level=INFO service=auth req=066960268307 msg="login ok"
+2026-12-13T04:40:27.190Z level=INFO service=api req=da4bec59b7d0 msg="POST /v1/cart/items 200" dur_ms=206
+2026-12-13T04:50:26.148Z level=INFO service=api req=4c82d0ae0b89 msg="POST /v1/cart/items 200" dur_ms=48
+2026-12-13T04:51:37.744Z level=INFO service=api req=664ca8ef4fc4 msg="POST /v1/orders 200" dur_ms=228
+2026-12-13T04:52:41.029Z level=WARN service=auth req=992a378257a8 msg="slow ldap response"
+2026-12-13T04:56:48.242Z level=INFO service=worker req=cddf0d72effd msg="job done export.csv" dur_ms=7893
+2026-12-13T04:57:37.082Z level=INFO service=worker req=a06bcd589655 msg="job done export.csv" dur_ms=4916
+2026-12-13T05:00:19.140Z level=WARN service=auth req=0e00ccac3415 msg="retrying request after transient error"
+2026-12-13T05:00:25.246Z level=INFO service=api req=8949a02afcc2 msg="POST /v1/cart/items 200" dur_ms=394
+2026-12-13T05:02:04.722Z level=INFO service=billing req=3f3c8d1e17eb msg="invoice issued" amount_cents=9073
+2026-12-13T05:02:16.373Z level=INFO service=api req=aa80f439e223 msg="GET /v1/orders 200" dur_ms=364
+2026-12-13T05:03:21.978Z level=INFO service=worker req=cd4a4f121720 msg="job done thumb.resize" dur_ms=1203
+2026-12-13T05:04:02.973Z level=INFO service=api req=b0fdc814cf53 msg="POST /v1/cart/items 200" dur_ms=53
+2026-12-13T05:04:29.874Z level=INFO service=api req=f49182128e6b msg="GET /v1/orders 200" dur_ms=226
+2026-12-13T05:05:28.706Z level=INFO service=api req=53bf924ae157 msg="GET /v1/catalog 200" dur_ms=259
+2026-12-13T05:08:35.601Z level=INFO service=auth req=fa71bc103da9 msg="logout"
+2026-12-13T05:09:36.556Z level=ERROR service=api req=bd3de725c79c msg="db query timeout"
+2026-12-13T05:12:37.602Z level=INFO service=worker req=7b79ee7a2d64 msg="job done thumb.resize" dur_ms=6127
+2026-12-13T05:13:41.003Z level=WARN service=auth req=aacf02bd78c8 msg="slow ldap response"
+2026-12-13T05:15:47.150Z level=INFO service=worker req=f2fe2f6e0a0c msg="job done export.csv" dur_ms=8092
+2026-12-13T05:15:55.670Z level=INFO service=api req=4e26d05c1c73 msg="GET /v1/cart 200" dur_ms=226
+2026-12-13T05:18:01.193Z level=INFO service=worker req=f33d4c42d491 msg="job done thumb.resize" dur_ms=5535
+2026-12-13T05:23:40.691Z level=INFO service=worker req=94ec8aa2bccc msg="cache stats" hit_ratio=0.24
+2026-12-13T05:26:47.923Z level=INFO service=api req=4fb388cac0ca msg="POST /v1/cart/items 200" dur_ms=79
+2026-12-13T05:26:52.724Z level=INFO service=api req=9101cf3a5369 msg="GET /v1/orders 200" dur_ms=348
+2026-12-13T05:26:55.808Z level=WARN service=auth req=2f885effa1e6 msg="retrying request after transient error"
+2026-12-13T05:30:04.389Z level=INFO service=worker req=48414899a4d1 msg="job done thumb.resize" dur_ms=158
+2026-12-13T05:32:12.218Z level=INFO service=worker req=c6206ab84927 msg="job done invoice.render" dur_ms=5689
+2026-12-13T05:32:55.228Z level=INFO service=api req=9e98bb84ea96 msg="GET /v1/orders 200" dur_ms=41
+2026-12-13T05:32:58.575Z level=ERROR service=api req=79e7a4ac9d11 msg="unhandled exception in handler"
+2026-12-13T05:34:04.361Z level=INFO service=api req=10020f635f9c msg="GET /v1/orders/{id} 200" dur_ms=139
+2026-12-13T05:44:22.691Z level=INFO service=api req=859da65761e2 msg="GET /v1/orders/{id} 200" dur_ms=132
+2026-12-13T05:48:20.943Z level=ERROR service=api req=3143c6fcc9a7 msg="db query timeout"
+2026-12-13T05:49:20.084Z level=WARN service=auth req=9548048975fe msg="slow ldap response"
+2026-12-13T05:49:39.649Z level=INFO service=billing req=65ff5d3febf8 msg="invoice issued" amount_cents=35141
+2026-12-13T05:51:02.455Z level=WARN service=auth req=1e36b9c5ef04 msg="retrying request after transient error"
+2026-12-13T05:54:30.615Z level=INFO service=api req=089327e8103d msg="POST /v1/orders 200" dur_ms=224
+2026-12-13T05:55:29.548Z level=INFO service=api req=08fe3fe7f2de msg="cache stats" hit_ratio=0.41
+2026-12-13T05:56:00.899Z level=INFO service=api req=ad6d97cf594f msg="GET /v1/catalog 200" dur_ms=168
+2026-12-13T05:56:49.849Z level=WARN service=auth req=2459215fc5dd msg="slow ldap response"
+2026-12-13T06:00:48.935Z level=INFO service=billing req=735af85d6712 msg="refund ok" amount_cents=3892
+2026-12-13T06:02:01.797Z level=INFO service=api req=f78604034df8 msg="POST /v1/cart/items 200" dur_ms=278
+2026-12-13T06:03:51.872Z level=INFO service=api req=d11b88e07d31 msg="POST /v1/orders 200" dur_ms=302
+2026-12-13T06:09:24.884Z level=INFO service=worker req=e5152daf4016 msg="job done search.reindex" dur_ms=1813
+2026-12-13T06:09:47.672Z level=INFO service=worker req=1d7ac4806544 msg="job done search.reindex" dur_ms=4354
+2026-12-13T06:09:48.321Z level=ERROR service=api req=86342b63973d msg="upstream 503 from inventory"
+2026-12-13T06:11:13.092Z level=INFO service=api req=c93710bb0095 msg="GET /v1/orders 200" dur_ms=365
+2026-12-13T06:14:26.361Z level=WARN service=api req=95c896041646 msg="slow request"
+2026-12-13T06:16:36.257Z level=INFO service=api req=ca516062fe0d msg="GET /v1/cart 200" dur_ms=18
+2026-12-13T06:19:42.865Z level=INFO service=api req=06ab4cfd643e msg="cache stats" hit_ratio=0.28
+2026-12-13T06:21:29.632Z level=INFO service=worker req=7a48bdd53998 msg="job done search.reindex" dur_ms=331
+2026-12-13T06:24:52.288Z level=INFO service=api req=b36f933bbb86 msg="GET /v1/orders 200" dur_ms=173
+2026-12-13T06:29:13.636Z level=INFO service=api req=f985fa06e928 msg="GET /v1/orders 200" dur_ms=367
+2026-12-13T06:31:32.471Z level=INFO service=api req=69ecf54c8abd msg="GET /v1/cart 200" dur_ms=390
+2026-12-13T06:32:44.513Z level=INFO service=api req=673de793f92a msg="GET /v1/orders 201" dur_ms=97
+2026-12-13T06:36:59.633Z level=INFO service=worker req=1a0283ca491c msg="job done email.send" dur_ms=7455
+2026-12-13T06:43:09.588Z level=INFO service=api req=c969741ffb3c msg="GET /v1/orders/{id} 200" dur_ms=80
+2026-12-13T06:43:37.276Z level=INFO service=api req=6f16820bea72 msg="GET /v1/cart 200" dur_ms=146
+2026-12-13T06:44:03.628Z level=INFO service=billing req=4b0bd8b59e2b msg="invoice issued" amount_cents=21553
+2026-12-13T06:47:11.533Z level=INFO service=api req=6f42d4a56d71 msg="GET /v1/orders 200" dur_ms=396
+2026-12-13T06:47:33.903Z level=WARN service=auth req=81df0764f8ad msg="slow ldap response"
+2026-12-13T06:48:25.324Z level=INFO service=api req=82b3c8a46fd4 msg="GET /v1/orders 200" dur_ms=234
+2026-12-13T06:50:10.102Z level=INFO service=api req=f3351366e27d msg="POST /v1/cart/items 200" dur_ms=80
+2026-12-13T06:50:23.660Z level=INFO service=billing req=f9183748a11f msg="charge ok" amount_cents=14101
+2026-12-13T06:50:54.412Z level=INFO service=api req=46bef4dda3b7 msg="GET /v1/orders 200" dur_ms=287
+2026-12-13T06:51:04.113Z level=INFO service=worker req=223a808df7a6 msg="job done search.reindex" dur_ms=6054
+2026-12-13T06:59:32.862Z level=INFO service=api req=df6eb3287f75 msg="POST /v1/cart/items 200" dur_ms=222
+2026-12-13T07:04:07.968Z level=WARN service=auth req=8b82d81ec600 msg="slow ldap response"
+2026-12-13T07:05:17.240Z level=INFO service=api req=ba6c30533c14 msg="GET /v1/orders 200" dur_ms=224
+2026-12-13T07:10:25.254Z level=ERROR service=auth req=965586e423b1 msg="ldap bind error"
+2026-12-13T07:13:49.779Z level=INFO service=auth req=09f0f9d853a1 msg="token refreshed"
+2026-12-13T07:18:30.454Z level=INFO service=api req=9b6e4b009333 msg="GET /v1/catalog 200" dur_ms=28
+2026-12-13T07:20:04.291Z level=INFO service=api req=e18c8538b0d5 msg="GET /v1/orders/{id} 200" dur_ms=9
+2026-12-13T07:20:21.098Z level=WARN service=auth req=7a5ab4065b92 msg="slow ldap response"
+2026-12-13T07:22:02.170Z level=INFO service=api req=beba002e7b6d msg="GET /v1/orders/{id} 404" dur_ms=77
+2026-12-13T07:23:59.333Z level=ERROR service=api req=74b92be8fbbf msg="db query timeout"
+2026-12-13T07:26:25.351Z level=INFO service=api req=4bc4804ef24a msg="GET /v1/orders/{id} 200" dur_ms=65
+2026-12-13T07:28:25.638Z level=INFO service=api req=f31a245a11a1 msg="GET /v1/orders 200" dur_ms=342
+2026-12-13T07:31:00.880Z level=INFO service=worker req=f5a601a0ea17 msg="job done search.reindex" dur_ms=2027
+2026-12-13T07:33:05.492Z level=INFO service=api req=4f85c67b8388 msg="POST /v1/orders 200" dur_ms=132
+2026-12-13T07:34:48.835Z level=INFO service=worker req=d14982e23890 msg="job done thumb.resize" dur_ms=3221
+2026-12-13T07:35:10.218Z level=ERROR service=api req=aee407bf8bd8 msg="upstream 503 from inventory"
+2026-12-13T07:39:57.961Z level=ERROR service=api req=95a1cb2d8872 msg="db query timeout"
+2026-12-13T07:40:50.104Z level=INFO service=api req=dceb9948aaed msg="GET /v1/cart 200" dur_ms=290
+2026-12-13T07:42:01.812Z level=INFO service=api req=e0d74657ccaf msg="GET /v1/orders/{id} 200" dur_ms=100
+2026-12-13T07:49:44.144Z level=INFO service=api req=647128078bba msg="GET /v1/catalog 200" dur_ms=29
+2026-12-13T07:50:52.571Z level=INFO service=api req=ea45e0a0c13b msg="GET /v1/orders/{id} 200" dur_ms=170
+2026-12-13T07:57:06.276Z level=INFO service=billing req=8eb5a3f73778 msg="refund ok" amount_cents=17850
+2026-12-13T08:03:56.349Z level=INFO service=api req=e92662246e03 msg="GET /v1/orders/{id} 200" dur_ms=282
+2026-12-13T08:04:13.082Z level=INFO service=api req=1610e255910d msg="GET /v1/cart 200" dur_ms=285
+2026-12-13T08:05:26.662Z level=INFO service=api req=554c54bbd18f msg="GET /v1/orders 200" dur_ms=282
+2026-12-13T08:06:06.607Z level=INFO service=worker req=a8acb92af825 msg="job done thumb.resize" dur_ms=1233
+2026-12-13T08:06:45.533Z level=INFO service=billing req=861f13783ef7 msg="refund ok" amount_cents=24233
+2026-12-13T08:06:55.259Z level=INFO service=worker req=edf3793d05e8 msg="job done export.csv" dur_ms=8063
+2026-12-13T08:07:51.043Z level=ERROR service=auth req=107cb467d12d msg="ldap bind error"
+2026-12-13T08:08:05.109Z level=INFO service=auth req=d78c15bbd451 msg="token refreshed"
+2026-12-13T08:08:40.791Z level=INFO service=billing req=9088d75a5a5a msg="refund ok" amount_cents=45328
+2026-12-13T08:09:11.228Z level=INFO service=api req=86a715f748df msg="GET /v1/catalog 200" dur_ms=190
+2026-12-13T08:10:50.544Z level=INFO service=auth req=afa6f744b19d msg="token refreshed"
+2026-12-13T08:13:43.252Z level=INFO service=api req=e4bf2b0586f2 msg="GET /v1/catalog 200" dur_ms=250
+2026-12-13T08:14:37.420Z level=WARN service=auth req=7191aba36848 msg="slow ldap response"
+2026-12-13T08:16:04.445Z level=INFO service=auth req=9a82511aae41 msg="token refreshed"
+2026-12-13T08:16:57.863Z level=INFO service=worker req=3123f42e79b8 msg="job done export.csv" dur_ms=5589
+2026-12-13T08:17:19.108Z level=DEBUG service=api req=13772f81b4b3 msg="cache stats" hit_ratio=0.57
+2026-12-13T08:17:40.918Z level=INFO service=api req=d4932e58d89b msg="POST /v1/orders 200" dur_ms=103
+2026-12-13T08:18:40.821Z level=INFO service=api req=2e06b21f21fd msg="POST /v1/orders 200" dur_ms=217
+2026-12-13T08:19:04.248Z level=INFO service=api req=89c86043ef9e msg="GET /v1/cart 200" dur_ms=227
+2026-12-13T08:19:47.932Z level=INFO service=api req=ae6d016fce33 msg="cache stats" hit_ratio=0.13
+2026-12-13T08:20:25.113Z level=DEBUG service=worker req=a7f31010e815 msg="cache stats" hit_ratio=0.62
+2026-12-13T08:21:26.571Z level=DEBUG service=worker req=526425248bb1 msg="cache stats" hit_ratio=0.09
+2026-12-13T08:22:11.919Z level=INFO service=api req=e0b0ee01aec1 msg="GET /v1/catalog 200" dur_ms=8
+2026-12-13T08:22:21.007Z level=INFO service=billing req=535ffd290331 msg="invoice issued" amount_cents=3770
+2026-12-13T08:23:15.980Z level=INFO service=api req=806268064df2 msg="POST /v1/cart/items 200" dur_ms=99
+2026-12-13T08:27:26.798Z level=INFO service=api req=c3c4966e84ca msg="GET /v1/orders 200" dur_ms=54
+2026-12-13T08:27:26.804Z level=INFO service=api req=3b0067bc6fc7 msg="GET /v1/orders 200" dur_ms=353
+2026-12-13T08:27:32.277Z level=INFO service=api req=fbbe3b5eab10 msg="POST /v1/orders 404" dur_ms=248
+2026-12-13T08:28:30.176Z level=INFO service=worker req=7c139c9decd5 msg="job done invoice.render" dur_ms=1901
+2026-12-13T08:28:40.792Z level=INFO service=billing req=414af8123265 msg="charge ok" amount_cents=3511
+2026-12-13T08:30:01.421Z level=INFO service=api req=c16c2b265ea0 msg="POST /v1/cart/items 200" dur_ms=113
+2026-12-13T08:31:03.738Z level=INFO service=api req=4119d497908d msg="GET /v1/orders/{id} 200" dur_ms=252
+2026-12-13T08:31:10.382Z level=INFO service=api req=9565e03e4c86 msg="GET /v1/orders/{id} 200" dur_ms=176
+2026-12-13T08:32:24.328Z level=WARN service=auth req=02b313f22551 msg="retrying request after transient error"
+2026-12-13T08:33:28.400Z level=INFO service=worker req=5b3a2c64e169 msg="job done email.send" dur_ms=1009
+2026-12-13T08:34:48.344Z level=INFO service=billing req=eebfe4f7438c msg="charge ok" amount_cents=27228
+2026-12-13T08:35:20.957Z level=INFO service=worker req=a2e66e810e72 msg="job done invoice.render" dur_ms=5969
+2026-12-13T08:36:11.829Z level=INFO service=api req=477b656845c7 msg="POST /v1/orders 404" dur_ms=381
+2026-12-13T08:39:35.141Z level=INFO service=api req=07230223fee0 msg="POST /v1/orders 200" dur_ms=80
+2026-12-13T08:39:43.502Z level=INFO service=api req=94aa536d7910 msg="GET /v1/cart 200" dur_ms=151
+2026-12-13T08:40:08.684Z level=INFO service=worker req=8cd4b6cb5db8 msg="job done email.send" dur_ms=4060
+2026-12-13T08:40:09.332Z level=INFO service=api req=bf468da02a3d msg="GET /v1/orders 200" dur_ms=51
+2026-12-13T08:40:20.866Z level=INFO service=auth req=4efba6d05e62 msg="token refreshed"
+2026-12-13T08:41:04.435Z level=INFO service=api req=08dcbe404801 msg="GET /v1/orders 200" dur_ms=376
+2026-12-13T08:41:34.303Z level=INFO service=api req=223d852f41ed msg="GET /v1/cart 200" dur_ms=158
+2026-12-13T08:43:46.976Z level=INFO service=api req=b7e228deec11 msg="GET /v1/cart 200" dur_ms=187
+2026-12-13T08:43:54.338Z level=INFO service=worker req=f3bd1522c5b9 msg="job done search.reindex" dur_ms=7440
+2026-12-13T08:44:28.906Z level=ERROR service=billing req=15285eec96b6 msg="charge declined: processor error"
+2026-12-13T08:44:37.240Z level=INFO service=auth req=d2b50d40784f msg="token refreshed"
+2026-12-13T08:45:14.069Z level=INFO service=billing req=80e72880bee6 msg="refund ok" amount_cents=7168
+2026-12-13T08:47:19.733Z level=WARN service=api req=3d1232f1f969 msg="client error 429 rate limited"
+2026-12-13T08:48:02.896Z level=INFO service=api req=1d9da6113656 msg="GET /v1/orders/{id} 200" dur_ms=213
+2026-12-13T08:48:22.646Z level=INFO service=billing req=f773f8d3eebf msg="refund ok" amount_cents=15721
+2026-12-13T08:48:36.477Z level=INFO service=api req=e4eae41aaf79 msg="GET /v1/orders 200" dur_ms=12
+2026-12-13T08:48:58.146Z level=INFO service=api req=4e0c504658aa msg="POST /v1/orders 200" dur_ms=303
+2026-12-13T08:49:29.968Z level=INFO service=api req=38919011cdf1 msg="GET /v1/cart 200" dur_ms=324
+2026-12-13T08:51:12.251Z level=INFO service=auth req=2efeaeecd7cd msg="login ok"
+2026-12-13T08:51:47.692Z level=INFO service=billing req=a495c52ffef8 msg="invoice issued" amount_cents=1535
+2026-12-13T08:52:16.858Z level=INFO service=api req=335832fb60e5 msg="POST /v1/orders 200" dur_ms=110
+2026-12-13T08:52:24.692Z level=INFO service=worker req=89566f525fa0 msg="job done export.csv" dur_ms=4440
+2026-12-13T08:52:35.976Z level=INFO service=api req=81349df53372 msg="GET /v1/orders/{id} 200" dur_ms=144
+2026-12-13T08:52:38.645Z level=INFO service=api req=1154979004b6 msg="GET /v1/cart 200" dur_ms=267
+2026-12-13T08:54:31.751Z level=INFO service=api req=0e0bdea760a1 msg="GET /v1/catalog 200" dur_ms=67
+2026-12-13T08:55:14.380Z level=INFO service=worker req=66e6369da156 msg="job done search.reindex" dur_ms=8087
+2026-12-13T08:55:19.576Z level=INFO service=api req=a83ab9d8bbcf msg="GET /v1/orders/{id} 201" dur_ms=154
+2026-12-13T08:56:06.152Z level=INFO service=api req=948db418d2fd msg="GET /v1/orders 200" dur_ms=49
+2026-12-13T08:57:40.686Z level=INFO service=api req=0bb2ab20d22e msg="GET /v1/catalog 200" dur_ms=235
+2026-12-13T08:58:18.431Z level=INFO service=worker req=81153a7d421c msg="job done email.send" dur_ms=7171
+2026-12-13T08:59:00.942Z level=INFO service=worker req=f498321cd0c9 msg="job done email.send" dur_ms=8253
+2026-12-13T09:00:33.339Z level=INFO service=worker req=7f043f3f0cca msg="job done search.reindex" dur_ms=1013
+2026-12-13T09:01:32.765Z level=INFO service=api req=0fdbe3d66713 msg="GET /v1/orders 200" dur_ms=177
+2026-12-13T09:01:43.355Z level=INFO service=api req=9cf3fd61d033 msg="GET /v1/orders/{id} 200" dur_ms=70
+2026-12-13T09:02:18.287Z level=WARN service=auth req=116bde17fcc2 msg="retrying request after transient error"
+2026-12-13T09:02:27.046Z level=ERROR service=api req=4612f1d9cb29 msg="unhandled exception in handler"
+2026-12-13T09:03:33.957Z level=INFO service=worker req=43e80b1cc194 msg="job done search.reindex" dur_ms=1250
+2026-12-13T09:05:04.098Z level=INFO service=api req=b28ce4f539e2 msg="GET /v1/cart 200" dur_ms=73
+2026-12-13T09:05:21.437Z level=INFO service=worker req=626aedf36e5b msg="job done search.reindex" dur_ms=6229
+2026-12-13T09:06:13.563Z level=INFO service=worker req=52b1ac10f66d msg="job done email.send" dur_ms=903
+2026-12-13T09:06:45.043Z level=INFO service=api req=9063cdb97ccd msg="POST /v1/cart/items 200" dur_ms=266
+2026-12-13T09:09:41.071Z level=INFO service=api req=f0b984739abd msg="GET /v1/orders 200" dur_ms=120
+2026-12-13T09:10:27.819Z level=INFO service=api req=9e54c9cd1cc0 msg="POST /v1/orders 200" dur_ms=120
+2026-12-13T09:10:59.246Z level=WARN service=auth req=f88f2c1899ee msg="slow ldap response"
+2026-12-13T09:11:12.855Z level=INFO service=api req=4e7886c62215 msg="GET /v1/orders/{id} 200" dur_ms=19
+2026-12-13T09:12:18.822Z level=INFO service=api req=b04147017696 msg="POST /v1/orders 200" dur_ms=367
+2026-12-13T09:12:32.780Z level=INFO service=auth req=8ee144f7721f msg="token refreshed"
+2026-12-13T09:13:13.366Z level=INFO service=api req=fc3e1c8063f1 msg="GET /v1/orders/{id} 200" dur_ms=376
+2026-12-13T09:13:55.844Z level=INFO service=api req=ebcdad9b2cd4 msg="GET /v1/catalog 200" dur_ms=104
+2026-12-13T09:14:11.794Z level=INFO service=api req=7153261fc622 msg="POST /v1/cart/items 200" dur_ms=202
+2026-12-13T09:14:33.015Z level=WARN service=auth req=3bf142380918 msg="retrying request after transient error"
+2026-12-13T09:15:31.705Z level=INFO service=api req=5739cb5b5c52 msg="GET /v1/orders 200" dur_ms=128
+2026-12-13T09:15:58.311Z level=INFO service=api req=675c1157b7ab msg="GET /v1/orders 200" dur_ms=194
+2026-12-13T09:16:29.112Z level=INFO service=worker req=78c3bf95691c msg="job done search.reindex" dur_ms=5731
+2026-12-13T09:21:26.610Z level=INFO service=api req=96de1833d201 msg="POST /v1/orders 200" dur_ms=54
+2026-12-13T09:22:15.348Z level=INFO service=worker req=f0dc9c7f8de3 msg="job done search.reindex" dur_ms=5807
+2026-12-13T09:23:03.383Z level=ERROR service=worker req=179e1d86eb3b msg="job failed: retries exhausted" job=export.csv
+2026-12-13T09:23:41.546Z level=INFO service=api req=4badc73d3c1e msg="GET /v1/orders/{id} 200" dur_ms=293
+2026-12-13T09:23:58.653Z level=INFO service=worker req=5b05c1ce6fe1 msg="job done search.reindex" dur_ms=2946
+2026-12-13T09:24:04.876Z level=INFO service=api req=9546b849c5b3 msg="GET /v1/orders/{id} 200" dur_ms=139
+2026-12-13T09:25:20.951Z level=INFO service=api req=8ccee0566f4e msg="POST /v1/orders 200" dur_ms=97
+2026-12-13T09:25:56.840Z level=INFO service=worker req=17c871ed5304 msg="job done thumb.resize" dur_ms=5792
+2026-12-13T09:28:20.625Z level=ERROR service=billing req=a4fbc0716b0f msg="charge declined: processor error"
+2026-12-13T09:29:06.843Z level=WARN service=auth req=49e56b1076ff msg="slow ldap response"
+2026-12-13T09:29:31.098Z level=INFO service=worker req=2fa8b320d0bd msg="job done email.send" dur_ms=2511
+2026-12-13T09:30:53.621Z level=ERROR service=billing req=39a45cd38262 msg="webhook signature invalid"
+2026-12-13T09:31:44.315Z level=INFO service=worker req=bda54b849c7f msg="job done email.send" dur_ms=6407
+2026-12-13T09:32:37.211Z level=DEBUG service=worker req=92593fcc5008 msg="cache stats" hit_ratio=0.67
+2026-12-13T09:35:05.800Z level=INFO service=worker req=ad2176ab5aab msg="job done search.reindex" dur_ms=5859
+2026-12-13T09:35:17.899Z level=INFO service=api req=d78d84015ff0 msg="GET /v1/catalog 200" dur_ms=345
+2026-12-13T09:36:01.586Z level=INFO service=api req=f87d7174f784 msg="GET /v1/orders 200" dur_ms=58
+2026-12-13T09:36:23.436Z level=INFO service=api req=bd832b9566de msg="GET /v1/orders 404" dur_ms=79
+2026-12-13T09:37:43.120Z level=INFO service=auth req=b948040eb8e3 msg="token refreshed"
+2026-12-13T09:41:04.371Z level=INFO service=worker req=44f406bc95a8 msg="job done search.reindex" dur_ms=8227
+2026-12-13T09:41:23.540Z level=WARN service=auth req=e42b690bb348 msg="slow ldap response"
+2026-12-13T09:41:42.593Z level=INFO service=api req=1b12fd0fa0e0 msg="POST /v1/orders 200" dur_ms=386
+2026-12-13T09:42:26.866Z level=WARN service=api req=5676adf68a3c msg="slow request"
+2026-12-13T09:43:41.913Z level=INFO service=api req=3d383f403ce0 msg="GET /v1/orders/{id} 404" dur_ms=309
+2026-12-13T09:43:48.471Z level=INFO service=worker req=2df611d1b387 msg="job done search.reindex" dur_ms=8348
+2026-12-13T09:45:11.038Z level=INFO service=api req=62c045a6d190 msg="GET /v1/orders/{id} 200" dur_ms=285
+2026-12-13T09:45:22.211Z level=INFO service=api req=d55f24c9a56a msg="POST /v1/orders 200" dur_ms=321
+2026-12-13T09:47:36.156Z level=INFO service=api req=c0b20d5ccfee msg="GET /v1/orders/{id} 200" dur_ms=308
+2026-12-13T09:48:25.692Z level=INFO service=api req=391b695c1d2a msg="POST /v1/orders 200" dur_ms=159
+2026-12-13T09:49:53.774Z level=INFO service=worker req=a837a4fa52bd msg="job done email.send" dur_ms=8065
+2026-12-13T09:50:55.309Z level=INFO service=worker req=c98875b8b55f msg="job done search.reindex" dur_ms=8892
+2026-12-13T09:52:12.487Z level=INFO service=worker req=59381ab114bf msg="job done invoice.render" dur_ms=7920
+2026-12-13T09:52:48.091Z level=INFO service=api req=d09ade7d7ea0 msg="GET /v1/cart 200" dur_ms=302
+2026-12-13T09:53:37.655Z level=INFO service=api req=13a665700d9f msg="GET /v1/orders 200" dur_ms=271
+2026-12-13T09:55:28.189Z level=INFO service=api req=be9a83798c82 msg="GET /v1/cart 201" dur_ms=171
+2026-12-13T09:57:42.321Z level=INFO service=auth req=2435958ee6ec msg="logout"
+2026-12-13T09:58:52.469Z level=INFO service=api req=4dd71d627954 msg="GET /v1/catalog 200" dur_ms=322
+2026-12-13T09:59:51.630Z level=INFO service=api req=355f09bad82b msg="GET /v1/orders 200" dur_ms=243
+2026-12-13T09:59:58.964Z level=INFO service=api req=a338d85823eb msg="GET /v1/catalog 200" dur_ms=69
+2026-12-13T10:00:16.039Z level=WARN service=auth req=922d96732870 msg="slow ldap response"
+2026-12-13T10:02:01.552Z level=INFO service=api req=121fd3dc0000 msg="POST /v1/orders 200" dur_ms=58
+2026-12-13T10:03:24.861Z level=INFO service=api req=de89a511328f msg="GET /v1/catalog 200" dur_ms=314
+2026-12-13T10:04:24.940Z level=ERROR service=api req=3bdb9564b882 msg="db query timeout"
+2026-12-13T10:04:52.256Z level=INFO service=api req=3d464e0d439f msg="GET /v1/orders/{id} 200" dur_ms=167
+2026-12-13T10:06:31.119Z level=INFO service=billing req=d9817dfe7fa9 msg="charge ok" amount_cents=1469
+2026-12-13T10:07:08.527Z level=INFO service=api req=69ab7e30b374 msg="GET /v1/orders 200" dur_ms=117
+2026-12-13T10:08:30.523Z level=INFO service=auth req=3b7c3ec57820 msg="token refreshed"
+2026-12-13T10:10:54.618Z level=INFO service=api req=2f09ff4dc168 msg="GET /v1/orders 200" dur_ms=153
+2026-12-13T10:11:22.920Z level=INFO service=api req=3392fe313070 msg="GET /v1/cart 200" dur_ms=178
+2026-12-13T10:13:04.675Z level=INFO service=worker req=42c903ec83e8 msg="job done search.reindex" dur_ms=3127
+2026-12-13T10:13:23.132Z level=INFO service=auth req=6ed5782c9730 msg="token refreshed"
+2026-12-13T10:14:23.494Z level=INFO service=worker req=ab1ab843786d msg="job done invoice.render" dur_ms=4975
+2026-12-13T10:14:58.751Z level=INFO service=api req=edc8a1b749f4 msg="GET /v1/cart 200" dur_ms=266
+2026-12-13T10:17:08.982Z level=WARN service=auth req=2374739c3011 msg="retrying request after transient error"
+2026-12-13T10:19:02.251Z level=INFO service=api req=7fef137be40e msg="POST /v1/cart/items 200" dur_ms=245
+2026-12-13T10:19:26.755Z level=ERROR service=worker req=69055b7138de msg="job failed: retries exhausted" job=export.csv
+2026-12-13T10:21:40.295Z level=INFO service=auth req=743f7122112c msg="login ok"
+2026-12-13T10:23:34.358Z level=ERROR service=worker req=ea79a0f2143f msg="job timeout after 30s" job=export.csv
+2026-12-13T10:25:00.702Z level=INFO service=auth req=87f70894b771 msg="login ok"
+2026-12-13T10:26:53.502Z level=INFO service=api req=4f8ae0652faa msg="GET /v1/catalog 200" dur_ms=350
+2026-12-13T10:27:37.286Z level=INFO service=worker req=acb892f89400 msg="job done thumb.resize" dur_ms=3555
+2026-12-13T10:28:00.820Z level=INFO service=worker req=242f99a3f267 msg="job done export.csv" dur_ms=5798
+2026-12-13T10:28:04.769Z level=INFO service=api req=ace93f4dc3bf msg="GET /v1/orders/{id} 404" dur_ms=297
+2026-12-13T10:28:07.000Z level=INFO service=worker req=9cba03481254 msg="job done email.send" dur_ms=5120
+2026-12-13T10:28:17.276Z level=INFO service=auth req=743405eabeda msg="logout"
+2026-12-13T10:29:30.185Z level=INFO service=api req=48b732889ec3 msg="POST /v1/cart/items 200" dur_ms=364
+2026-12-13T10:29:59.924Z level=INFO service=auth req=893f6075eb4b msg="logout"
+2026-12-13T10:30:15.816Z level=INFO service=api req=31cfe7592c04 msg="GET /v1/cart 200" dur_ms=58
+2026-12-13T10:34:16.597Z level=INFO service=api req=cbee839aff28 msg="POST /v1/orders 200" dur_ms=67
+2026-12-13T10:34:59.195Z level=INFO service=worker req=7e64ab17ce4a msg="job done email.send" dur_ms=1590
+2026-12-13T10:37:25.731Z level=INFO service=api req=5721eafc38e9 msg="POST /v1/orders 200" dur_ms=105
+2026-12-13T10:38:08.226Z level=INFO service=worker req=e80e0b0c34fe msg="job done email.send" dur_ms=4217
+2026-12-13T10:40:11.189Z level=INFO service=worker req=c8b53dab084b msg="job done invoice.render" dur_ms=1854
+2026-12-13T10:40:44.275Z level=WARN service=auth req=e5996cf93f82 msg="slow ldap response"
+2026-12-13T10:41:24.677Z level=ERROR service=api req=1e739aa4ea3c msg="db query timeout"
+2026-12-13T10:42:26.678Z level=WARN service=api req=052ef807d3e6 msg="slow request"
+2026-12-13T10:43:22.339Z level=INFO service=worker req=e065e099b2bc msg="cache stats" hit_ratio=0.63
+2026-12-13T10:45:39.184Z level=INFO service=api req=76fe106c4e30 msg="GET /v1/orders/{id} 200" dur_ms=370
+2026-12-13T10:47:34.706Z level=INFO service=api req=3cdb0898f428 msg="GET /v1/orders 200" dur_ms=308
+2026-12-13T10:48:44.718Z level=INFO service=api req=3393b0ccc421 msg="POST /v1/orders 200" dur_ms=17
+2026-12-13T10:51:12.654Z level=INFO service=api req=ea617e90acd9 msg="GET /v1/catalog 200" dur_ms=49
+2026-12-13T10:51:19.007Z level=INFO service=worker req=f10768d398f9 msg="job done invoice.render" dur_ms=4256
+2026-12-13T10:51:26.249Z level=WARN service=auth req=8d3cf60a7b72 msg="slow ldap response"
+2026-12-13T10:52:06.335Z level=INFO service=api req=9251e8090f70 msg="POST /v1/cart/items 200" dur_ms=370
+2026-12-13T10:53:21.900Z level=WARN service=auth req=b16f60a61c8f msg="retrying request after transient error"
+2026-12-13T10:55:23.331Z level=INFO service=worker req=67b51245d127 msg="job done search.reindex" dur_ms=4356
+2026-12-13T10:55:44.190Z level=INFO service=api req=d2d20f73b2b9 msg="GET /v1/catalog 200" dur_ms=152
+2026-12-13T10:58:34.363Z level=INFO service=api req=466538c7db0a msg="GET /v1/catalog 200" dur_ms=371
+2026-12-13T10:59:40.832Z level=INFO service=api req=649164a5bbd5 msg="GET /v1/orders 200" dur_ms=276
+2026-12-13T11:00:11.391Z level=ERROR service=api req=d44f3ffaa640 msg="db query timeout"
+2026-12-13T11:00:39.401Z level=DEBUG service=api req=d2a9b2c18afa msg="cache stats" hit_ratio=0.39
+2026-12-13T11:01:23.862Z level=ERROR service=api req=dee8dbaf037e msg="db query timeout"
+2026-12-13T11:04:47.786Z level=INFO service=api req=4c38433e5530 msg="GET /v1/catalog 200" dur_ms=128
+2026-12-13T11:07:18.256Z level=INFO service=api req=cfdd93d1cca7 msg="GET /v1/cart 200" dur_ms=271
+2026-12-13T11:09:37.130Z level=INFO service=api req=caa895ab5cf6 msg="GET /v1/catalog 404" dur_ms=95
+2026-12-13T11:13:16.654Z level=INFO service=api req=3e116738303b msg="POST /v1/orders 200" dur_ms=193
+2026-12-13T11:14:00.375Z level=INFO service=api req=139c156ced18 msg="GET /v1/orders 200" dur_ms=34
+2026-12-13T11:14:49.918Z level=INFO service=worker req=885b4a7182c9 msg="job done export.csv" dur_ms=658
+2026-12-13T11:17:43.226Z level=ERROR service=auth req=19fc477e185e msg="token validation failed"
+2026-12-13T11:18:39.773Z level=INFO service=worker req=07521e9ba081 msg="job done invoice.render" dur_ms=8008
+2026-12-13T11:19:12.364Z level=INFO service=auth req=d634c23b4b64 msg="token refreshed"
+2026-12-13T11:19:16.476Z level=WARN service=api req=1879edf644a3 msg="client error 429 rate limited"
+2026-12-13T11:19:53.341Z level=INFO service=worker req=b57bd5f00d89 msg="job done export.csv" dur_ms=7789
+2026-12-13T11:20:26.073Z level=INFO service=auth req=b171d72c7ccd msg="logout"
+2026-12-13T11:21:29.400Z level=INFO service=worker req=a0f01df5ffeb msg="job done export.csv" dur_ms=1910
+2026-12-13T11:23:37.125Z level=INFO service=api req=2c704921129f msg="POST /v1/orders 200" dur_ms=85
+2026-12-13T11:27:41.180Z level=INFO service=worker req=22788b42f2f1 msg="job done thumb.resize" dur_ms=7865
+2026-12-13T11:28:02.473Z level=INFO service=api req=efc20703fe20 msg="GET /v1/orders/{id} 200" dur_ms=142
+2026-12-13T11:31:13.411Z level=INFO service=api req=c762a103318f msg="POST /v1/orders 200" dur_ms=256
+2026-12-13T11:34:02.596Z level=ERROR service=worker req=507c53c18ac1 msg="job timeout after 30s" job=export.csv
+2026-12-13T11:37:12.900Z level=ERROR service=auth req=6b75f80ef29c msg="ldap bind error"
+2026-12-13T11:37:52.361Z level=INFO service=api req=ffccf8c837ee msg="GET /v1/orders 200" dur_ms=202
+2026-12-13T11:38:49.741Z level=INFO service=billing req=2de456a8e74d msg="invoice issued" amount_cents=9506
+2026-12-13T11:40:34.592Z level=INFO service=api req=8a9651242441 msg="GET /v1/cart 200" dur_ms=330
+2026-12-13T11:41:14.991Z level=INFO service=auth req=d9c55e381ef5 msg="token refreshed"
+2026-12-13T11:41:43.098Z level=ERROR service=worker req=42f46a8c604c msg="job timeout after 30s" job=export.csv
+2026-12-13T11:44:31.770Z level=INFO service=api req=77b3e6f44496 msg="GET /v1/orders 200" dur_ms=147
+2026-12-13T11:44:57.068Z level=INFO service=api req=a598f88a6a30 msg="POST /v1/cart/items 200" dur_ms=391
+2026-12-13T11:45:48.016Z level=INFO service=worker req=33e036088b08 msg="job done invoice.render" dur_ms=5753
+2026-12-13T11:47:19.646Z level=INFO service=auth req=0fedac2216d4 msg="login ok"
+2026-12-13T11:48:23.664Z level=ERROR service=api req=c19998a7211b msg="db query timeout"
+2026-12-13T11:49:02.803Z level=INFO service=auth req=3394153f409f msg="login ok"
+2026-12-13T11:49:43.511Z level=INFO service=api req=32eae5394017 msg="GET /v1/orders 200" dur_ms=143
+2026-12-13T11:50:16.172Z level=INFO service=auth req=8d879be55273 msg="login ok"
+2026-12-13T11:50:49.400Z level=INFO service=billing req=64c78f017748 msg="invoice issued" amount_cents=5795
+2026-12-13T11:51:26.721Z level=INFO service=billing req=b5e382f89587 msg="invoice issued" amount_cents=10381
+2026-12-13T11:51:38.397Z level=INFO service=billing req=29d00656054e msg="refund ok" amount_cents=14447
+2026-12-13T11:52:37.771Z level=INFO service=billing req=1d052edabc72 msg="charge ok" amount_cents=28665
+2026-12-13T11:53:02.018Z level=INFO service=auth req=604b6b0cd020 msg="token refreshed"
+2026-12-13T11:54:15.374Z level=INFO service=worker req=ee88d7b05e85 msg="job done thumb.resize" dur_ms=4931
+2026-12-13T11:54:25.647Z level=INFO service=auth req=47a7d210893d msg="logout"
+2026-12-13T11:54:34.062Z level=INFO service=api req=c23a2d3a9d7e msg="GET /v1/orders 200" dur_ms=19
+2026-12-13T12:03:12.649Z level=INFO service=api req=58c12af4172e msg="POST /v1/cart/items 200" dur_ms=56
+2026-12-13T12:03:55.525Z level=INFO service=api req=8360a304f60b msg="GET /v1/orders 200" dur_ms=116
+2026-12-13T12:04:18.034Z level=INFO service=auth req=1bee4f7e68c2 msg="logout"
+2026-12-13T12:04:41.534Z level=INFO service=api req=0d123a138c11 msg="POST /v1/orders 200" dur_ms=16
+2026-12-13T12:04:53.416Z level=INFO service=worker req=85f90c650dc0 msg="job done search.reindex" dur_ms=2213
+2026-12-13T12:05:15.378Z level=INFO service=worker req=f13f99a2beb8 msg="job done search.reindex" dur_ms=1722
+2026-12-13T12:06:14.653Z level=INFO service=worker req=faab0bc0f821 msg="cache stats" hit_ratio=0.94
+2026-12-13T12:06:47.918Z level=WARN service=auth req=638f26b4c63d msg="retrying request after transient error"
+2026-12-13T12:06:56.162Z level=INFO service=api req=51f268e25c4e msg="GET /v1/catalog 200" dur_ms=10
+2026-12-13T12:07:12.245Z level=ERROR service=auth req=1c7a2835b480 msg="token validation failed"
+2026-12-13T12:07:15.461Z level=INFO service=auth req=7f2023e47836 msg="login ok"
+2026-12-13T12:12:32.749Z level=INFO service=api req=ae35cca62a64 msg="POST /v1/cart/items 200" dur_ms=207
+2026-12-13T12:14:26.122Z level=INFO service=api req=f2ad1e7d26fa msg="GET /v1/orders 200" dur_ms=39
+2026-12-13T12:17:01.258Z level=INFO service=api req=525139f5e83e msg="cache stats" hit_ratio=0.66
+2026-12-13T12:17:08.156Z level=INFO service=billing req=ff88dea9eced msg="charge ok" amount_cents=43820
+2026-12-13T12:19:33.774Z level=INFO service=api req=7fccdc8faf3f msg="POST /v1/cart/items 200" dur_ms=151
+2026-12-13T12:20:26.234Z level=INFO service=api req=7212c64b7408 msg="GET /v1/orders 200" dur_ms=89
+2026-12-13T12:20:37.331Z level=INFO service=billing req=c27ea1b105f6 msg="refund ok" amount_cents=1759
+2026-12-13T12:21:54.620Z level=INFO service=auth req=2a8dfe4bcc6c msg="login ok"
+2026-12-13T12:23:08.544Z level=INFO service=worker req=f5c6a289b189 msg="job done thumb.resize" dur_ms=7297
+2026-12-13T12:23:15.945Z level=INFO service=api req=fea424ff0bc3 msg="POST /v1/orders 200" dur_ms=38
+2026-12-13T12:23:31.654Z level=INFO service=api req=a811220581a5 msg="GET /v1/orders/{id} 200" dur_ms=287
+2026-12-13T12:29:04.932Z level=ERROR service=auth req=51178df131b2 msg="token validation failed"
+2026-12-13T12:29:58.962Z level=INFO service=api req=8803cd10a387 msg="GET /v1/orders 200" dur_ms=175
+2026-12-13T12:31:36.722Z level=INFO service=api req=2ba9b33a5e5e msg="POST /v1/cart/items 200" dur_ms=164
+2026-12-13T12:31:40.876Z level=ERROR service=api req=b5ed430b6742 msg="db query timeout"
+2026-12-13T12:32:02.301Z level=INFO service=api req=e9287bcd322f msg="POST /v1/orders 200" dur_ms=47
+2026-12-13T12:33:13.061Z level=INFO service=api req=8fecc3ba0709 msg="GET /v1/cart 200" dur_ms=37
+2026-12-13T12:33:38.143Z level=WARN service=auth req=95c369372a84 msg="slow ldap response"
+2026-12-13T12:36:05.043Z level=INFO service=api req=a6898a941c15 msg="POST /v1/cart/items 200" dur_ms=345
+2026-12-13T12:36:12.344Z level=INFO service=api req=6920a45beadc msg="GET /v1/orders/{id} 200" dur_ms=167
+2026-12-13T12:36:12.704Z level=INFO service=worker req=69feda044754 msg="job done search.reindex" dur_ms=4666
+2026-12-13T12:37:21.410Z level=INFO service=worker req=5fd4f06269eb msg="job done email.send" dur_ms=4760
+2026-12-13T12:38:42.484Z level=INFO service=api req=47e7ea8e52a4 msg="POST /v1/cart/items 200" dur_ms=65
+2026-12-13T12:39:52.861Z level=INFO service=worker req=afadcb3f299d msg="job done thumb.resize" dur_ms=8012
+2026-12-13T12:39:58.237Z level=INFO service=api req=a0d99fddf860 msg="POST /v1/orders 200" dur_ms=254
+2026-12-13T12:40:17.359Z level=INFO service=billing req=a22d85b58d67 msg="invoice issued" amount_cents=46217
+2026-12-13T12:40:51.833Z level=INFO service=api req=d81ccd783409 msg="GET /v1/catalog 200" dur_ms=94
+2026-12-13T12:40:56.125Z level=INFO service=api req=5a1ad2741358 msg="GET /v1/orders 200" dur_ms=369
+2026-12-13T12:41:24.090Z level=INFO service=api req=efd43989754e msg="GET /v1/cart 200" dur_ms=184
+2026-12-13T12:41:34.823Z level=INFO service=auth req=2b6230c907e3 msg="token refreshed"
+2026-12-13T12:41:36.085Z level=INFO service=api req=ca429d8c4ac1 msg="POST /v1/cart/items 200" dur_ms=133
+2026-12-13T12:42:48.129Z level=INFO service=api req=b5bf6d134e93 msg="GET /v1/catalog 200" dur_ms=370
+2026-12-13T12:43:57.678Z level=INFO service=api req=50f79d5bd888 msg="POST /v1/orders 200" dur_ms=74
+2026-12-13T12:45:51.841Z level=ERROR service=auth req=f2ca89345644 msg="ldap bind error"
+2026-12-13T12:47:34.140Z level=INFO service=worker req=ed347f2a7b30 msg="job done invoice.render" dur_ms=423
+2026-12-13T12:48:23.551Z level=INFO service=auth req=e9e2d37196ee msg="token refreshed"
+2026-12-13T12:49:40.982Z level=INFO service=worker req=230656d3dac3 msg="job done thumb.resize" dur_ms=2453
+2026-12-13T12:49:42.818Z level=INFO service=api req=61d24ac2686b msg="GET /v1/cart 200" dur_ms=307
+2026-12-13T12:50:31.915Z level=INFO service=api req=d1979e17db3d msg="GET /v1/cart 200" dur_ms=179
+2026-12-13T12:52:38.153Z level=INFO service=api req=3808f83198af msg="GET /v1/orders/{id} 200" dur_ms=248
+2026-12-13T12:53:07.363Z level=INFO service=worker req=fb5a4946a41e msg="job done invoice.render" dur_ms=1430
+2026-12-13T12:53:55.729Z level=INFO service=billing req=7ddc2bb92797 msg="charge ok" amount_cents=6304
+2026-12-13T12:54:18.511Z level=INFO service=auth req=f8fc1e4ba633 msg="logout"
+2026-12-13T12:54:48.550Z level=INFO service=billing req=8bec095ce506 msg="invoice issued" amount_cents=994
+2026-12-13T12:56:42.622Z level=INFO service=api req=9c66d4f3dda1 msg="GET /v1/cart 200" dur_ms=180
+2026-12-13T12:56:46.031Z level=INFO service=api req=9b0a088e3a7d msg="GET /v1/orders 200" dur_ms=243
+2026-12-13T12:57:40.763Z level=INFO service=api req=3e4e2e6f4f0b msg="cache stats" hit_ratio=0.06
+2026-12-13T12:59:33.039Z level=WARN service=auth req=0882051a9257 msg="slow ldap response"
+2026-12-13T13:00:44.221Z level=INFO service=api req=62f2c3f46d43 msg="POST /v1/cart/items 200" dur_ms=260
+2026-12-13T13:05:08.436Z level=INFO service=api req=ab051dcdb373 msg="POST /v1/cart/items 200" dur_ms=235
+2026-12-13T13:05:34.164Z level=INFO service=api req=891409ca8a39 msg="GET /v1/catalog 200" dur_ms=150
+2026-12-13T13:10:54.081Z level=ERROR service=worker req=a1c387b5d4c6 msg="job failed: retries exhausted" job=email.send
+2026-12-13T13:11:38.601Z level=INFO service=api req=5f2515495fa3 msg="POST /v1/orders 200" dur_ms=33
+2026-12-13T13:12:42.000Z level=INFO service=auth req=258913dbca39 msg="logout"
+2026-12-13T13:13:06.625Z level=INFO service=api req=75fd2cfbb169 msg="GET /v1/cart 200" dur_ms=248
+2026-12-13T13:14:14.552Z level=INFO service=billing req=f79889349003 msg="charge ok" amount_cents=19369
+2026-12-13T13:17:51.916Z level=INFO service=api req=1955aface90b msg="GET /v1/orders/{id} 200" dur_ms=304
+2026-12-13T13:18:42.562Z level=INFO service=worker req=b454649b9b4b msg="cache stats" hit_ratio=0.44
+2026-12-13T13:18:51.953Z level=ERROR service=api req=a008c4cd7aaa msg="unhandled exception in handler"
+2026-12-13T13:19:34.893Z level=INFO service=api req=bc0d3f7f224e msg="cache stats" hit_ratio=0.58
+2026-12-13T13:20:09.155Z level=INFO service=worker req=a986d0222c20 msg="job done thumb.resize" dur_ms=2647
+2026-12-13T13:22:00.913Z level=INFO service=api req=528c34cdb7db msg="GET /v1/orders 200" dur_ms=179
+2026-12-13T13:24:31.556Z level=INFO service=api req=ee8a41f14c28 msg="GET /v1/orders/{id} 201" dur_ms=116
+2026-12-13T13:24:47.034Z level=INFO service=api req=41f0dc51d691 msg="GET /v1/cart 200" dur_ms=28
+2026-12-13T13:26:56.307Z level=INFO service=api req=6e1f2eeff5d2 msg="POST /v1/orders 200" dur_ms=166
+2026-12-13T13:27:07.899Z level=DEBUG service=api req=197d92a2d514 msg="cache stats" hit_ratio=0.51
+2026-12-13T13:27:21.019Z level=INFO service=api req=789379a1f1fd msg="POST /v1/cart/items 200" dur_ms=39
+2026-12-13T13:27:58.155Z level=ERROR service=worker req=9d6fd895d221 msg="job failed: retries exhausted" job=invoice.render
+2026-12-13T13:28:29.198Z level=INFO service=billing req=b8c11ca8ec92 msg="refund ok" amount_cents=19717
+2026-12-13T13:28:37.082Z level=INFO service=billing req=eb41ba87f6a6 msg="charge ok" amount_cents=18832
+2026-12-13T13:30:13.281Z level=ERROR service=worker req=9f448b001559 msg="job failed: retries exhausted" job=email.send
+2026-12-13T13:30:42.439Z level=INFO service=worker req=c03e380b907e msg="job done email.send" dur_ms=6683
+2026-12-13T13:31:46.209Z level=INFO service=api req=d513cf4a4d7e msg="GET /v1/orders 200" dur_ms=109
+2026-12-13T13:35:16.027Z level=INFO service=billing req=be85f3e4075f msg="invoice issued" amount_cents=22032
+2026-12-13T13:36:26.232Z level=INFO service=worker req=b2dcd05ca9fa msg="cache stats" hit_ratio=0.17
+2026-12-13T13:36:45.858Z level=INFO service=worker req=db6b5944a86e msg="job done export.csv" dur_ms=6831
+2026-12-13T13:36:52.717Z level=INFO service=api req=803244edaf45 msg="GET /v1/cart 200" dur_ms=91
+2026-12-13T13:37:11.659Z level=INFO service=auth req=f330f2538826 msg="login ok"
+2026-12-13T13:37:37.963Z level=INFO service=api req=b6cac09a0a3c msg="POST /v1/orders 200" dur_ms=42
+2026-12-13T13:42:02.330Z level=INFO service=api req=c4a2df99b64d msg="GET /v1/catalog 200" dur_ms=52
+2026-12-13T13:43:00.451Z level=INFO service=api req=0483bddc171a msg="GET /v1/catalog 200" dur_ms=214
+2026-12-13T13:43:45.182Z level=WARN service=auth req=688785a24d4e msg="retrying request after transient error"
+2026-12-13T13:43:54.248Z level=INFO service=auth req=8dd07406171a msg="logout"
+2026-12-13T13:44:42.985Z level=INFO service=api req=f2e90a7c8bc4 msg="POST /v1/orders 200" dur_ms=155
+2026-12-13T13:45:19.999Z level=INFO service=api req=764b4ece5d4a msg="GET /v1/catalog 200" dur_ms=114
+2026-12-13T13:46:52.893Z level=INFO service=api req=f03f8cb29a5b msg="POST /v1/orders 200" dur_ms=380
+2026-12-13T13:49:20.498Z level=INFO service=api req=68128431e61a msg="POST /v1/cart/items 200" dur_ms=292
+2026-12-13T13:50:06.238Z level=INFO service=auth req=2ad72789c088 msg="logout"
+2026-12-13T13:50:15.823Z level=INFO service=worker req=20f4d5c180cd msg="job done search.reindex" dur_ms=3521
+2026-12-13T13:51:00.011Z level=INFO service=worker req=fb5b0fb43c2d msg="job done search.reindex" dur_ms=8914
+2026-12-13T13:51:15.491Z level=ERROR service=api req=467ff1fa0c39 msg="upstream 503 from inventory"
+2026-12-13T13:51:43.125Z level=INFO service=api req=324d287ca1bf msg="GET /v1/cart 200" dur_ms=365
+2026-12-13T13:51:58.547Z level=INFO service=api req=2961cb0b7c58 msg="GET /v1/orders/{id} 200" dur_ms=186
+2026-12-13T13:53:04.924Z level=INFO service=api req=989757a8e26a msg="POST /v1/orders 200" dur_ms=357
+2026-12-13T13:56:51.582Z level=INFO service=worker req=6565be4fea1f msg="job done invoice.render" dur_ms=5611
+2026-12-13T13:57:55.245Z level=INFO service=worker req=c2e0c694b57b msg="job done export.csv" dur_ms=3973
+2026-12-13T13:59:21.819Z level=INFO service=api req=c3d3f29c4bfe msg="GET /v1/catalog 200" dur_ms=187
+2026-12-13T14:00:10.586Z level=INFO service=api req=85c2b094eb73 msg="POST /v1/cart/items 200" dur_ms=128
+2026-12-13T14:00:34.359Z level=INFO service=api req=e504289ebc50 msg="GET /v1/cart 200" dur_ms=143
+2026-12-13T14:01:34.102Z level=INFO service=worker req=8fe81121beb6 msg="job done invoice.render" dur_ms=2516
+2026-12-13T14:01:38.635Z level=INFO service=auth req=c53397a480ba msg="logout"
+2026-12-13T14:02:10.132Z level=INFO service=api req=c6135838cd7c msg="GET /v1/cart 200" dur_ms=387
+2026-12-13T14:03:08.587Z level=INFO service=api req=c0cf28ac2359 msg="POST /v1/orders 200" dur_ms=139
+2026-12-13T14:03:21.314Z level=INFO service=auth req=6e6b6c2706dc msg="logout"
+2026-12-13T14:05:13.800Z level=WARN service=auth req=6eac2f2928c9 msg="retrying request after transient error"
+2026-12-13T14:06:08.716Z level=INFO service=api req=fcc80e5a75cb msg="GET /v1/cart 404" dur_ms=77
+2026-12-13T14:08:01.083Z level=INFO service=billing req=452899f688fc msg="charge ok" amount_cents=3320
+2026-12-13T14:08:05.651Z level=INFO service=api req=3f8412563db3 msg="GET /v1/orders 200" dur_ms=346
+2026-12-13T14:08:16.266Z level=INFO service=api req=324edcc03c6d msg="POST /v1/orders 200" dur_ms=119
+2026-12-13T14:10:51.382Z level=INFO service=api req=35f6d19873f6 msg="cache stats" hit_ratio=0.59
+2026-12-13T14:11:05.551Z level=INFO service=api req=4821b7e7de55 msg="POST /v1/cart/items 200" dur_ms=90
+2026-12-13T14:11:17.014Z level=INFO service=billing req=915785708914 msg="invoice issued" amount_cents=13073
+2026-12-13T14:12:25.620Z level=INFO service=worker req=b4035500c7dc msg="job done export.csv" dur_ms=6259
+2026-12-13T14:13:25.746Z level=INFO service=api req=682f8daab5cc msg="GET /v1/cart 200" dur_ms=203
+2026-12-13T14:14:56.670Z level=INFO service=api req=e35bf36cd469 msg="POST /v1/orders 200" dur_ms=93
+2026-12-13T14:16:00.439Z level=INFO service=api req=81ce54d0d189 msg="POST /v1/cart/items 200" dur_ms=153
+2026-12-13T14:18:24.818Z level=INFO service=api req=3007daeb2bcb msg="GET /v1/orders/{id} 200" dur_ms=61
+2026-12-13T14:18:29.372Z level=INFO service=auth req=025cd66175eb msg="login ok"
+2026-12-13T14:18:57.138Z level=INFO service=billing req=a4a8675edc35 msg="refund ok" amount_cents=37394
+2026-12-13T14:18:58.533Z level=INFO service=auth req=a4b17ecddf01 msg="token refreshed"
+2026-12-13T14:21:06.356Z level=INFO service=worker req=3d4db4b6aebf msg="job done thumb.resize" dur_ms=7739
+2026-12-13T14:23:24.081Z level=INFO service=auth req=28b2f05fe042 msg="login ok"
+2026-12-13T14:24:44.184Z level=INFO service=api req=89ee69a5d9c9 msg="GET /v1/orders 200" dur_ms=252
+2026-12-13T14:24:51.511Z level=WARN service=auth req=3898153282e0 msg="retrying request after transient error"
+2026-12-13T14:25:07.395Z level=INFO service=worker req=c129f0c072d4 msg="job done thumb.resize" dur_ms=4161
+2026-12-13T14:25:26.233Z level=INFO service=api req=09836c58bd8e msg="GET /v1/catalog 200" dur_ms=207
+2026-12-13T14:26:27.557Z level=INFO service=billing req=3602f710e572 msg="charge ok" amount_cents=36445
+2026-12-13T14:29:57.585Z level=INFO service=worker req=69d1a1570303 msg="job done export.csv" dur_ms=985
+2026-12-13T14:30:21.550Z level=WARN service=auth req=199efeff304e msg="slow ldap response"
+2026-12-13T14:30:57.691Z level=INFO service=api req=fa825414577c msg="GET /v1/cart 200" dur_ms=202
+2026-12-13T14:34:02.298Z level=WARN service=auth req=08749c0d5542 msg="retrying request after transient error"
+2026-12-13T14:36:39.026Z level=INFO service=api req=7a715b7a6256 msg="GET /v1/cart 200" dur_ms=334
+2026-12-13T14:37:10.438Z level=WARN service=auth req=64df4504fed0 msg="slow ldap response"
+2026-12-13T14:37:12.964Z level=INFO service=api req=960d218dd897 msg="GET /v1/orders 200" dur_ms=88
+2026-12-13T14:38:27.837Z level=INFO service=worker req=01715bcde636 msg="job done email.send" dur_ms=7530
+2026-12-13T14:40:16.290Z level=INFO service=billing req=024bb5d7d1e5 msg="charge ok" amount_cents=33412
+2026-12-13T14:40:35.617Z level=INFO service=worker req=d340ff40f889 msg="job done search.reindex" dur_ms=7764
+2026-12-13T14:41:33.623Z level=INFO service=api req=538af1087143 msg="POST /v1/cart/items 200" dur_ms=177
+2026-12-13T14:42:48.449Z level=INFO service=api req=53f262a928d2 msg="POST /v1/cart/items 200" dur_ms=218
+2026-12-13T14:44:47.314Z level=INFO service=api req=5aa0529ad6ef msg="GET /v1/catalog 200" dur_ms=208
+2026-12-13T14:45:23.795Z level=ERROR service=api req=f2575e0d94b4 msg="upstream 503 from inventory"
+2026-12-13T14:46:20.234Z level=INFO service=api req=642449381064 msg="POST /v1/cart/items 201" dur_ms=326
+2026-12-13T14:46:44.810Z level=INFO service=api req=965b6d9b16ca msg="POST /v1/cart/items 200" dur_ms=156
+2026-12-13T14:48:45.233Z level=INFO service=api req=f81009d547a9 msg="GET /v1/orders 200" dur_ms=123
+2026-12-13T14:52:02.650Z level=INFO service=worker req=0d5c08fddab8 msg="job done email.send" dur_ms=7033
+2026-12-13T14:52:52.355Z level=INFO service=auth req=02038d864af2 msg="logout"
+2026-12-13T14:54:24.480Z level=INFO service=worker req=5867c849d0e2 msg="job done invoice.render" dur_ms=8225
+2026-12-13T14:54:36.469Z level=WARN service=api req=bc1e2491c881 msg="slow request"
+2026-12-13T14:54:47.490Z level=INFO service=api req=ab85d471a491 msg="POST /v1/cart/items 200" dur_ms=221
+2026-12-13T14:55:46.508Z level=INFO service=api req=1c9ee3882f60 msg="POST /v1/orders 200" dur_ms=256
+2026-12-13T14:55:57.428Z level=INFO service=api req=4b562371d2cd msg="GET /v1/orders/{id} 200" dur_ms=58
+2026-12-13T14:57:34.756Z level=INFO service=api req=7f4d49fa7cc0 msg="GET /v1/catalog 200" dur_ms=388
+2026-12-13T14:59:15.051Z level=INFO service=worker req=20b45a53c2bb msg="job done email.send" dur_ms=377
+2026-12-13T15:00:31.985Z level=WARN service=auth req=2c8d03c28cad msg="retrying request after transient error"
+2026-12-13T15:02:06.244Z level=INFO service=api req=17861c9882ad msg="GET /v1/cart 200" dur_ms=124
+2026-12-13T15:02:17.380Z level=INFO service=auth req=d80f803844d3 msg="token refreshed"
+2026-12-13T15:02:58.920Z level=INFO service=api req=1a78ace53ec8 msg="POST /v1/orders 200" dur_ms=280
+2026-12-13T15:03:36.056Z level=INFO service=worker req=24625009c38a msg="job done email.send" dur_ms=1504
+2026-12-13T15:05:26.894Z level=INFO service=api req=7fcc12a773d4 msg="GET /v1/cart 200" dur_ms=250
+2026-12-13T15:05:32.228Z level=INFO service=api req=38ffc066c050 msg="POST /v1/cart/items 200" dur_ms=37
+2026-12-13T15:07:23.106Z level=INFO service=api req=3af992a322af msg="GET /v1/orders 200" dur_ms=323
+2026-12-13T15:07:29.059Z level=INFO service=api req=87a9338bc569 msg="GET /v1/orders/{id} 200" dur_ms=280
+2026-12-13T15:07:39.227Z level=INFO service=auth req=c914ba1f152f msg="logout"
+2026-12-13T15:07:49.898Z level=INFO service=worker req=62b1fac1d05b msg="job done export.csv" dur_ms=2825
+2026-12-13T15:08:25.101Z level=INFO service=auth req=d5276b8c8e0a msg="login ok"
+2026-12-13T15:08:36.521Z level=INFO service=worker req=5a43b99cfafe msg="job done invoice.render" dur_ms=4755
+2026-12-13T15:08:55.641Z level=INFO service=api req=e0c5127e8948 msg="POST /v1/orders 200" dur_ms=238
+2026-12-13T15:09:54.197Z level=INFO service=api req=93b9ac98f903 msg="GET /v1/catalog 200" dur_ms=35
+2026-12-13T15:10:23.509Z level=INFO service=worker req=835bf8e1919c msg="job done export.csv" dur_ms=581
+2026-12-13T15:10:24.244Z level=INFO service=api req=a773a14513d1 msg="GET /v1/orders 200" dur_ms=95
+2026-12-13T15:10:54.143Z level=INFO service=billing req=63b6ee0310bb msg="invoice issued" amount_cents=3829
+2026-12-13T15:11:05.737Z level=WARN service=auth req=e3e5172fae03 msg="retrying request after transient error"
+2026-12-13T15:12:08.060Z level=INFO service=api req=2cf412dcdd42 msg="POST /v1/orders 404" dur_ms=48
+2026-12-13T15:13:29.334Z level=INFO service=billing req=6d4551778266 msg="charge ok" amount_cents=33054
+2026-12-13T15:14:05.724Z level=INFO service=billing req=ad6263092be1 msg="refund ok" amount_cents=9264
+2026-12-13T15:14:36.933Z level=INFO service=worker req=cc96ec4e3d35 msg="job done thumb.resize" dur_ms=5737
+2026-12-13T15:14:39.954Z level=INFO service=api req=f58294beba50 msg="GET /v1/catalog 201" dur_ms=43
+2026-12-13T15:15:48.839Z level=INFO service=auth req=fe22f6ada932 msg="token refreshed"
+2026-12-13T15:16:47.803Z level=INFO service=api req=2a8b1bfd1c4a msg="GET /v1/orders/{id} 200" dur_ms=388
+2026-12-13T15:17:02.898Z level=INFO service=worker req=70f8545812a8 msg="job done thumb.resize" dur_ms=4253
+2026-12-13T15:18:33.874Z level=INFO service=api req=729773b6dc2c msg="POST /v1/cart/items 200" dur_ms=145
+2026-12-13T15:18:48.829Z level=ERROR service=billing req=55633b5a9158 msg="webhook signature invalid"
+2026-12-13T15:21:15.300Z level=INFO service=worker req=98e29329cb6d msg="job done email.send" dur_ms=4140
+2026-12-13T15:22:18.191Z level=WARN service=auth req=986d18d32f8b msg="retrying request after transient error"
+2026-12-13T15:24:28.791Z level=INFO service=api req=d5db63bb39b0 msg="POST /v1/cart/items 200" dur_ms=360
+2026-12-13T15:25:34.598Z level=INFO service=api req=569157d54c11 msg="GET /v1/orders 200" dur_ms=235
+2026-12-13T15:27:00.397Z level=DEBUG service=api req=5e09a6b83556 msg="cache stats" hit_ratio=0.64
+2026-12-13T15:28:28.431Z level=WARN service=auth req=dfe26a891d21 msg="slow ldap response"
+2026-12-13T15:28:55.233Z level=INFO service=api req=ff06aacaa3fa msg="POST /v1/cart/items 200" dur_ms=344
+2026-12-13T15:28:59.405Z level=INFO service=api req=cd7ef2df9b34 msg="POST /v1/orders 200" dur_ms=311
+2026-12-13T15:29:04.564Z level=INFO service=api req=9e441a89796a msg="GET /v1/orders/{id} 200" dur_ms=82
+2026-12-13T15:29:09.228Z level=INFO service=worker req=fda237af4074 msg="job done thumb.resize" dur_ms=8552
+2026-12-13T15:30:19.667Z level=INFO service=api req=7fcc8b9b9de7 msg="GET /v1/orders 200" dur_ms=366
+2026-12-13T15:30:30.745Z level=INFO service=billing req=5ff1dbeb42ee msg="refund ok" amount_cents=49253
+2026-12-13T15:33:19.753Z level=INFO service=api req=292735762414 msg="GET /v1/orders/{id} 200" dur_ms=117
+2026-12-13T15:34:12.250Z level=INFO service=api req=f1bc0af54cbc msg="POST /v1/cart/items 200" dur_ms=391
+2026-12-13T15:34:12.623Z level=INFO service=api req=1e242836a783 msg="GET /v1/orders/{id} 200" dur_ms=93
+2026-12-13T15:34:19.093Z level=INFO service=api req=d05ac608e60a msg="GET /v1/cart 200" dur_ms=393
+2026-12-13T15:34:52.632Z level=INFO service=api req=3cf0a60fd992 msg="GET /v1/orders/{id} 200" dur_ms=362
+2026-12-13T15:35:07.755Z level=INFO service=api req=b6371dc91e1e msg="POST /v1/orders 404" dur_ms=387
+2026-12-13T15:35:09.841Z level=WARN service=auth req=7fd8efd491c6 msg="slow ldap response"
+2026-12-13T15:35:49.179Z level=INFO service=api req=eccd64ba6bcc msg="GET /v1/orders 200" dur_ms=169
+2026-12-13T15:36:02.278Z level=INFO service=api req=c6c087ff5dca msg="GET /v1/orders 200" dur_ms=51
+2026-12-13T15:36:05.317Z level=INFO service=auth req=cfe7afc8d38e msg="login ok"
+2026-12-13T15:36:16.529Z level=INFO service=worker req=32204d581dea msg="job done invoice.render" dur_ms=888
+2026-12-13T15:36:20.559Z level=WARN service=auth req=09815e7a2083 msg="retrying request after transient error"
+2026-12-13T15:36:27.677Z level=INFO service=api req=ead1e6955149 msg="GET /v1/catalog 200" dur_ms=374
+2026-12-13T15:37:22.908Z level=INFO service=billing req=a242e9decfa7 msg="charge ok" amount_cents=41809
+2026-12-13T15:39:03.545Z level=INFO service=api req=68baed1d2822 msg="GET /v1/cart 200" dur_ms=36
+2026-12-13T15:41:54.012Z level=INFO service=api req=9977efb5dc4c msg="POST /v1/orders 200" dur_ms=266
+2026-12-13T15:42:24.296Z level=INFO service=auth req=57a82dc00f41 msg="logout"
+2026-12-13T15:44:20.328Z level=INFO service=api req=89d401be9dfc msg="GET /v1/orders/{id} 200" dur_ms=27
+2026-12-13T15:45:51.248Z level=INFO service=api req=ac5af76df33a msg="GET /v1/catalog 200" dur_ms=140
+2026-12-13T15:46:35.114Z level=INFO service=api req=07f104da917e msg="POST /v1/orders 200" dur_ms=9
+2026-12-13T15:48:16.948Z level=INFO service=api req=d7b757cd2031 msg="GET /v1/cart 200" dur_ms=222
+2026-12-13T15:48:53.248Z level=ERROR service=worker req=81f2365eeb1c msg="job timeout after 30s" job=invoice.render
+2026-12-13T15:48:55.466Z level=INFO service=billing req=b090629c9624 msg="refund ok" amount_cents=8275
+2026-12-13T15:50:44.347Z level=INFO service=api req=644d2d65e00f msg="POST /v1/cart/items 200" dur_ms=342
+2026-12-13T15:51:06.004Z level=INFO service=api req=65f61d8c0e36 msg="POST /v1/cart/items 200" dur_ms=364
+2026-12-13T15:51:06.920Z level=INFO service=api req=939b83ddb238 msg="GET /v1/cart 200" dur_ms=53
+2026-12-13T15:52:51.052Z level=INFO service=auth req=5bcc4de8437f msg="login ok"
+2026-12-13T15:55:30.016Z level=INFO service=api req=f2c3b61ab4bb msg="GET /v1/cart 200" dur_ms=183
+2026-12-13T15:57:06.736Z level=INFO service=api req=69095a223e84 msg="GET /v1/orders/{id} 200" dur_ms=142
+2026-12-13T15:58:23.196Z level=WARN service=auth req=5d179c1d80eb msg="retrying request after transient error"
+2026-12-13T15:58:44.774Z level=INFO service=api req=595b481031ba msg="GET /v1/orders/{id} 200" dur_ms=171
+2026-12-13T16:00:31.658Z level=INFO service=worker req=c9e7c98569b1 msg="cache stats" hit_ratio=0.72
+2026-12-13T16:04:10.475Z level=INFO service=billing req=e27ee0c3d573 msg="invoice issued" amount_cents=30759
+2026-12-13T16:04:54.202Z level=INFO service=auth req=7d4e8975eb4e msg="logout"
+2026-12-13T16:05:23.324Z level=INFO service=worker req=5bcdf84336c6 msg="job done email.send" dur_ms=1107
+2026-12-13T16:05:28.606Z level=INFO service=api req=1c0eb1f99c48 msg="GET /v1/cart 200" dur_ms=332
+2026-12-13T16:05:29.722Z level=INFO service=api req=b94942317e14 msg="GET /v1/orders/{id} 200" dur_ms=83
+2026-12-13T16:07:26.460Z level=WARN service=auth req=c287896e2c17 msg="slow ldap response"
+2026-12-13T16:07:28.674Z level=INFO service=auth req=affd71fabca5 msg="login ok"
+2026-12-13T16:08:05.382Z level=WARN service=auth req=7343efdf9665 msg="retrying request after transient error"
+2026-12-13T16:10:42.485Z level=INFO service=auth req=ac21819ad505 msg="token refreshed"
+2026-12-13T16:10:46.650Z level=INFO service=api req=03d0222c46ee msg="POST /v1/cart/items 201" dur_ms=214
+2026-12-13T16:12:29.640Z level=INFO service=api req=3a6d24762014 msg="GET /v1/cart 200" dur_ms=17
+2026-12-13T16:13:23.276Z level=INFO service=api req=6a74e251cf5e msg="GET /v1/orders/{id} 200" dur_ms=83
+2026-12-13T16:14:51.001Z level=INFO service=api req=d120009f59ac msg="GET /v1/orders 200" dur_ms=184
+2026-12-13T16:14:56.588Z level=INFO service=api req=d449091b6211 msg="GET /v1/cart 200" dur_ms=254
+2026-12-13T16:14:58.449Z level=INFO service=auth req=2b901d1f4af4 msg="login ok"
+2026-12-13T16:18:08.854Z level=INFO service=api req=dae64990ebce msg="GET /v1/cart 200" dur_ms=81
+2026-12-13T16:18:38.217Z level=INFO service=worker req=d7d4f0484e65 msg="job done email.send" dur_ms=5006
+2026-12-13T16:19:21.332Z level=INFO service=auth req=f1672d57244d msg="logout"
+2026-12-13T16:19:51.835Z level=INFO service=api req=ad55b0d5eb4c msg="POST /v1/cart/items 200" dur_ms=188
+2026-12-13T16:20:55.129Z level=INFO service=api req=9d0a12bb002a msg="POST /v1/orders 200" dur_ms=336
+2026-12-13T16:21:16.305Z level=INFO service=auth req=d5f5f5582541 msg="logout"
+2026-12-13T16:21:48.544Z level=INFO service=worker req=642a0c938c38 msg="job done search.reindex" dur_ms=3891
+2026-12-13T16:21:49.903Z level=INFO service=auth req=b55b3f229755 msg="token refreshed"
+2026-12-13T16:22:19.515Z level=WARN service=auth req=26027b862086 msg="retrying request after transient error"
+2026-12-13T16:22:37.264Z level=INFO service=worker req=cd3d1e87f51c msg="job done export.csv" dur_ms=8557
+2026-12-13T16:24:18.812Z level=INFO service=api req=601e9ea5c261 msg="POST /v1/orders 200" dur_ms=157
+2026-12-13T16:24:27.866Z level=INFO service=worker req=d05f5d7d940b msg="job done invoice.render" dur_ms=5042
+2026-12-13T16:25:40.921Z level=INFO service=api req=ee28c8f8189a msg="GET /v1/catalog 200" dur_ms=175
+2026-12-13T16:26:18.909Z level=DEBUG service=worker req=1caf8174f3d6 msg="cache stats" hit_ratio=0.38
+2026-12-13T16:26:36.164Z level=INFO service=billing req=49245205b5a6 msg="refund ok" amount_cents=22532
+2026-12-13T16:27:56.488Z level=ERROR service=api req=72066551766e msg="db query timeout"
+2026-12-13T16:30:05.904Z level=INFO service=billing req=a4cb85998e86 msg="invoice issued" amount_cents=10873
+2026-12-13T16:30:33.086Z level=INFO service=billing req=940c699d4e43 msg="charge ok" amount_cents=26732
+2026-12-13T16:32:06.069Z level=WARN service=api req=d78d5f15054a msg="client error 429 rate limited"
+2026-12-13T16:32:27.283Z level=INFO service=auth req=335b2b1c9c64 msg="logout"
+2026-12-13T16:34:55.008Z level=WARN service=auth req=71de73d1d3bd msg="slow ldap response"
+2026-12-13T16:35:29.719Z level=INFO service=api req=1bfb32562cdc msg="POST /v1/orders 200" dur_ms=296
+2026-12-13T16:37:08.016Z level=INFO service=worker req=9fd8019af498 msg="job done export.csv" dur_ms=8676
+2026-12-13T16:37:15.037Z level=INFO service=auth req=f0521b5051f3 msg="logout"
+2026-12-13T16:37:29.791Z level=INFO service=worker req=5a202a27d16c msg="cache stats" hit_ratio=0.84
+2026-12-13T16:37:58.084Z level=INFO service=api req=501577c22234 msg="GET /v1/orders 200" dur_ms=257
+2026-12-13T16:38:27.648Z level=INFO service=worker req=0834e324f9fe msg="job done thumb.resize" dur_ms=3287
+2026-12-13T16:38:31.274Z level=WARN service=auth req=4705f74750e8 msg="retrying request after transient error"
+2026-12-13T16:39:24.827Z level=WARN service=api req=03dd00ccbaae msg="slow request"
+2026-12-13T16:39:59.151Z level=INFO service=worker req=9dfe6a7c8ccf msg="job done invoice.render" dur_ms=203
+2026-12-13T16:40:02.055Z level=INFO service=api req=5b540bcc4b1f msg="GET /v1/cart 200" dur_ms=215
+2026-12-13T16:40:49.789Z level=INFO service=worker req=85eb2002269b msg="job done invoice.render" dur_ms=6588
+2026-12-13T16:41:19.723Z level=ERROR service=api req=e2159d3cafd4 msg="db query timeout"
+2026-12-13T16:41:21.636Z level=INFO service=api req=1b043c0201da msg="POST /v1/orders 200" dur_ms=219
+2026-12-13T16:41:25.190Z level=INFO service=api req=161000ed7ad8 msg="GET /v1/orders 200" dur_ms=142
+2026-12-13T16:41:41.143Z level=INFO service=worker req=f4985ee09e89 msg="job done thumb.resize" dur_ms=3124
+2026-12-13T16:42:25.278Z level=INFO service=auth req=e7fe107f75d0 msg="logout"
+2026-12-13T16:43:31.995Z level=INFO service=api req=c917834089c9 msg="GET /v1/catalog 200" dur_ms=95
+2026-12-13T16:45:19.748Z level=WARN service=auth req=5700b3e3df69 msg="slow ldap response"
+2026-12-13T16:45:22.740Z level=INFO service=api req=f9b62143eba1 msg="GET /v1/catalog 200" dur_ms=23
+2026-12-13T16:46:17.862Z level=INFO service=worker req=c4e1c3776359 msg="job done invoice.render" dur_ms=6340
+2026-12-13T16:48:33.052Z level=INFO service=auth req=51705054bd34 msg="logout"
+2026-12-13T16:50:49.346Z level=INFO service=api req=115711392931 msg="GET /v1/orders/{id} 200" dur_ms=355
+2026-12-13T16:51:31.952Z level=INFO service=worker req=b0e4f554f0e8 msg="job done export.csv" dur_ms=2715
+2026-12-13T16:51:37.588Z level=INFO service=worker req=8046f11695c5 msg="job done export.csv" dur_ms=5957
+2026-12-13T16:54:06.681Z level=INFO service=api req=6b11f0ec681a msg="GET /v1/catalog 200" dur_ms=184
+2026-12-13T16:54:09.568Z level=INFO service=worker req=c6ef115bb365 msg="job done invoice.render" dur_ms=6966
+2026-12-13T16:54:34.443Z level=WARN service=auth req=dd756288242b msg="retrying request after transient error"
+2026-12-13T16:55:11.763Z level=INFO service=billing req=e09bf5396b19 msg="charge ok" amount_cents=26883
+2026-12-13T16:55:29.590Z level=INFO service=worker req=f8c96cd59efb msg="job done email.send" dur_ms=3750
+2026-12-13T16:56:33.501Z level=INFO service=api req=99335749a650 msg="POST /v1/orders 200" dur_ms=286
+2026-12-13T16:56:48.453Z level=WARN service=auth req=40bd700a5866 msg="retrying request after transient error"
+2026-12-13T16:56:56.460Z level=INFO service=api req=96e67c292745 msg="GET /v1/catalog 201" dur_ms=65
+2026-12-13T17:01:22.440Z level=INFO service=api req=e014743d7f9e msg="GET /v1/orders/{id} 200" dur_ms=237
+2026-12-13T17:05:12.272Z level=INFO service=api req=54658e809b23 msg="POST /v1/orders 201" dur_ms=203
+2026-12-13T17:07:12.890Z level=INFO service=api req=7dbaf8bd3a38 msg="GET /v1/catalog 200" dur_ms=113
+2026-12-13T17:12:01.589Z level=INFO service=api req=21531e31b097 msg="GET /v1/orders/{id} 200" dur_ms=45
+2026-12-13T17:12:24.045Z level=INFO service=api req=f8b389d90d03 msg="GET /v1/cart 200" dur_ms=206
+2026-12-13T17:13:19.161Z level=INFO service=billing req=4698813adbdd msg="refund ok" amount_cents=48148
+2026-12-13T17:19:37.793Z level=INFO service=billing req=5647fca458d6 msg="invoice issued" amount_cents=12879
+2026-12-13T17:20:14.900Z level=INFO service=api req=fd874661190a msg="POST /v1/orders 200" dur_ms=13
+2026-12-13T17:21:18.288Z level=INFO service=api req=7ed351b7407e msg="POST /v1/cart/items 200" dur_ms=77
+2026-12-13T17:22:51.617Z level=INFO service=api req=9d154209514b msg="GET /v1/orders 200" dur_ms=217
+2026-12-13T17:23:16.116Z level=INFO service=auth req=2153288a96da msg="token refreshed"
+2026-12-13T17:26:34.865Z level=INFO service=api req=5c938fdd98bf msg="GET /v1/orders 200" dur_ms=248
+2026-12-13T17:26:55.099Z level=INFO service=worker req=b0e078f53c41 msg="job done email.send" dur_ms=647
+2026-12-13T17:28:11.338Z level=INFO service=worker req=c755bf3b3483 msg="job done export.csv" dur_ms=8119
+2026-12-13T17:28:16.046Z level=INFO service=worker req=8bc2b8106a08 msg="job done thumb.resize" dur_ms=7034
+2026-12-13T17:31:02.937Z level=INFO service=api req=f472c6154375 msg="GET /v1/cart 200" dur_ms=330
+2026-12-13T17:32:00.138Z level=DEBUG service=worker req=d4af2bb67654 msg="cache stats" hit_ratio=0.96
+2026-12-13T17:32:27.010Z level=INFO service=api req=4afdba9a8f44 msg="GET /v1/catalog 201" dur_ms=316
+2026-12-13T17:32:33.417Z level=INFO service=api req=35c91d3a16c3 msg="GET /v1/cart 200" dur_ms=389
+2026-12-13T17:34:32.754Z level=INFO service=api req=2d3caf9b11d0 msg="GET /v1/catalog 200" dur_ms=219
+2026-12-13T17:36:07.895Z level=INFO service=api req=bde76fcf607d msg="POST /v1/cart/items 200" dur_ms=231
+2026-12-13T17:37:24.052Z level=ERROR service=api req=d9cc92c75a7c msg="db query timeout"
+2026-12-13T17:37:33.596Z level=INFO service=api req=92b959c27622 msg="POST /v1/cart/items 200" dur_ms=23
+2026-12-13T17:38:14.014Z level=FATAL service=worker req=baa11392fd3e msg="worker process killed (OOM)"
+2026-12-13T17:41:28.477Z level=INFO service=worker req=ba26e2562130 msg="job done email.send" dur_ms=1701
+2026-12-13T17:41:55.941Z level=INFO service=api req=58b9fda69eed msg="GET /v1/orders/{id} 200" dur_ms=392
+2026-12-13T17:42:04.431Z level=INFO service=billing req=f2375a0ecf1b msg="invoice issued" amount_cents=21237
+2026-12-13T17:43:10.401Z level=INFO service=worker req=510e866e1be9 msg="job done export.csv" dur_ms=79
+2026-12-13T17:45:29.408Z level=INFO service=api req=e34f53e07dc7 msg="GET /v1/orders/{id} 200" dur_ms=39
+2026-12-13T17:45:47.835Z level=INFO service=worker req=9d036b790b41 msg="job done search.reindex" dur_ms=1709
+2026-12-13T17:46:02.758Z level=INFO service=worker req=8f7b3f78d63f msg="job done search.reindex" dur_ms=6753
+2026-12-13T17:47:10.239Z level=INFO service=api req=d64331fd6546 msg="GET /v1/catalog 200" dur_ms=148
+2026-12-13T17:48:11.428Z level=INFO service=worker req=267e95b08e71 msg="job done thumb.resize" dur_ms=666
+2026-12-13T17:48:14.432Z level=ERROR service=worker req=dd88df3098be msg="job failed: retries exhausted" job=export.csv
+2026-12-13T17:48:24.987Z level=INFO service=api req=11075ed54069 msg="GET /v1/orders 200" dur_ms=286
+2026-12-13T17:49:09.713Z level=INFO service=api req=e163cd654d9f msg="POST /v1/orders 200" dur_ms=300
+2026-12-13T17:51:26.627Z level=INFO service=api req=112621b215c8 msg="POST /v1/orders 200" dur_ms=114
+2026-12-13T17:54:09.094Z level=INFO service=api req=a4b70a4bd0ef msg="GET /v1/orders 200" dur_ms=169
+2026-12-13T17:54:28.523Z level=INFO service=api req=775d57f5e741 msg="GET /v1/orders 200" dur_ms=132
+2026-12-13T17:55:26.037Z level=INFO service=worker req=c6efc00f88ec msg="job done email.send" dur_ms=2562
+2026-12-13T17:55:58.360Z level=INFO service=api req=9b4274a4f249 msg="POST /v1/cart/items 200" dur_ms=81
+2026-12-13T17:56:44.482Z level=INFO service=worker req=c15e53b9cad5 msg="job done invoice.render" dur_ms=5407
+2026-12-13T17:57:08.879Z level=INFO service=api req=ed5e6a160bb6 msg="POST /v1/orders 200" dur_ms=55
+2026-12-13T17:57:37.999Z level=INFO service=billing req=41e88178c45a msg="charge ok" amount_cents=29285
+2026-12-13T17:59:10.892Z level=INFO service=api req=1478a1e13909 msg="POST /v1/cart/items 200" dur_ms=395
+2026-12-13T17:59:14.829Z level=INFO service=api req=e351c88dc08b msg="GET /v1/cart 200" dur_ms=317
+2026-12-13T18:01:58.641Z level=INFO service=api req=8894b6d4b476 msg="POST /v1/orders 200" dur_ms=166
+2026-12-13T18:02:55.245Z level=INFO service=api req=71d1f62bb375 msg="GET /v1/orders/{id} 200" dur_ms=389
+2026-12-13T18:04:30.845Z level=DEBUG service=api req=a635fc8f7f09 msg="cache stats" hit_ratio=0.64
+2026-12-13T18:07:25.602Z level=INFO service=api req=e02621f64f0d msg="GET /v1/cart 200" dur_ms=329
+2026-12-13T18:08:08.067Z level=INFO service=api req=b7acc7e02441 msg="POST /v1/cart/items 200" dur_ms=168
+2026-12-13T18:09:10.614Z level=INFO service=api req=4627de308483 msg="POST /v1/orders 200" dur_ms=35
+2026-12-13T18:10:14.967Z level=INFO service=api req=741a557a856c msg="GET /v1/orders/{id} 200" dur_ms=67
+2026-12-13T18:12:21.825Z level=INFO service=worker req=14a789334104 msg="job done export.csv" dur_ms=8430
+2026-12-13T18:13:48.342Z level=INFO service=auth req=8e40d9f9d4b3 msg="login ok"
+2026-12-13T18:13:52.219Z level=INFO service=api req=5c01f31665de msg="POST /v1/cart/items 200" dur_ms=156
+2026-12-13T18:14:27.530Z level=INFO service=auth req=6001a0492e53 msg="token refreshed"
+2026-12-13T18:16:29.748Z level=INFO service=api req=159d71415dcf msg="GET /v1/cart 200" dur_ms=135
+2026-12-13T18:16:53.969Z level=INFO service=api req=b97eb7d6a1be msg="GET /v1/orders/{id} 200" dur_ms=88
+2026-12-13T18:17:21.752Z level=INFO service=api req=d0c416d16383 msg="GET /v1/orders 200" dur_ms=198
+2026-12-13T18:18:59.623Z level=INFO service=worker req=cbdb62709cd8 msg="job done export.csv" dur_ms=2479
+2026-12-13T18:21:04.297Z level=INFO service=api req=d3f031d314ad msg="POST /v1/cart/items 200" dur_ms=14
+2026-12-13T18:24:46.399Z level=INFO service=api req=db6e6ae8e738 msg="GET /v1/catalog 200" dur_ms=92
+2026-12-13T18:26:54.181Z level=INFO service=api req=9e3277e61986 msg="GET /v1/orders 200" dur_ms=220
+2026-12-13T18:28:24.819Z level=INFO service=auth req=5c96a4f6442b msg="logout"
+2026-12-13T18:28:35.777Z level=INFO service=worker req=46f553d96ae1 msg="job done email.send" dur_ms=6571
+2026-12-13T18:28:42.781Z level=INFO service=api req=ea8c854184bc msg="GET /v1/cart 200" dur_ms=65
+2026-12-13T18:30:51.131Z level=INFO service=worker req=c081210d0a40 msg="job done export.csv" dur_ms=7182
+2026-12-13T18:33:52.638Z level=DEBUG service=api req=5745e43c3596 msg="cache stats" hit_ratio=0.18
+2026-12-13T18:36:07.446Z level=INFO service=auth req=5c9d035818f2 msg="login ok"
+2026-12-13T18:38:42.767Z level=INFO service=api req=cee62f310712 msg="GET /v1/orders 200" dur_ms=120
+2026-12-13T18:41:45.070Z level=INFO service=api req=dd3f5f0b44c2 msg="GET /v1/cart 200" dur_ms=40
+2026-12-13T18:42:13.780Z level=INFO service=api req=f5826dfdc830 msg="GET /v1/cart 200" dur_ms=50
+2026-12-13T18:43:00.682Z level=INFO service=api req=5a64da118d50 msg="GET /v1/cart 200" dur_ms=251
+2026-12-13T18:44:34.115Z level=ERROR service=api req=a6dbeea946c0 msg="unhandled exception in handler"
+2026-12-13T18:45:08.386Z level=INFO service=api req=a5728fa52acb msg="GET /v1/orders/{id} 200" dur_ms=314
+2026-12-13T18:45:49.974Z level=INFO service=auth req=dfff3b17b718 msg="login ok"
+2026-12-13T18:46:59.942Z level=INFO service=api req=59e5874b66ee msg="GET /v1/cart 404" dur_ms=52
+2026-12-13T18:47:13.148Z level=INFO service=api req=a222a4b36fba msg="POST /v1/orders 200" dur_ms=345
+2026-12-13T18:49:41.210Z level=INFO service=auth req=f210018ac0c0 msg="token refreshed"
+2026-12-13T18:50:23.496Z level=INFO service=api req=bc4fbfbf28b1 msg="GET /v1/orders 200" dur_ms=349
+2026-12-13T18:52:58.381Z level=INFO service=api req=50b67852f138 msg="GET /v1/orders 200" dur_ms=356
+2026-12-13T18:54:12.151Z level=INFO service=api req=64fa9c58653e msg="GET /v1/orders 200" dur_ms=190
+2026-12-13T18:54:46.066Z level=INFO service=api req=b7d7846138a1 msg="GET /v1/orders 200" dur_ms=294
+2026-12-13T18:54:53.291Z level=INFO service=billing req=0a41f608ada9 msg="refund ok" amount_cents=44002
+2026-12-13T18:55:56.765Z level=INFO service=worker req=083918b32662 msg="job done email.send" dur_ms=7198
+2026-12-13T18:56:19.385Z level=INFO service=worker req=1a0e471db225 msg="job done export.csv" dur_ms=3353
+2026-12-13T18:56:41.211Z level=INFO service=worker req=9ce269e60ad4 msg="cache stats" hit_ratio=0.42
+2026-12-13T18:57:28.045Z level=WARN service=auth req=8f7c5133c419 msg="retrying request after transient error"
+2026-12-13T18:57:52.171Z level=INFO service=api req=752791daf5ff msg="GET /v1/cart 200" dur_ms=346
+2026-12-13T18:57:59.126Z level=INFO service=billing req=41a822b1a4f0 msg="invoice issued" amount_cents=18369
+2026-12-13T19:01:00.981Z level=WARN service=auth req=46075f9b8b96 msg="retrying request after transient error"
+2026-12-13T19:02:29.336Z level=INFO service=api req=04be93bb0657 msg="POST /v1/orders 200" dur_ms=221
+2026-12-13T19:03:42.878Z level=INFO service=api req=82a6c5b87d88 msg="POST /v1/orders 200" dur_ms=302
+2026-12-13T19:04:00.744Z level=INFO service=worker req=bf7b60974afa msg="job done export.csv" dur_ms=6655
+2026-12-13T19:04:12.583Z level=INFO service=api req=a8e93095e89e msg="GET /v1/orders 200" dur_ms=379
+2026-12-13T19:04:57.808Z level=INFO service=api req=23d02f7daf5f msg="cache stats" hit_ratio=0.25
+2026-12-13T19:07:14.766Z level=INFO service=api req=e17fcc8acbce msg="GET /v1/catalog 201" dur_ms=98
+2026-12-13T19:07:30.998Z level=INFO service=api req=ac508590cd28 msg="GET /v1/orders 200" dur_ms=95
+2026-12-13T19:10:18.895Z level=INFO service=auth req=b8000bfcf815 msg="login ok"
+2026-12-13T19:10:47.618Z level=INFO service=worker req=43b0584f779d msg="job done export.csv" dur_ms=7478
+2026-12-13T19:12:31.886Z level=ERROR service=auth req=9a9eb3d7630b msg="ldap bind error"
+2026-12-13T19:13:39.265Z level=INFO service=api req=e1c8c7272af4 msg="POST /v1/orders 200" dur_ms=66
+2026-12-13T19:15:17.248Z level=INFO service=worker req=33e0619313c6 msg="job done email.send" dur_ms=7783
+2026-12-13T19:15:57.522Z level=INFO service=auth req=9a605795f809 msg="logout"
+2026-12-13T19:16:14.535Z level=INFO service=auth req=0c82600ce42c msg="login ok"
+2026-12-13T19:16:49.489Z level=ERROR service=api req=0f18313b7554 msg="unhandled exception in handler"
+2026-12-13T19:17:02.998Z level=INFO service=api req=a7918eba5190 msg="GET /v1/orders 200" dur_ms=205
+2026-12-13T19:17:57.323Z level=DEBUG service=worker req=6ca822c27559 msg="cache stats" hit_ratio=0.36
+2026-12-13T19:17:59.871Z level=INFO service=worker req=83b178b9ec79 msg="job done search.reindex" dur_ms=7831
+2026-12-13T19:18:12.498Z level=INFO service=api req=81b79fc34105 msg="POST /v1/cart/items 200" dur_ms=105
+2026-12-13T19:18:55.532Z level=INFO service=api req=6cc8f978192e msg="GET /v1/orders/{id} 200" dur_ms=303
+2026-12-13T19:19:24.078Z level=INFO service=api req=f2e61e31a71b msg="GET /v1/orders 200" dur_ms=53
+2026-12-13T19:20:58.288Z level=INFO service=api req=a85fb76be24a msg="GET /v1/catalog 200" dur_ms=319
+2026-12-13T19:22:21.700Z level=INFO service=billing req=58fcd3fffa66 msg="charge ok" amount_cents=42138
+2026-12-13T19:22:52.660Z level=INFO service=api req=cc2074200d8e msg="GET /v1/cart 201" dur_ms=121
+2026-12-13T19:22:56.929Z level=ERROR service=billing req=84111b734cbc msg="webhook signature invalid"
+2026-12-13T19:24:52.136Z level=INFO service=worker req=756325dad41f msg="job done thumb.resize" dur_ms=6287
+2026-12-13T19:24:55.617Z level=INFO service=api req=6e3e3a90c7c7 msg="GET /v1/orders/{id} 200" dur_ms=261
+2026-12-13T19:25:15.822Z level=INFO service=api req=270f48cb4623 msg="POST /v1/orders 200" dur_ms=204
+2026-12-13T19:26:29.451Z level=INFO service=api req=adf1952f9b34 msg="cache stats" hit_ratio=0.62
+2026-12-13T19:27:00.244Z level=WARN service=auth req=035fb10f8335 msg="retrying request after transient error"
+2026-12-13T19:27:25.619Z level=INFO service=worker req=3f807beee0b9 msg="job done search.reindex" dur_ms=2643
+2026-12-13T19:27:27.149Z level=INFO service=worker req=dd24bc108ca4 msg="job done email.send" dur_ms=795
+2026-12-13T19:28:02.351Z level=INFO service=billing req=4df852016bc8 msg="invoice issued" amount_cents=19775
+2026-12-13T19:28:12.332Z level=INFO service=api req=c3479fac272f msg="GET /v1/catalog 200" dur_ms=292
+2026-12-13T19:34:10.667Z level=DEBUG service=worker req=15b8afc4690b msg="cache stats" hit_ratio=0.26
+2026-12-13T19:34:45.365Z level=INFO service=api req=0de911460175 msg="GET /v1/catalog 200" dur_ms=316
+2026-12-13T19:36:46.959Z level=INFO service=worker req=e7de2dceffcb msg="job done invoice.render" dur_ms=8738
+2026-12-13T19:36:48.555Z level=WARN service=api req=2e32c751b73c msg="client error 429 rate limited"
+2026-12-13T19:37:14.140Z level=INFO service=api req=fde5acbd95e3 msg="GET /v1/orders 200" dur_ms=220
+2026-12-13T19:39:23.966Z level=INFO service=api req=1b63dcf5452d msg="GET /v1/orders 404" dur_ms=392
+2026-12-13T19:40:50.110Z level=INFO service=auth req=493f81010259 msg="logout"
+2026-12-13T19:40:53.822Z level=INFO service=api req=771ae004b607 msg="GET /v1/orders 200" dur_ms=121
+2026-12-13T19:41:00.781Z level=INFO service=worker req=d0efba9f9d9c msg="job done email.send" dur_ms=3139
+2026-12-13T19:42:06.556Z level=INFO service=api req=0c75fe34f69c msg="GET /v1/orders 200" dur_ms=139
+2026-12-13T19:42:07.537Z level=INFO service=api req=2c5a8fda3899 msg="GET /v1/orders 200" dur_ms=383
+2026-12-13T19:42:14.241Z level=INFO service=api req=df12ebe6c870 msg="POST /v1/cart/items 200" dur_ms=105
+2026-12-13T19:42:27.258Z level=WARN service=auth req=4311d8ed3672 msg="slow ldap response"
+2026-12-13T19:43:27.000Z level=INFO service=api req=1d36944b4210 msg="GET /v1/orders/{id} 200" dur_ms=63
+2026-12-13T19:43:41.056Z level=INFO service=api req=561760ef57ed msg="GET /v1/orders/{id} 200" dur_ms=395
+2026-12-13T19:44:29.322Z level=INFO service=api req=39f9aaedf021 msg="POST /v1/orders 200" dur_ms=338
+2026-12-13T19:46:14.790Z level=INFO service=billing req=47f58f906893 msg="invoice issued" amount_cents=7707
+2026-12-13T19:48:23.031Z level=INFO service=worker req=8262db4f520a msg="job done thumb.resize" dur_ms=351
+2026-12-13T19:49:36.198Z level=INFO service=api req=b243833c8aee msg="GET /v1/cart 200" dur_ms=206
+2026-12-13T19:50:50.422Z level=INFO service=worker req=a71c908a399b msg="job done thumb.resize" dur_ms=8711
+2026-12-13T19:52:16.688Z level=INFO service=api req=0c280d42988a msg="GET /v1/cart 200" dur_ms=318
+2026-12-13T19:52:24.353Z level=INFO service=api req=0b739d8f2c03 msg="GET /v1/cart 200" dur_ms=110
+2026-12-13T19:52:24.750Z level=INFO service=api req=f8a67b444f26 msg="POST /v1/cart/items 200" dur_ms=265
+2026-12-13T19:52:41.608Z level=INFO service=auth req=c5e13e3baef5 msg="logout"
+2026-12-13T19:53:36.127Z level=INFO service=worker req=63e0fe699e6a msg="job done email.send" dur_ms=3691
+2026-12-13T19:55:42.517Z level=WARN service=api req=e86bfe52aed8 msg="slow request"
+2026-12-13T19:56:58.435Z level=INFO service=api req=93dcbcd811f4 msg="POST /v1/cart/items 200" dur_ms=33
+2026-12-13T19:58:29.930Z level=INFO service=api req=fd4e6cc93490 msg="GET /v1/orders 200" dur_ms=368
+2026-12-13T19:59:41.443Z level=INFO service=api req=2a143de7096b msg="cache stats" hit_ratio=0.94
+2026-12-13T19:59:49.683Z level=INFO service=worker req=2f8bed25286c msg="job done email.send" dur_ms=4552
+2026-12-13T20:04:31.396Z level=INFO service=api req=c1eafdce7185 msg="POST /v1/orders 200" dur_ms=71
+2026-12-13T20:04:32.931Z level=INFO service=auth req=210e5ef8d884 msg="token refreshed"
+2026-12-13T20:04:40.583Z level=INFO service=billing req=46a3fb197440 msg="refund ok" amount_cents=47759
+2026-12-13T20:04:53.502Z level=INFO service=api req=3812e9b5e197 msg="GET /v1/catalog 200" dur_ms=375
+2026-12-13T20:05:48.954Z level=INFO service=worker req=a86a1ffcd818 msg="job done search.reindex" dur_ms=5872
+2026-12-13T20:07:11.758Z level=INFO service=api req=b528172005cc msg="GET /v1/cart 200" dur_ms=386
+2026-12-13T20:07:36.943Z level=INFO service=api req=9388fe3c0e1e msg="GET /v1/orders/{id} 200" dur_ms=158
+2026-12-13T20:09:36.444Z level=INFO service=api req=c35cdcc446d9 msg="POST /v1/orders 200" dur_ms=121
+2026-12-13T20:09:50.972Z level=INFO service=worker req=31b11be2a6bc msg="job done thumb.resize" dur_ms=2952
+2026-12-13T20:10:04.261Z level=ERROR service=billing req=889883ea4133 msg="charge declined: processor error"
+2026-12-13T20:10:32.191Z level=INFO service=api req=9c1def190d66 msg="GET /v1/orders 200" dur_ms=164
+2026-12-13T20:10:52.565Z level=ERROR service=api req=73cb106ea178 msg="upstream 503 from inventory"
+2026-12-13T20:11:49.326Z level=INFO service=api req=da79116494cd msg="GET /v1/orders 200" dur_ms=115
+2026-12-13T20:13:47.466Z level=INFO service=api req=608891480c0c msg="POST /v1/orders 200" dur_ms=261
+2026-12-13T20:15:54.081Z level=INFO service=api req=b3a7a80dea2e msg="GET /v1/catalog 200" dur_ms=64
+2026-12-13T20:16:31.603Z level=INFO service=worker req=466afb070286 msg="job done invoice.render" dur_ms=1824
+2026-12-13T20:16:38.497Z level=INFO service=worker req=7b61bf3bb20e msg="job done thumb.resize" dur_ms=6275
+2026-12-13T20:16:44.167Z level=INFO service=billing req=67ffe9190303 msg="invoice issued" amount_cents=49145
+2026-12-13T20:16:56.170Z level=ERROR service=api req=d937e9e71514 msg="upstream 503 from inventory"
+2026-12-13T20:20:09.172Z level=INFO service=auth req=25de1dbedd9e msg="logout"
+2026-12-13T20:20:35.081Z level=INFO service=billing req=aee3a2c9b743 msg="charge ok" amount_cents=13286
+2026-12-13T20:22:07.716Z level=ERROR service=api req=0824eeebfa85 msg="db query timeout"
+2026-12-13T20:23:08.580Z level=INFO service=api req=83e78a792eef msg="GET /v1/orders 201" dur_ms=31
+2026-12-13T20:24:04.162Z level=INFO service=auth req=ec9154d84480 msg="logout"
+2026-12-13T20:24:33.255Z level=INFO service=worker req=3d568f82b00d msg="job done search.reindex" dur_ms=3242
+2026-12-13T20:24:42.421Z level=INFO service=billing req=76d7fe141226 msg="invoice issued" amount_cents=42163
+2026-12-13T20:25:06.230Z level=INFO service=api req=842157b0f720 msg="GET /v1/orders 201" dur_ms=225
+2026-12-13T20:26:19.013Z level=INFO service=auth req=24e2948c5d17 msg="logout"
+2026-12-13T20:27:05.100Z level=INFO service=auth req=a9c378779dd1 msg="login ok"
+2026-12-13T20:27:43.480Z level=INFO service=api req=0586631705e6 msg="GET /v1/orders/{id} 200" dur_ms=392
+2026-12-13T20:29:06.770Z level=INFO service=api req=87e4c0441cb8 msg="POST /v1/cart/items 200" dur_ms=300
+2026-12-13T20:31:01.251Z level=INFO service=billing req=397222ab807b msg="refund ok" amount_cents=11302
+2026-12-13T20:32:36.021Z level=INFO service=auth req=a6795258e26a msg="token refreshed"
+2026-12-13T20:32:42.352Z level=INFO service=api req=0e403511b235 msg="GET /v1/catalog 200" dur_ms=70
+2026-12-13T20:33:41.397Z level=INFO service=auth req=fc3cf861f23d msg="token refreshed"
+2026-12-13T20:37:11.816Z level=INFO service=auth req=c9615c3cef1f msg="logout"
+2026-12-13T20:37:21.174Z level=INFO service=billing req=ba5ec6f53b07 msg="refund ok" amount_cents=25806
+2026-12-13T20:38:46.416Z level=INFO service=api req=0d709159fa07 msg="GET /v1/catalog 200" dur_ms=60
+2026-12-13T20:39:37.572Z level=INFO service=worker req=5886a4f33368 msg="job done invoice.render" dur_ms=7984
+2026-12-13T20:39:39.098Z level=INFO service=billing req=2f67c15d1149 msg="refund ok" amount_cents=38900
+2026-12-13T20:41:09.902Z level=INFO service=worker req=df09b6132f7a msg="job done thumb.resize" dur_ms=7929
+2026-12-13T20:42:15.760Z level=INFO service=worker req=2ad4d6cb44d9 msg="job done email.send" dur_ms=808
+2026-12-13T20:45:12.204Z level=INFO service=worker req=68a1cf879550 msg="job done thumb.resize" dur_ms=2405
+2026-12-13T20:45:36.902Z level=INFO service=auth req=63819bb37435 msg="logout"
+2026-12-13T20:45:37.278Z level=INFO service=worker req=e08795901155 msg="job done export.csv" dur_ms=2972
+2026-12-13T20:46:00.457Z level=INFO service=worker req=51834def798a msg="job done invoice.render" dur_ms=1968
+2026-12-13T20:47:08.703Z level=INFO service=api req=c43b719595cf msg="GET /v1/cart 200" dur_ms=143
+2026-12-13T20:47:09.279Z level=INFO service=api req=fc8b19f5e74c msg="GET /v1/catalog 200" dur_ms=332
+2026-12-13T20:47:52.039Z level=INFO service=api req=60b279f16bfb msg="GET /v1/cart 200" dur_ms=26
+2026-12-13T20:49:19.627Z level=INFO service=api req=a938be475cf1 msg="GET /v1/catalog 200" dur_ms=335
+2026-12-13T20:49:49.678Z level=INFO service=auth req=0e4159938ec6 msg="logout"
+2026-12-13T20:50:08.281Z level=INFO service=billing req=e641959511fb msg="invoice issued" amount_cents=11809
+2026-12-13T20:51:34.146Z level=INFO service=worker req=0d631124c10f msg="job done export.csv" dur_ms=2091
+2026-12-13T20:52:25.989Z level=INFO service=auth req=091dee5aba2e msg="logout"
+2026-12-13T20:52:28.617Z level=INFO service=api req=fd6bc544e374 msg="cache stats" hit_ratio=0.12
+2026-12-13T20:53:16.569Z level=INFO service=worker req=b89758d34dcf msg="job done invoice.render" dur_ms=6624
+2026-12-13T20:54:25.867Z level=INFO service=api req=f0e3f0a348e7 msg="GET /v1/orders 200" dur_ms=111
+2026-12-13T20:54:47.952Z level=INFO service=api req=881c242fd18b msg="GET /v1/catalog 200" dur_ms=271
+2026-12-13T20:55:17.555Z level=INFO service=api req=548110655716 msg="GET /v1/orders/{id} 200" dur_ms=186
+2026-12-13T20:57:51.770Z level=INFO service=api req=f23e9f7087d4 msg="GET /v1/catalog 200" dur_ms=366
+2026-12-13T20:58:19.348Z level=INFO service=api req=da93de9db04b msg="GET /v1/cart 200" dur_ms=275
+2026-12-13T21:02:18.861Z level=INFO service=api req=76ba41eb6d75 msg="POST /v1/cart/items 200" dur_ms=285
+2026-12-13T21:07:09.598Z level=INFO service=auth req=23ee4b3bbbd2 msg="token refreshed"
+2026-12-13T21:13:24.290Z level=INFO service=api req=c4e57414badb msg="POST /v1/orders 200" dur_ms=62
+2026-12-13T21:13:44.444Z level=ERROR service=auth req=d83004f785f8 msg="ldap bind error"
+2026-12-13T21:14:24.371Z level=INFO service=billing req=997e013d2682 msg="refund ok" amount_cents=48299
+2026-12-13T21:15:39.221Z level=INFO service=worker req=4d8b25e21e80 msg="job done email.send" dur_ms=1056
+2026-12-13T21:17:09.803Z level=INFO service=api req=f409649b43d5 msg="POST /v1/cart/items 200" dur_ms=11
+2026-12-13T21:20:34.178Z level=INFO service=api req=ffb9599320a2 msg="GET /v1/orders/{id} 200" dur_ms=365
+2026-12-13T21:21:37.862Z level=WARN service=api req=18f7d1d5f98d msg="client error 429 rate limited"
+2026-12-13T21:22:21.845Z level=INFO service=auth req=e167ee96f766 msg="token refreshed"
+2026-12-13T21:22:55.049Z level=INFO service=billing req=4e525ebff4da msg="charge ok" amount_cents=22899
+2026-12-13T21:23:14.423Z level=INFO service=api req=b6b93e8db829 msg="GET /v1/orders/{id} 200" dur_ms=199
+2026-12-13T21:24:20.973Z level=INFO service=worker req=859ff35f824a msg="job done thumb.resize" dur_ms=5793
+2026-12-13T21:25:36.799Z level=INFO service=api req=646771b4380e msg="GET /v1/cart 200" dur_ms=161
+2026-12-13T21:27:22.773Z level=WARN service=api req=01b457712c44 msg="slow request"
+2026-12-13T21:27:29.337Z level=INFO service=api req=6e3bdbe9653c msg="GET /v1/catalog 201" dur_ms=379
+2026-12-13T21:31:41.535Z level=INFO service=worker req=301030b88350 msg="job done export.csv" dur_ms=636
+2026-12-13T21:31:45.948Z level=INFO service=worker req=c1b7ca43e06c msg="job done invoice.render" dur_ms=2943
+2026-12-13T21:34:00.030Z level=INFO service=api req=cd74611badbb msg="GET /v1/cart 200" dur_ms=351
+2026-12-13T21:36:21.562Z level=INFO service=api req=89f8f0d290df msg="GET /v1/catalog 200" dur_ms=328
+2026-12-13T21:37:09.350Z level=INFO service=billing req=ae97297c7a6b msg="charge ok" amount_cents=28753
+2026-12-13T21:37:48.272Z level=INFO service=worker req=8463aaff7bb3 msg="job done thumb.resize" dur_ms=7767
+2026-12-13T21:42:09.931Z level=INFO service=billing req=d813a74a3faf msg="charge ok" amount_cents=20009
+2026-12-13T21:43:48.850Z level=INFO service=worker req=eb887789ff1c msg="job done email.send" dur_ms=7762
+2026-12-13T21:45:03.729Z level=INFO service=auth req=ddb5888f04d5 msg="login ok"
+2026-12-13T21:49:07.054Z level=INFO service=api req=f3ab17817c74 msg="POST /v1/cart/items 200" dur_ms=279
+2026-12-13T21:52:03.969Z level=INFO service=api req=2695eb98c1d4 msg="POST /v1/orders 200" dur_ms=287
+2026-12-13T21:52:54.098Z level=INFO service=api req=39b91b7588bf msg="GET /v1/orders/{id} 200" dur_ms=97
+2026-12-13T21:55:52.745Z level=INFO service=api req=2cbcb259a12d msg="GET /v1/catalog 200" dur_ms=91
+2026-12-13T22:00:19.220Z level=WARN service=api req=40b5fc3a8fe3 msg="slow request"
+2026-12-13T22:08:08.933Z level=INFO service=auth req=0f1bf159ad2c msg="logout"
+2026-12-13T22:12:45.897Z level=INFO service=api req=7013ad92ae83 msg="POST /v1/cart/items 200" dur_ms=140
+2026-12-13T22:13:16.784Z level=INFO service=billing req=9a80530d6a0a msg="invoice issued" amount_cents=9919
+2026-12-13T22:14:34.633Z level=INFO service=api req=a5993e170f49 msg="POST /v1/orders 200" dur_ms=17
+2026-12-13T22:15:57.761Z level=INFO service=worker req=d495734434e8 msg="job done invoice.render" dur_ms=177
+2026-12-13T22:16:02.961Z level=INFO service=api req=00f8892c1acb msg="GET /v1/catalog 404" dur_ms=329
+2026-12-13T22:16:07.098Z level=INFO service=api req=b0680438032f msg="GET /v1/orders/{id} 201" dur_ms=269
+2026-12-13T22:16:54.517Z level=INFO service=api req=e8d612245407 msg="GET /v1/catalog 200" dur_ms=234
+2026-12-13T22:19:32.723Z level=INFO service=api req=cb06ddfa3583 msg="GET /v1/orders/{id} 200" dur_ms=303
+2026-12-13T22:22:04.132Z level=INFO service=billing req=8718a8844bdb msg="refund ok" amount_cents=31156
+2026-12-13T22:22:15.479Z level=INFO service=worker req=9c066bd0c27a msg="job done email.send" dur_ms=5449
+2026-12-13T22:22:38.720Z level=INFO service=billing req=986871ffe0bf msg="refund ok" amount_cents=7320
+2026-12-13T22:24:10.252Z level=INFO service=api req=2ed06ddde099 msg="POST /v1/cart/items 200" dur_ms=9
+2026-12-13T22:24:14.085Z level=INFO service=worker req=140ddf2d7dbf msg="job done thumb.resize" dur_ms=465
+2026-12-13T22:28:27.858Z level=WARN service=auth req=905d58cea7e6 msg="retrying request after transient error"
+2026-12-13T22:29:32.062Z level=INFO service=worker req=bcc3a018f450 msg="job done export.csv" dur_ms=4882
+2026-12-13T22:29:52.034Z level=INFO service=worker req=49c519aa11cd msg="job done invoice.render" dur_ms=3752
+2026-12-13T22:31:03.502Z level=INFO service=api req=735bae281f51 msg="GET /v1/catalog 404" dur_ms=312
+2026-12-13T22:33:01.282Z level=INFO service=api req=dd4d9933bafe msg="GET /v1/catalog 200" dur_ms=84
+2026-12-13T22:33:02.216Z level=INFO service=billing req=7e2f0188f06d msg="refund ok" amount_cents=14234
+2026-12-13T22:34:32.916Z level=DEBUG service=worker req=54f3b9023772 msg="cache stats" hit_ratio=0.22
+2026-12-13T22:35:33.769Z level=ERROR service=api req=2da498fa2cd3 msg="unhandled exception in handler"
+2026-12-13T22:38:13.533Z level=INFO service=api req=a3a1f07ffa51 msg="GET /v1/orders 200" dur_ms=212
+2026-12-13T22:42:19.649Z level=INFO service=worker req=6ada5a3b84cd msg="job done search.reindex" dur_ms=6789
+2026-12-13T22:46:07.540Z level=INFO service=worker req=de3df642b483 msg="job done thumb.resize" dur_ms=4516
+2026-12-13T22:47:51.984Z level=INFO service=worker req=a658245d2e5b msg="job done email.send" dur_ms=593
+2026-12-13T22:51:03.267Z level=INFO service=api req=9b431b2b26fe msg="POST /v1/cart/items 200" dur_ms=251
+2026-12-13T22:54:49.944Z level=INFO service=api req=962f93fc12b8 msg="GET /v1/orders/{id} 200" dur_ms=203
+2026-12-13T22:56:32.225Z level=INFO service=billing req=1091d23a5443 msg="charge ok" amount_cents=22549
+2026-12-13T22:56:40.512Z level=INFO service=billing req=7b92cb366886 msg="invoice issued" amount_cents=3192
+2026-12-13T22:56:43.729Z level=WARN service=auth req=cb78b97ce7a6 msg="retrying request after transient error"
+2026-12-13T22:57:20.630Z level=INFO service=billing req=255896b0d8d9 msg="invoice issued" amount_cents=43451
+2026-12-13T22:57:52.597Z level=INFO service=api req=82c7051b4397 msg="GET /v1/catalog 200" dur_ms=231
+2026-12-13T23:00:23.733Z level=WARN service=auth req=708c0ccf11ad msg="slow ldap response"
+2026-12-13T23:01:33.430Z level=INFO service=api req=ae4331af8d28 msg="POST /v1/cart/items 200" dur_ms=382
+2026-12-13T23:03:12.293Z level=INFO service=worker req=4097e7f8cfa3 msg="job done search.reindex" dur_ms=2406
+2026-12-13T23:03:49.589Z level=WARN service=auth req=23040f13d30d msg="retrying request after transient error"
+2026-12-13T23:04:45.867Z level=INFO service=api req=fea393206633 msg="POST /v1/orders 200" dur_ms=92
+2026-12-13T23:04:59.221Z level=ERROR service=api req=f90fccebd0b4 msg="upstream 503 from inventory"
+2026-12-13T23:05:26.168Z level=INFO service=auth req=22074336e33b msg="login ok"
+2026-12-13T23:06:29.827Z level=INFO service=billing req=a4dbcf555702 msg="refund ok" amount_cents=16261
+2026-12-13T23:09:46.643Z level=WARN service=auth req=d6730d644453 msg="slow ldap response"
+2026-12-13T23:10:15.578Z level=INFO service=worker req=e0946de2a778 msg="job done export.csv" dur_ms=2331
+2026-12-13T23:11:02.875Z level=INFO service=api req=9f92ea1e3d67 msg="POST /v1/orders 200" dur_ms=123
+2026-12-13T23:15:13.681Z level=ERROR service=billing req=6de60976471a msg="webhook signature invalid"
+2026-12-13T23:15:52.313Z level=INFO service=api req=c218e4e53e90 msg="GET /v1/orders 200" dur_ms=377
+2026-12-13T23:17:00.190Z level=ERROR service=billing req=25b5bfc4a573 msg="webhook signature invalid"
+2026-12-13T23:18:43.085Z level=INFO service=api req=49b2dcb4e2fd msg="POST /v1/orders 200" dur_ms=240
+2026-12-13T23:19:44.608Z level=INFO service=api req=719ceeab5eec msg="POST /v1/orders 200" dur_ms=293
+2026-12-13T23:20:24.520Z level=INFO service=api req=45d7813b4a32 msg="GET /v1/orders/{id} 200" dur_ms=344
+2026-12-13T23:22:36.202Z level=INFO service=api req=956c769ed979 msg="POST /v1/cart/items 200" dur_ms=260
+2026-12-13T23:22:47.684Z level=INFO service=worker req=f7eb2f21ce6c msg="job done invoice.render" dur_ms=4649
+2026-12-13T23:23:02.234Z level=INFO service=api req=c6b65762f595 msg="POST /v1/cart/items 200" dur_ms=80
+2026-12-13T23:23:06.141Z level=ERROR service=worker req=524f6a7d4ffa msg="job timeout after 30s" job=search.reindex
+2026-12-13T23:23:50.203Z level=INFO service=api req=2b8ca9d8b80f msg="POST /v1/cart/items 200" dur_ms=358
+2026-12-13T23:26:18.430Z level=INFO service=worker req=4c2773b2373f msg="job done search.reindex" dur_ms=255
+2026-12-13T23:26:31.720Z level=ERROR service=api req=916901dfbc86 msg="upstream 503 from inventory"
+2026-12-13T23:27:17.541Z level=INFO service=worker req=7afc7f8a53ed msg="cache stats" hit_ratio=0.37
+2026-12-13T23:29:38.975Z level=INFO service=api req=b709f13ccabe msg="GET /v1/cart 200" dur_ms=193
+2026-12-13T23:31:04.490Z level=INFO service=api req=c839ad3a4d4d msg="GET /v1/orders/{id} 200" dur_ms=81
+2026-12-13T23:31:45.887Z level=INFO service=api req=ff5bbd8ab1f7 msg="GET /v1/catalog 200" dur_ms=68
+2026-12-13T23:32:24.885Z level=WARN service=auth req=d82b72dadc80 msg="retrying request after transient error"
+2026-12-13T23:33:26.250Z level=INFO service=worker req=b0bbe73ee81b msg="job done thumb.resize" dur_ms=2369
+2026-12-13T23:33:59.105Z level=INFO service=auth req=dbad1950ffaf msg="login ok"
+2026-12-13T23:34:39.465Z level=ERROR service=api req=440eb73c98bd msg="db query timeout"
+2026-12-13T23:38:47.329Z level=INFO service=auth req=5862246511b6 msg="login ok"
+2026-12-13T23:39:14.022Z level=INFO service=api req=98827a4e8049 msg="GET /v1/cart 200" dur_ms=104
+2026-12-13T23:42:51.974Z level=INFO service=api req=2a58f856833b msg="GET /v1/orders 200" dur_ms=382
+2026-12-13T23:46:54.971Z level=INFO service=billing req=ef1f22f4a8a6 msg="refund ok" amount_cents=40853
+2026-12-13T23:49:21.945Z level=INFO service=api req=6b411daadf7e msg="POST /v1/cart/items 201" dur_ms=252
+2026-12-13T23:50:10.017Z level=INFO service=api req=aae1d97b3ede msg="POST /v1/orders 200" dur_ms=56
+2026-12-13T23:50:20.980Z level=INFO service=api req=ed8d37a61822 msg="POST /v1/cart/items 200" dur_ms=43
+2026-12-13T23:55:40.981Z level=WARN service=auth req=ad7a70351a3c msg="retrying request after transient error"
+2026-12-13T23:57:45.179Z level=INFO service=auth req=4e975b1a3fc8 msg="token refreshed"
+2026-12-13T23:59:32.280Z level=INFO service=auth req=5ec5bd84cc64 msg="token refreshed"

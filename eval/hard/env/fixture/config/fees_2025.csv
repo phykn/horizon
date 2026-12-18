@@ -1,0 +1,11 @@
+category,tier,rate,effective_from
+apparel,standard,0.1,2025-01-01
+apparel,plus,0.085,2025-01-01
+electronics,standard,0.065,2025-01-01
+electronics,plus,0.055,2025-01-01
+home,standard,0.09,2025-01-01
+home,plus,0.075,2025-01-01
+beauty,standard,0.12,2025-01-01
+beauty,plus,0.1,2025-01-01
+books,standard,0.08,2025-01-01
+books,plus,0.07,2025-01-01

@@ -1,0 +1,40 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+H202512-0001,2025-12-01,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202512-0004,2025-12-01,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0015,2025-12-01,Fairhaven Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0003,2025-12-02,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0006,2025-12-03,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,refunded
+H202512-0023,2025-12-03,Redwood Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0032,2025-12-04,Westmoor Vending Ltd,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0007,2025-12-07,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0017,2025-12-07,Prairie Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202512-0034,2025-12-08,Westmoor Office Pantry Co,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202512-0010,2025-12-09,Épicerie Fine Dupré,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,paid
+H202512-0012,2025-12-09,Crossroads Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202512-0014,2025-12-11,Fairhaven Foodservice,PL-STD-MIX,Pallet - Standard Mix,2,480.00,0,paid
+H202512-0028,2025-12-11,Stonegate Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202512-0018,2025-12-15,Prairie Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0019,2025-12-17,Redwood Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0027,2025-12-17,Southgate Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0020,2025-12-18,Redwood Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0026,2025-12-18,Northfield Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0002,2025-12-19,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,2,480.00,2.5,paid
+H202512-0021,2025-12-19,Harbourside Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0033,2025-12-19,Westmoor Vending Ltd,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0016,2025-12-20,Whitecliff Campus Dining,PL-STD-MIX,Pallet - Standard Mix,1,480.00,2.5,paid
+H202512-0035,2025-12-21,Summit Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,refunded
+H202512-0022,2025-12-22,Harbourside Office Pantry Co,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0025,2025-12-22,Millbrook Hospitality Group,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0037,2025-12-22,Hollow Creek Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0029,2025-12-23,Stonegate Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0030,2025-12-23,Westmoor Campus Dining,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202512-0036,2025-12-23,Summit Vending Ltd,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0013,2025-12-24,Crossroads Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0008,2025-12-25,Épicerie Fine Dupré,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0038,2025-12-26,Hollow Creek Foodservice,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0005,2025-12-27,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,paid
+H202512-0024,2025-12-27,Redwood Campus Dining,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202512-0011,2025-12-28,Crossroads Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0031,2025-12-29,Westmoor Campus Dining,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid
+H202512-0009,2025-12-30,Épicerie Fine Dupré,HP-DRY-01,Half Pallet - Dry Goods,2,255.30,0,paid
+H202512-0039,2025-12-30,Hollow Creek Foodservice,PL-BEV-01,Pallet - Beverage,1,612.50,0,paid

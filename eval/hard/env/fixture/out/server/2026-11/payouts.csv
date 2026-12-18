@@ -1,0 +1,141 @@
+merchant_id,name,category,tier,orders,gmv,fee_rate,fee,payout,next_tier
+M063,Atlas Mercantile,home,standard,51,7093.56,0.09,638.42,6455.14,standard
+M045,Atlas Provisions,books,standard,40,1045.01,0.08,83.60,961.41,standard
+M103,Atlas Studio,beauty,standard,44,1586.16,0.12,190.34,1395.82,standard
+M038,Bramble Collective,books,standard,192,4962.94,0.08,397.04,4565.90,standard
+M043,Bramble Depot,apparel,standard,62,4184.42,0.1,418.44,3765.98,standard
+M137,Bramble Goods,books,standard,320,7899.10,0.08,631.93,7267.17,standard
+M016,Bramble Mercantile,electronics,standard,47,13007.98,0.065,845.52,12162.46,standard
+M077,Bramble Provisions,home,plus,174,20921.01,0.075,1569.08,19351.93,standard
+M039,Bramble Supply,apparel,standard,62,4326.48,0.1,432.65,3893.83,standard
+M122,Bramble Trading Co.,beauty,standard,341,11591.48,0.12,1390.98,10200.50,standard
+M049,Café Lumière,beauty,standard,32,1175.17,0.12,141.02,1034.15,standard
+M085,Cedar Mercantile,home,standard,28,3472.49,0.09,312.52,3159.97,standard
+M127,Château Linens,books,standard,115,3094.02,0.08,247.52,2846.50,standard
+M125,Copper Goods,apparel,standard,34,2257.84,0.1,225.78,2032.06,standard
+M032,Copper Market,beauty,standard,134,4722.88,0.12,566.75,4156.13,standard
+M061,Copper Outfitters,home,standard,29,3065.06,0.09,275.86,2789.20,standard
+M004,Copper Provisions,books,standard,41,1081.98,0.08,86.56,995.42,standard
+M101,Copper Works,home,standard,48,7549.33,0.09,679.44,6869.89,standard
+M008,Coral Works,electronics,plus,114,32013.90,0.055,1760.76,30253.14,plus
+M019,Ember Labs,electronics,standard,77,22157.58,0.065,1440.24,20717.34,standard
+M116,Ember Mercantile,books,standard,65,1598.41,0.08,127.87,1470.54,standard
+M065,Ember Outfitters,electronics,standard,66,16487.11,0.065,1071.66,15415.45,standard
+M099,Fable Collective,home,standard,56,7686.25,0.09,691.76,6994.49,standard
+M056,Fable House,home,standard,116,13098.43,0.09,1178.86,11919.57,standard
+M119,Fable Labs,home,standard,36,6105.07,0.09,549.46,5555.61,standard
+M066,Fable Provisions,apparel,standard,49,2597.53,0.1,259.75,2337.78,standard
+M134,Fable Studio,beauty,standard,76,2897.08,0.12,347.65,2549.43,standard
+M091,Granite Collective,beauty,standard,458,16088.14,0.12,1930.58,14157.56,standard
+M089,Granite Provisions,books,standard,35,864.87,0.08,69.19,795.68,standard
+M064,Granite Trading Co.,beauty,standard,21,680.22,0.12,81.63,598.59,standard
+M012,Granite Works,beauty,standard,177,6414.86,0.12,769.78,5645.08,standard
+M020,Harbor Depot,electronics,standard,24,6349.50,0.065,412.72,5936.78,standard
+M080,Harbor Goods,home,standard,350,42675.56,0.09,3840.80,38834.76,plus
+M013,Harbor House,apparel,standard,28,1666.68,0.1,166.67,1500.01,standard
+M024,Harbor Works,home,standard,45,5383.72,0.09,484.53,4899.19,standard
+M130,Hollow & Co.,electronics,standard,66,20123.83,0.065,1308.05,18815.78,standard
+M022,Hollow Depot,electronics,standard,36,9059.45,0.065,588.86,8470.59,standard
+M129,Hollow Goods,home,standard,16,2123.66,0.09,191.13,1932.53,standard
+M018,Hollow House,beauty,standard,699,25083.67,0.12,3010.04,22073.63,plus
+M102,Hollow Market,beauty,standard,725,25284.20,0.12,3034.10,22250.10,plus
+M117,Hollow Studio,home,standard,52,7623.28,0.09,686.10,6937.18,standard
+M110,Hollow Works,apparel,standard,60,4451.28,0.1,445.13,4006.15,standard
+M096,Indigo Goods,home,standard,9,1236.50,0.09,111.28,1125.22,standard
+M002,Indigo House,home,standard,71,8068.78,0.09,726.19,7342.59,standard
+M113,Indigo Labs,apparel,standard,108,7453.34,0.1,745.33,6708.01,standard
+M115,Indigo Market,beauty,standard,24,935.04,0.12,112.20,822.84,standard
+M078,Indigo Supply,electronics,plus,107,27410.25,0.055,1507.56,25902.69,plus
+M108,Indigo Trading Co.,beauty,standard,71,2609.29,0.12,313.11,2296.18,standard
+M067,Juniper Studio,home,standard,27,3916.34,0.09,352.47,3563.87,standard
+M107,Juniper Supply,apparel,standard,14,1064.37,0.1,106.44,957.93,standard
+M025,Juniper Trading Co.,electronics,plus,62,15633.14,0.055,859.82,14773.32,standard
+M086,Kestrel Collective,electronics,standard,71,19997.54,0.065,1299.84,18697.70,standard
+M112,Kestrel Depot,electronics,standard,14,4575.84,0.065,297.43,4278.41,standard
+M074,Kestrel Outfitters,books,standard,85,2526.00,0.08,202.08,2323.92,standard
+M123,Kestrel Provisions,home,standard,77,9404.31,0.09,846.39,8557.92,standard
+M027,Kestrel Works,books,standard,110,3057.12,0.08,244.57,2812.55,standard
+M070,Lantern Depot,apparel,standard,136,8641.28,0.1,864.13,7777.15,standard
+M097,Lantern Labs,home,standard,184,21957.40,0.09,1976.17,19981.23,standard
+M059,Lantern Market,books,standard,987,24919.53,0.08,1993.56,22925.97,standard
+M092,Lantern Provisions,electronics,standard,42,9157.33,0.065,595.23,8562.10,standard
+M031,Lantern Trading Co.,beauty,standard,100,3496.82,0.12,419.62,3077.20,standard
+M034,Lantern Works,books,standard,43,1030.70,0.08,82.46,948.24,standard
+M029,Linden & Co.,apparel,standard,116,6971.98,0.1,697.20,6274.78,standard
+M084,Linden Collective,books,standard,144,3836.72,0.08,306.94,3529.78,standard
+M033,Linden Labs,apparel,standard,66,4417.39,0.1,441.74,3975.65,standard
+M079,Linden Market,electronics,standard,69,17026.05,0.065,1106.69,15919.36,standard
+M109,Linden Studio,beauty,standard,63,2246.63,0.12,269.60,1977.03,standard
+M093,Maple Collective,books,standard,31,776.53,0.08,62.12,714.41,standard
+M106,Maple Market,electronics,standard,17,5302.81,0.065,344.68,4958.13,standard
+M135,Maple Mercantile,electronics,plus,639,176426.63,0.055,9703.46,166723.17,plus
+M120,Maple Outfitters,beauty,standard,150,5460.71,0.12,655.29,4805.42,standard
+M017,Meadow & Co.,books,standard,105,2726.45,0.08,218.12,2508.33,standard
+M021,Meadow Collective,books,standard,93,2530.57,0.08,202.45,2328.12,standard
+M132,Meadow Depot,electronics,plus,107,31212.95,0.055,1716.71,29496.24,plus
+M138,Meadow Labs,electronics,plus,136,37737.90,0.055,2075.58,35662.32,plus
+M069,Meadow Mercantile,apparel,standard,98,7094.78,0.1,709.48,6385.30,standard
+M090,Meadow Outfitters,electronics,standard,67,20809.87,0.065,1352.64,19457.23,standard
+M028,Meadow Studio,apparel,standard,57,3809.46,0.1,380.95,3428.51,standard
+M007,Meadow Trading Co.,home,standard,8,934.79,0.09,84.13,850.66,standard
+M006,Meadow Works,apparel,standard,78,5593.20,0.1,559.32,5033.88,standard
+M100,Northwind Collective,beauty,standard,24,870.89,0.12,104.51,766.38,standard
+M088,Northwind Goods,books,standard,81,2288.14,0.08,183.05,2105.09,standard
+M081,Northwind Market,electronics,standard,61,16480.95,0.065,1071.26,15409.69,standard
+M118,Northwind Mercantile,beauty,standard,39,1341.10,0.12,160.93,1180.17,standard
+M037,Northwind Supply,electronics,plus,37,10865.69,0.055,597.61,10268.08,standard
+M058,Northwind Works,apparel,standard,145,10135.67,0.1,1013.57,9122.10,standard
+M046,Orchard & Co.,beauty,standard,160,5221.75,0.12,626.61,4595.14,standard
+M071,Orchard Collective,beauty,standard,72,2403.64,0.12,288.44,2115.20,standard
+M047,Orchard Mercantile,electronics,standard,87,21949.91,0.065,1426.74,20523.17,standard
+M052,Orchard Studio,electronics,plus,214,55823.71,0.055,3070.30,52753.41,plus
+M044,Orchard Trading Co.,home,standard,36,3463.72,0.09,311.73,3151.99,standard
+M072,Pine Collective,apparel,standard,122,6986.47,0.1,698.65,6287.82,standard
+M131,Pine House,home,standard,69,7661.38,0.09,689.52,6971.86,standard
+M050,Pine Market,apparel,standard,157,10909.18,0.1,1090.92,9818.26,standard
+M053,Pine Outfitters,beauty,standard,99,3892.84,0.12,467.14,3425.70,standard
+M104,Pine Supply,apparel,standard,9,382.99,0.1,38.30,344.69,standard
+M075,Pine Trading Co.,electronics,standard,16,4333.78,0.065,281.70,4052.08,standard
+M010,Pine Works,electronics,standard,82,21831.89,0.065,1419.07,20412.82,standard
+M083,Quartz & Clay,electronics,standard,84,25363.02,0.065,1648.60,23714.42,plus
+M139,Saffron Collective,apparel,standard,23,1397.71,0.1,139.77,1257.94,standard
+M003,Saffron Outfitters,apparel,standard,119,7512.32,0.1,751.23,6761.09,standard
+M082,Silver Depot,electronics,standard,56,13342.21,0.065,867.24,12474.97,standard
+M140,Silver House,books,standard,134,3495.53,0.08,279.64,3215.89,standard
+M060,Silver Labs,home,standard,16,1734.11,0.09,156.07,1578.04,standard
+M023,Silver Mercantile,beauty,standard,78,2950.72,0.12,354.09,2596.63,standard
+M036,Silver Provisions,electronics,plus,85,25218.24,0.055,1387.00,23831.24,plus
+M005,Silver Studio,home,standard,36,4793.73,0.09,431.44,4362.29,standard
+M014,Summit Goods,home,standard,65,6892.38,0.09,620.31,6272.07,standard
+M009,Summit Labs,apparel,standard,88,5060.44,0.1,506.04,4554.40,standard
+M051,Summit Market,apparel,standard,85,5147.23,0.1,514.72,4632.51,standard
+M015,Summit Supply,apparel,standard,267,17756.47,0.1,1775.65,15980.82,standard
+M048,Summit Trading Co.,electronics,plus,103,27758.06,0.055,1526.69,26231.37,plus
+M026,Tidewater & Co.,apparel,standard,112,7713.51,0.1,771.35,6942.16,standard
+M124,Tidewater Goods,home,standard,157,20695.69,0.09,1862.61,18833.08,standard
+M105,Tidewater Mercantile,books,standard,47,1186.01,0.08,94.88,1091.13,standard
+M001,Tidewater Supply,beauty,standard,56,2239.27,0.12,268.71,1970.56,standard
+M121,Willow & Co.,apparel,standard,108,7857.30,0.1,785.73,7071.57,standard
+M128,Willow Goods,electronics,standard,16,4073.61,0.065,264.78,3808.83,standard
+M095,Willow Mercantile,home,standard,84,10964.38,0.09,986.79,9977.59,standard
+M098,Willow Provisions,electronics,plus,124,34808.34,0.055,1914.46,32893.88,plus
+M073,Willow Supply,home,standard,36,3836.63,0.09,345.30,3491.33,standard
+M042,Willow Trading Co.,apparel,standard,79,5107.30,0.1,510.73,4596.57,standard
+M136,Willow Works,electronics,standard,76,20401.07,0.065,1326.07,19075.00,standard
+M055,Yellowtail Audio,apparel,standard,21,1401.89,0.1,140.19,1261.70,standard
+M068,Zephyr Outdoor,apparel,standard,112,6507.78,0.1,650.78,5857.00,standard
+M126,Zest Kitchen,apparel,standard,191,12713.43,0.1,1271.34,11442.09,standard
+M094,Zinnia Beauty,home,standard,50,5580.09,0.09,502.21,5077.88,standard
+M087,bluebird ceramics,electronics,standard,52,13690.25,0.065,889.87,12800.38,standard
+M054,eastside paper,home,standard,43,5619.59,0.09,505.76,5113.83,standard
+M111,lumen labs,electronics,standard,37,13653.63,0.065,887.49,12766.14,standard
+M041,nook & cranny,electronics,standard,57,16043.13,0.065,1042.80,15000.33,standard
+M011,oak & ivy,home,standard,26,4461.42,0.09,401.53,4059.89,standard
+M114,urban sprout,beauty,standard,332,11770.58,0.12,1412.47,10358.11,standard
+M133,Ångström Optics,home,plus,334,41771.81,0.075,3132.89,38638.92,plus
+M057,Élan Studio,beauty,standard,108,3773.33,0.12,452.80,3320.53,standard
+M076,Émile Apparel,books,standard,7,171.70,0.08,13.74,157.96,standard
+M040,Ìsla Swim,beauty,standard,145,4848.25,0.12,581.79,4266.46,standard
+M062,Über Gear,apparel,standard,91,5434.85,0.1,543.48,4891.37,standard
+M035,ábaco books,electronics,standard,59,14791.48,0.065,961.45,13830.03,standard
+M030,Œuvre Home,beauty,standard,23,864.40,0.12,103.73,760.67,standard

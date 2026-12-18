@@ -1,0 +1,4 @@
+order_id,order_date,customer,sku,description,qty,unit_price,discount_pct,status
+H202608-0001,2026-08-04,Highgate Catering Supply,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,refunded
+H202608-0002,2026-08-06,Whitecliff Campus Dining,HP-DRY-01,Half Pallet - Dry Goods,1,255.30,0,refunded
+H202608-0003,2026-08-13,Großhandel Weiß,PL-STD-MIX,Pallet - Standard Mix,1,480.00,0,refunded

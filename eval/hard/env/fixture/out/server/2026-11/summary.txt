@@ -1,0 +1,12 @@
+month: 2026-11
+merchants: 140
+orders: 14959
+gmv: 1510804.12
+fees: 115248.02
+payouts: 1395556.10
+plus_next_month: 14
+upgrades: 4
+  upgrade M080 Harbor Goods
+  upgrade M018 Hollow House
+  upgrade M102 Hollow Market
+  upgrade M083 Quartz & Clay
