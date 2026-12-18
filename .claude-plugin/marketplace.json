@@ -1,0 +1,7 @@
+{
+  "name": "horizon",
+  "owner": { "name": "phykn" },
+  "plugins": [
+    { "name": "horizon", "source": "./", "description": "Turns brief, vague requests into expert-level, finished work.", "category": "productivity" }
+  ]
+}
