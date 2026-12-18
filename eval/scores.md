@@ -26,3 +26,19 @@ Limits: one run per request, graded by me. These runs used the earlier Korean fi
 | Average | 0.87 | 0.94 | 1.00 (only the 2 changed cases rerun) |
 
 0.2 changes: caches, build outputs and temp files that can be regenerated are not "irreversible"; explanations include the fix and prevention; reports fit one screen.
+
+# Hardest tests (eval/hard2)
+
+Rubric fixed in hard2/cases.md before any run. Two runs per request and condition; scores are the sum of both runs. Output files were checked by hand (tests rerun 20 times, pair counts, truck plans rechecked against packages.csv).
+
+| Request | No plugin | horizon 0.2.1 | horizon 0.3 |
+|---|---|---|---|
+| quarter | 14/16 (no script) | 14/16 (no script) | 16/16 |
+| flaky | 13/14 | 14/14 | - |
+| dashboard | 14/16 (no backup, one run no test) | 15.5/16 | 15.5/16 |
+| dupes | 12/14 (no baseline timing) | 14/14 | - |
+| trucks | 12/14 (no script) | 12/14 (no script) | 14/14 |
+| Average | 0.88 | 0.94 | 0.99 (only the 3 affected cases rerun) |
+
+What these show: the model alone already finds every hidden layer here (all 20 runs got the right numbers). The plugin's gain is in what an expert leaves behind: backups, regression tests, a timed baseline, a filtered list of likely duplicates, a 10-truck plan with margin. The one gap in 0.2.1 was answers that rest on a computation (rankings, plans) with no script saved, so 0.3 adds that rule.
+Limit: graded by me; a test set where the model alone scores under half is still to be built.
