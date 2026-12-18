@@ -22,4 +22,4 @@ AI agents are modest. Asked "why does this error?", they explain and stop. Asked
 
 ## Eval
 
-`eval/` holds six hard tests, ones where the model without the plugin scored 75% or less (`eval/cases.md`, `eval/scores.md`); easier tests were removed and are listed in `eval/README.md`. The gain is largest in the interactive case, where a user types one short line and reads the reply: without the plugin the model tends to stop at the diagnosis and ask "shall I fix it?". On the full conversation set, 0.4 scored 0.92 and 0.5 scored 0.95 (no plugin 0.67).
+`eval/` holds ten hard tests, ones where the model without the plugin scored 75% or less: six conversation tests (`eval/cases.md`, `eval/fixtures/`) and four from a red-team round built on failure types users commonly report (`eval/hard/`). Easier tests were removed and are listed in `eval/README.md`. Without the plugin the model tends to stop at the diagnosis and ask "shall I fix it?", or explain code without running anything. On four held-out tests never used for tuning, three runs each, graded blind: no plugin 0.66, 0.5 0.78, 0.6 0.88 (`eval/scores.md`).
