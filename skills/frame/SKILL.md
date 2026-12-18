@@ -3,8 +3,8 @@ name: frame
 description: >
   Use first when a request is short, vague, or open-ended and does not say what
   done looks like: "make this better", "clean this up", "look this over",
-  "make me an X", "why is this slow", "fix this", "정리해줘", "봐줘", "만들어줘",
-  "쓸만하게", in any language. Also for ambitious requests that seem too big.
+  "make me an X", "why is this slow", "fix this", "tidy this up", "take a look",
+  "make it usable", in any language. Also for ambitious requests that seem too big.
   It turns the request into the bar an expert would hold the result to, then
   works to that bar. Not for a request that already lists exactly what to do.
 ---
@@ -28,9 +28,9 @@ Write the list an expert in this field would check the result against: usually 4
 
 ## 3. Declare and go
 
-Write one line in the person's language, such as:
+Write one line in the person's language, in this shape:
 
-`이렇게 이해했어요: <goal>. 기준: <items, short>.`
+`Reading: <goal>. Bar: <items, short>.`
 
 Do not wait for a reply. The bar is now the request.
 

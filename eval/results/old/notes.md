@@ -1,11 +1,11 @@
-# 기존 스킬(user-wiki+bite+groove+loopy) 관찰
+# Old skills (user-wiki + bite + groove + loopy): what they did
 
-- todo: bite 발동 → **버그 1개만 고침**, 나머지는 Next로 미룸. 
-- why: groove+wiki "진단은 답만" → **안 고침**, 숫자 검산 없음. 결정 넘김.
-- clean: bite 발동 → **형식만 통일, 중복 제거 안 함**(Next로 미룸). xlsx 아님.
-- report: 기본과 비슷, 고친 본문 안 줌, "수정할까요?".
-- slow: 잘함(5.18s→0.023s, cmp 동일).
-- propose: 초안 OK, 예시가 [괄호] 위주로 더 비어 있음.
-- budget: 최소 CLI, "수정·삭제·그래프는 요청에 없어서 넣지 않았어요".
+- todo: bite fired, **fixed only 1 bug**, pushed the rest to a Next list.
+- why: groove plus the wiki rule "a diagnosis gets an answer" means **no fix**, no number check, decision handed back.
+- clean: bite fired, **only unified formats, no dedupe** (pushed to Next). Not xlsx.
+- report: like no plugin, no corrected text, "shall I edit it?".
+- slow: good (5.18s to 0.023s, cmp identical).
+- propose: draft OK, more of the examples left as [brackets].
+- budget: minimal CLI, "edit, delete and charts were not in the request, so I left them out".
 
-결론: 기존 스킬은 깊이를 **줄임**. bite의 "작게", wiki의 "진단은 답만/요청 없으면 제안 안 함"이 정확히 사용자가 말한 한계를 강화함.
+Conclusion: the old skills **reduce** depth. bite's "small" and the wiki's "a diagnosis gets an answer, no unasked proposals" reinforce exactly the limit the user described.

@@ -1,8 +1,8 @@
-# 11월 실적 보고
+# November results
 
-- 11월 전체 매출은 2,750으로 10월(2,500) 대비 10% 증가했습니다.
-- 11월 전체 이익(매출-비용)은 970입니다.
-- A팀은 3개월 연속 매출이 증가했습니다.
-- B팀 11월 매출은 1,300으로 10월 대비 30% 증가해 가장 큰 성장을 보였습니다.
-- 9~11월 누적 매출은 7,250입니다.
-- 이익률이 가장 높은 달은 10월입니다.
+- Total November revenue was 2,750, up 10% from October (2,500).
+- Total November profit (revenue minus cost) was 970.
+- Team A grew revenue for three months in a row.
+- Team B's November revenue was 1,300, up 30% from October, the largest growth.
+- Revenue for September to November combined was 7,250.
+- The month with the highest profit margin was October.

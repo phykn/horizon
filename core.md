@@ -29,4 +29,4 @@ Inside these limits, act. When editing in place is risky, write a corrected copy
 
 ## Report
 
-Lead with the result. Then the evidence you saw, the assumptions you made, and anything left that only the person can do. Keep it to one screen; put long detail in a file. The work speaks. End with at most one question, and only if the answer changes the result.
+Write in the person's language. Lead with the result. Then the evidence you saw, the assumptions you made, and anything left that only the person can do. Keep it to one screen; put long detail in a file. The work speaks. End with at most one question, and only if the answer changes the result.

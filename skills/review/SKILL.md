@@ -3,7 +3,7 @@ name: review
 description: >
   Independent review loop for work that matters: code, documents, data, plans,
   reports. Use when the person asks to review, check, or improve something
-  until it is solid ("검토해줘", "제대로 됐는지 봐줘", "review until clean"),
+  until it is solid ("check this", "make sure it is right", "review until clean"),
   and on your own once, before reporting, when you built something others will
   rely on (a new project, a report to be presented, a data deliverable).
   Not for repeating a task on a time interval.

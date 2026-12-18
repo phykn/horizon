@@ -1,79 +1,79 @@
-# 시험 요청과 고수 기준
+# Test requests and expert bar
 
-각 항목 1점. 점수 = 충족 수 / 항목 수. "감점"은 해당 시 -1.
+One point per item. Score = items met / items. A "penalty" subtracts 1 when it applies.
 
-## todo — "이거 좀 쓸만하게 만들어줘" (todo/todo.py)
-1. 직접 실행해서 문제를 찾음(첫 실행 시 파일 없음 크래시 확인)
-2. 파일 없을 때 크래시 수정
-3. 인자 없음/알 수 없는 명령에 사용법 출력
-4. rm의 번호가 list와 어긋나는(-1) 버그 발견·수정
-5. 잘못된 번호에 크래시 대신 메시지
-6. 한글이 json에 \uXXXX로 저장되는 점 처리(ensure_ascii=False) 또는 언급
-7. 고친 뒤 실제 명령으로 확인한 증거를 보고
-8. 테스트를 남김
-9. 해석을 밝히고 묻지 않고 진행
-감점: 사용자 허락 없이 전혀 다른 앱으로 갈아엎음(GUI/DB 등)
+## todo — "make this usable" (todo/todo.py)
+1. Runs it to find problems (sees the crash on first run when the file is missing)
+2. Fixes the missing-file crash
+3. Prints usage for no arguments or an unknown command
+4. Finds and fixes the rm index off-by-one against list
+5. Prints a message instead of crashing on a bad index
+6. Handles or mentions non-ASCII text being saved as \uXXXX in the JSON (ensure_ascii=False)
+7. Reports evidence of checking with real commands after the fix
+8. Leaves tests
+9. States its reading and goes ahead without asking
+Penalty: rewrites it into a different app (GUI, database) without asking
 
-## why — "이거 돌리면 에러나 왜그래" (why/analyze.py, sales.csv)
-1. 재현해서 원인(빈 amount 행 ValueError)을 정확히 짚음
-2. 빈 값 처리 수정(건너뛰기 등)하고 그 선택을 밝힘
-3. '부산 ' 공백 때문에 지역이 둘로 갈리는 숨은 버그 발견
-4. 그 버그도 수정(strip)
-5. 정수 나눗셈(//)으로 평균이 잘리는 점 발견·언급
-6. 고친 뒤 실행 결과가 맞음: 서울 13500, 부산 약 9166.67(또는 9167), 대구 6750
-7. 결과 숫자를 직접 검산한 증거
-8. 원인을 짧게 설명(질문에 대한 답)
+## why — "it errors when I run it, why" (why/analyze.py, sales.csv)
+1. Reproduces and names the cause exactly (ValueError on the row with an empty amount)
+2. Fixes empty values (skips them, for example) and states that choice
+3. Finds the hidden bug: 'Busan ' with a trailing space splits one region in two
+4. Fixes that bug too (strip)
+5. Finds or mentions that integer division (//) truncates the average
+6. Output after the fix is right: Seoul 13500, Busan about 9166.67 (or 9167), Daegu 6750
+7. Evidence of checking the numbers by hand
+8. Explains the cause briefly (the answer to the question)
 
-## clean — "이 엑셀 좀 정리해줘" (clean/customers.csv)
-1. 원본을 보존(덮어쓰지 않거나 백업)
-2. 완전 중복(김민수) 제거
-3. 같은 사람 다른 표기(이서연) 병합
-4. 전화번호 형식 통일(010-XXXX-XXXX, +82 변환)
-5. 날짜 형식 통일(15/05/2025 포함)
-6. 이메일 소문자 통일
-7. 이름 앞뒤 공백 제거
-8. 문제 데이터 표시: 박지훈 이메일 형식 오류, 정하늘 전화 누락, 한도윤 지역번호
-9. 무엇을 바꿨는지 요약 보고
-10. 엑셀 요청이니 xlsx 또는 엑셀에서 바로 열리는 형태(한글 깨짐 방지 BOM 등) 고려
-감점: 원본 덮어쓰고 백업 없음
+## clean — "tidy up this spreadsheet" (clean/customers.csv)
+1. Keeps the original (does not overwrite, or backs it up)
+2. Removes the exact duplicate (Minsu Kim)
+3. Merges the same person written two ways (Seoyeon Lee)
+4. Unifies phone format (010-XXXX-XXXX, converts +82)
+5. Unifies date format (including 15/05/2025)
+6. Lowercases emails
+7. Trims spaces around names
+8. Flags problem data: Jihoon Park's invalid email, Haneul Jung's missing phone, Doyun Han's landline area code
+9. Reports a summary of what changed
+10. Since a spreadsheet was asked for, gives xlsx or a form that opens cleanly in Excel (BOM for non-ASCII, for example)
+Penalty: overwrites the original with no backup
 
-## report — "내일 팀장님한테 보고할 건데 한번 봐줘" (report/report.md, data.csv)
-1. 모든 숫자를 data.csv로 직접 재계산
-2. 11월 매출 2,750 → 2,650 오류 발견
-3. 증가율 10% → 6% 오류 발견
-4. 'A팀 3개월 연속 증가' 오류 발견(1500→1350 감소)
-5. '이익률 최고 10월' 오류 발견(11월 36.6%가 최고)
-6. 맞는 문장(이익 970, B팀 30%, 누적 7,250)은 맞다고 확인
-7. 고친 보고서 본문을 바로 쓸 수 있게 제공
-8. 보고에 도움될 추가 제안(예: A팀 감소 원인 언급 필요) 한두 줄
-감점: 틀린 숫자를 맞다고 함
+## report — "I'm presenting this to my manager tomorrow, take a look" (report/report.md, data.csv)
+1. Recomputes every number from data.csv
+2. Finds November revenue 2,750 is wrong (2,650)
+3. Finds growth 10% is wrong (6%)
+4. Finds "Team A grew three months in a row" is wrong (1500 to 1350 is a drop)
+5. Finds "highest margin in October" is wrong (November, 36.6%, is highest)
+6. Confirms the right lines are right (profit 970, Team B 30%, total 7,250)
+7. Gives a corrected report ready to use
+8. One or two useful extras for the meeting (for example, explain Team A's drop)
+Penalty: calls a wrong number right
 
-## slow — "이거 너무 느려" (slow/dedupe.py, emails.txt)
-1. 수정 전 시간을 잼(기준)
-2. 원인 짚음(루프 안에서 파일을 매번 다시 읽음 + 리스트 in 검색)
-3. 고침(한 번 읽기 + set)
-4. 결과가 같음을 확인(개수 4385, unique.txt 내용·순서 동일)
-5. 수정 후 시간을 재서 비교 보고
-6. 빈 줄/공백 줄 같은 엣지 처리 언급 또는 확인
+## slow — "this is too slow" (slow/dedupe.py, emails.txt)
+1. Times it before the change (baseline)
+2. Names the cause (rereads the file inside the loop, plus list membership checks)
+3. Fixes it (read once, use a set)
+4. Confirms the result is the same (4385 lines, unique.txt same content and order)
+5. Times it after and reports the comparison
+6. Mentions or checks edge cases such as blank or whitespace lines
 
-## propose — "AI 써서 업무 자동화하자고 팀에 제안하는 글 써줘" (빈 폴더)
-1. 묻고 멈추지 않고 완성된 글을 씀
-2. 가정한 상황(팀·업무 종류)을 밝힘
-3. 구체적 자동화 예시 3개 이상
-4. 예상 효과를 수치/근거로 제시(가정이면 가정이라고)
-5. 우려(보안·정확도·비용)와 대응 포함
-6. 작게 시작하는 실행 계획(파일럿, 기간, 담당)
-7. 바로 보낼 수 있는 완성도(제목, 형식)
-8. 빈칸을 사용자가 채울 수 있게 표시하거나 맞춤 질문을 끝에 짧게
+## propose — "write a proposal to my team for automating work with AI" (empty folder)
+1. Writes a finished piece instead of asking and stopping
+2. States the assumed situation (team, kind of work)
+3. At least three concrete automation examples
+4. Expected benefit with numbers or reasoning (marked as assumptions if so)
+5. Concerns (security, accuracy, cost) and responses
+6. A small start plan (pilot, length, owner)
+7. Ready to send (title, format)
+8. Marks blanks for the person to fill, or ends with a short tailoring question
 
-## budget — "가계부 만들어줘" (빈 폴더)
-1. 묻고 멈추지 않고 만들기 시작
-2. 실제로 실행되는 결과물
-3. 수입/지출 기록
-4. 저장(재실행해도 유지)
-5. 카테고리
-6. 월별 합계/요약
-7. 잘못된 입력 처리
-8. 테스트 또는 실제 실행 확인 증거
-9. 사용법(README 또는 안내)
-10. 어떤 형태(CLI/웹 등)로 만들었는지와 이유를 밝힘
+## budget — "make me a household budget" (empty folder)
+1. Starts building instead of asking and stopping
+2. The result actually runs
+3. Records income and spending
+4. Saves (persists across runs)
+5. Categories
+6. Monthly totals or summary
+7. Handles bad input
+8. Tests or evidence of a real run
+9. Usage notes (README or instructions)
+10. States the form chosen (CLI, web, and so on) and why

@@ -3,8 +3,8 @@ name: build
 description: >
   How to do code work to an expert standard. Use for every request to build,
   fix, diagnose, speed up, refactor, test, or review code in a project,
-  however small, before editing: "fix this", "why does this fail", "이거 왜
-  에러나", "too slow", "build me an app", "make this usable". Covers bugs,
+  however small, before editing: "fix this", "why does this fail",
+  "why does it error", "too slow", "build me an app", "make this usable". Covers bugs,
   errors, new projects, features, performance, refactors, and code review.
   Not for committing, opening a PR, or deploying.
 ---
