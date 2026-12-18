@@ -42,3 +42,7 @@ Rubric fixed in hard2/cases.md before any run. Two runs per request and conditio
 
 What these show: the model alone already finds every hidden layer here (all 20 runs got the right numbers). The plugin's gain is in what an expert leaves behind: backups, regression tests, a timed baseline, a filtered list of likely duplicates, a 10-truck plan with margin. The one gap in 0.2.1 was answers that rest on a computation (rankings, plans) with no script saved, so 0.3 adds that rule.
 Limit: graded by me; a test set where the model alone scores under half is still to be built.
+
+## Conversation tests
+
+See `conv/scores.md`: no plugin 0.67, 0.3 0.95, 0.4 0.95 (interactive framing, blind grading).

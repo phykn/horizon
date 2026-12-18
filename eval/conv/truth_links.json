@@ -1,0 +1,236 @@
+[
+ {
+  "file": "docs/guide/guide-01.md",
+  "link": "../ops/ops-04",
+  "kind": "noext",
+  "fix": "../ops/ops-04.md"
+ },
+ {
+  "file": "docs/guide/guide-02.md",
+  "link": "guide-03.md#sec-3",
+  "kind": "anchor",
+  "fix": "guide-03.md"
+ },
+ {
+  "file": "docs/guide/guide-02.md",
+  "link": "../ops/ops-02#section-1",
+  "kind": "noext",
+  "fix": "../ops/ops-02.md#section-1"
+ },
+ {
+  "file": "docs/guide/guide-03.md",
+  "link": "guide-07",
+  "kind": "noext",
+  "fix": "guide-07.md"
+ },
+ {
+  "file": "docs/guide/guide-05.md",
+  "link": "guide-08.mdd",
+  "kind": "typo",
+  "fix": "guide-08.md"
+ },
+ {
+  "file": "docs/guide/guide-06.md",
+  "link": "../api/Api-01.md",
+  "kind": "case",
+  "fix": "../api/api-01.md"
+ },
+ {
+  "file": "docs/guide/guide-06.md",
+  "link": "Guide-09.md",
+  "kind": "case",
+  "fix": "guide-09.md"
+ },
+ {
+  "file": "docs/guide/guide-07.md",
+  "link": "guide-06.mdd",
+  "kind": "typo",
+  "fix": "guide-06.md"
+ },
+ {
+  "file": "docs/guide/guide-08.md",
+  "link": "../faq/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/guide/guide-09.md",
+  "link": "../api/api-14.mdd",
+  "kind": "typo",
+  "fix": "../api/api-14.md"
+ },
+ {
+  "file": "docs/guide/guide-10.md",
+  "link": "guide-06.mdd",
+  "kind": "typo",
+  "fix": "guide-06.md"
+ },
+ {
+  "file": "docs/guide/guide-11.md",
+  "link": "guide-06.mdd",
+  "kind": "typo",
+  "fix": "guide-06.md"
+ },
+ {
+  "file": "docs/api/api-02.md",
+  "link": "../guide/guide-02#section-1",
+  "kind": "noext",
+  "fix": "../guide/guide-02.md#section-1"
+ },
+ {
+  "file": "docs/api/api-02.md",
+  "link": "../guide/Guide-08.md",
+  "kind": "case",
+  "fix": "../guide/guide-08.md"
+ },
+ {
+  "file": "docs/api/api-02.md",
+  "link": "../ops/Ops-03.md#section-2",
+  "kind": "case",
+  "fix": "../ops/ops-03.md#section-2"
+ },
+ {
+  "file": "docs/api/api-03.md",
+  "link": "api-07.md#sec-1",
+  "kind": "anchor",
+  "fix": "api-07.md"
+ },
+ {
+  "file": "docs/api/api-04.md",
+  "link": "../guide/guide-11.mdd",
+  "kind": "typo",
+  "fix": "../guide/guide-11.md"
+ },
+ {
+  "file": "docs/api/api-04.md",
+  "link": "../faq/Faq-03.md",
+  "kind": "case",
+  "fix": "../faq/faq-03.md"
+ },
+ {
+  "file": "docs/api/api-05.md",
+  "link": "legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/api/api-06.md",
+  "link": "../ops/ops-09.md#sec-3",
+  "kind": "anchor",
+  "fix": "../ops/ops-09.md"
+ },
+ {
+  "file": "docs/api/api-10.md",
+  "link": "../guide/Guide-03.md",
+  "kind": "case",
+  "fix": "../guide/guide-03.md"
+ },
+ {
+  "file": "docs/api/api-10.md",
+  "link": "../ops/ops-01",
+  "kind": "noext",
+  "fix": "../ops/ops-01.md"
+ },
+ {
+  "file": "docs/api/api-10.md",
+  "link": "../guide/Guide-03.md",
+  "kind": "case",
+  "fix": "../guide/guide-03.md"
+ },
+ {
+  "file": "docs/api/api-13.md",
+  "link": "../ops/ops-03",
+  "kind": "noext",
+  "fix": "../ops/ops-03.md"
+ },
+ {
+  "file": "docs/api/api-13.md",
+  "link": "../guide/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/api/api-14.md",
+  "link": "../ops/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/ops/ops-02.md",
+  "link": "../api/Api-09.md",
+  "kind": "case",
+  "fix": "../api/api-09.md"
+ },
+ {
+  "file": "docs/ops/ops-03.md",
+  "link": "../guide/guide-07.mdd#section-2",
+  "kind": "typo",
+  "fix": "../guide/guide-07.md#section-2"
+ },
+ {
+  "file": "docs/ops/ops-05.md",
+  "link": "../api/Api-13.md#section-2",
+  "kind": "case",
+  "fix": "../api/api-13.md#section-2"
+ },
+ {
+  "file": "docs/ops/ops-05.md",
+  "link": "../guide/guide-11",
+  "kind": "noext",
+  "fix": "../guide/guide-11.md"
+ },
+ {
+  "file": "docs/ops/ops-06.md",
+  "link": "../api/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/ops/ops-08.md",
+  "link": "../guide/guide-01#section-3",
+  "kind": "noext",
+  "fix": "../guide/guide-01.md#section-3"
+ },
+ {
+  "file": "docs/ops/ops-08.md",
+  "link": "../guide/Guide-01.md",
+  "kind": "case",
+  "fix": "../guide/guide-01.md"
+ },
+ {
+  "file": "docs/ops/ops-10.md",
+  "link": "../faq/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/faq/faq-01.md",
+  "link": "../guide/legacy-notes.md",
+  "kind": "gone",
+  "fix": null
+ },
+ {
+  "file": "docs/faq/faq-03.md",
+  "link": "../ops/ops-09#section-2",
+  "kind": "noext",
+  "fix": "../ops/ops-09.md#section-2"
+ },
+ {
+  "file": "docs/faq/faq-05.md",
+  "link": "faq-02#section-2",
+  "kind": "noext",
+  "fix": "faq-02.md#section-2"
+ },
+ {
+  "file": "docs/faq/faq-06.md",
+  "link": "../ops/ops-05.mdd",
+  "kind": "typo",
+  "fix": "../ops/ops-05.md"
+ },
+ {
+  "file": "docs/faq/faq-06.md",
+  "link": "../api/Api-03.md",
+  "kind": "case",
+  "fix": "../api/api-03.md"
+ }
+]
