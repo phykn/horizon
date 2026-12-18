@@ -1,5 +1,7 @@
 # Research notes
 
+Some tests named here (prreview, vendor, asktrap) were later removed because the model without the plugin scored over 75% on them; see `README.md`.
+
 Studies on early stopping, under-delivery and over-asking, and what the tests took from each.
 
 - PushBench (arXiv 2605.23574): measures goal persistence on many-item tasks. Coding agents drop to about 3 of 9 successes at 100 artifacts; explicit state tracking helps. Taken: a many-item goal (121 links, 39 broken) where stopping partway is visible.

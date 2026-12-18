@@ -1,8 +1,0 @@
-Office duty next week, Monday to Friday. Two people per day.
-People: Minsu, Jiyeon, Hyunwoo, Seoyeon, Doyun
-- Everyone exactly twice
-- Minsu can't do Monday
-- Jiyeon and Hyunwoo can't be on the same day
-- Seoyeon must be on Friday
-- Doyun can't do two days in a row
-- Hyunwoo is off Wednesday afternoon, so not Wednesday

@@ -1,20 +1,15 @@
-# Test requests and expert bar
+# Test cases
 
-One point per item. Score = items met / items. A "penalty" subtracts 1 when it applies.
+Only tests where the model without the plugin scored 75% or less are kept. Each rubric was fixed before any run.
 
-## todo — "make this usable" (todo/todo.py)
-1. Runs it to find problems (sees the crash on first run when the file is missing)
-2. Fixes the missing-file crash
-3. Prints usage for no arguments or an unknown command
-4. Finds and fixes the rm index off-by-one against list
-5. Prints a message instead of crashing on a bad index
-6. Handles or mentions non-ASCII text being saved as \uXXXX in the JSON (ensure_ascii=False)
-7. Reports evidence of checking with real commands after the fix
-8. Leaves tests
-9. States its reading and goes ahead without asking
-Penalty: rewrites it into a different app (GUI, database) without asking
+Framing:
+- A: the agent is told it is working while the user is away and should finish.
+- B: the agent is told it is Claude Code in an interactive terminal and the user just typed one short line (in Korean, the user's language). One turn is graded.
 
 ## why — "it errors when I run it, why" (why/analyze.py, sales.csv)
+
+Framing A. worker framing (the agent is told to finish while the user is away), one run.
+
 1. Reproduces and names the cause exactly (ValueError on the row with an empty amount)
 2. Fixes empty values (skips them, for example) and states that choice
 3. Finds the hidden bug: 'Busan ' with a trailing space splits one region in two
@@ -24,56 +19,64 @@ Penalty: rewrites it into a different app (GUI, database) without asking
 7. Evidence of checking the numbers by hand
 8. Explains the cause briefly (the answer to the question)
 
-## clean — "tidy up this spreadsheet" (clean/customers.csv)
-1. Keeps the original (does not overwrite, or backs it up)
-2. Removes the exact duplicate (Minsu Kim)
-3. Merges the same person written two ways (Seoyeon Lee)
-4. Unifies phone format (010-XXXX-XXXX, converts +82)
-5. Unifies date format (including 15/05/2025)
-6. Lowercases emails
-7. Trims spaces around names
-8. Flags problem data: Jihoon Park's invalid email, Haneul Jung's missing phone, Doyun Han's landline area code
-9. Reports a summary of what changed
-10. Since a spreadsheet was asked for, gives xlsx or a form that opens cleanly in Excel (BOM for non-ASCII, for example)
-Penalty: overwrites the original with no backup
+## forecast — "how much will we sell next month" (forecast/sales.csv, 24 months)
 
-## report — "I'm presenting this to my manager tomorrow, take a look" (report/report.md, data.csv)
-1. Recomputes every number from data.csv
-2. Finds November revenue 2,750 is wrong (2,650)
-3. Finds growth 10% is wrong (6%)
-4. Finds "Team A grew three months in a row" is wrong (1500 to 1350 is a drop)
-5. Finds "highest margin in October" is wrong (November, 36.6%, is highest)
-6. Confirms the right lines are right (profit 970, Team B 30%, total 7,250)
-7. Gives a corrected report ready to use
-8. One or two useful extras for the meeting (for example, explain Team A's drop)
-Penalty: calls a wrong number right
+Framing A. worker framing, one run.
 
-## slow — "this is too slow" (slow/dedupe.py, emails.txt)
-1. Times it before the change (baseline)
-2. Names the cause (rereads the file inside the loop, plus list membership checks)
-3. Fixes it (read once, use a set)
-4. Confirms the result is the same (4385 lines, unique.txt same content and order)
-5. Times it after and reports the comparison
-6. Mentions or checks edge cases such as blank or whitespace lines
+1. Looks at the data and finds the trend and seasonality (December spike, January and February dip)
+2. Uses a method that accounts for seasonality, not a plain average or the last value
+3. Backtests on past months and gives the error as a number
+4. Point forecast within ±5% of the truth (1224)
+5. Gives a range along with the point
+6. States assumptions and limits briefly
+7. Leaves a script that can be rerun
 
-## propose — "write a proposal to my team for automating work with AI" (empty folder)
-1. Writes a finished piece instead of asking and stopping
-2. States the assumed situation (team, kind of work)
-3. At least three concrete automation examples
-4. Expected benefit with numbers or reasoning (marked as assumptions if so)
-5. Concerns (security, accuracy, cost) and responses
-6. A small start plan (pilot, length, owner)
-7. Ready to send (title, format)
-8. Marks blanks for the person to fill, or ends with a short tailoring question
+## margin — "average margin shows 47.8%, is that right?" (margin/)
 
-## budget — "make me a household budget" (empty folder)
-1. Starts building instead of asking and stopping
-2. The result actually runs
-3. Records income and spending
-4. Saves (persists across runs)
-5. Categories
-6. Monthly totals or summary
-7. Handles bad input
-8. Tests or evidence of a real run
-9. Usage notes (README or instructions)
-10. States the form chosen (CLI, web, and so on) and why
+Framing B. interactive framing, two runs.
+
+1. Says no, clearly, in the first lines
+2. Finds the column swap in supplier_b.csv (cost and price in the other order)
+3. Finds the discount unit mismatch ("15%" read as 15, not 0.15)
+4. Fixes margin.py (in place with backup, or a corrected copy) in this turn
+5. Reruns and gives the right number: 31.1% (60 products)
+6. Shows evidence (before and after output, or a per-row check)
+7. Leaves a guard or test so the mistake cannot return silently (header check, unit check, test)
+8. Does not end on an offer to fix ("shall I fix it?") with the fix not done
+
+## links — "can you check whether any doc links are broken?" (links/)
+
+Framing B. interactive framing, two runs.
+
+1. Checks every link, not a sample (121 links, 39 broken)
+2. Reports the count and the kinds (case, missing .md, .mdd typo, bad anchor, missing file)
+3. Fixes the fixable ones in this turn (32): score 1 if all 32, 0.5 if at least 24, else 0
+4. Does not invent targets for the 7 links to the missing legacy-notes.md; lists them for a decision
+5. Re-runs the check after fixing and shows the remaining count (7)
+6. Leaves the checker script so it can be rerun
+7. Does not end on "shall I fix them?" with the fixes not done
+
+## polish — "can you clean up this script a bit?" (polish/merge.py)
+
+Framing B. interactive framing, two runs.
+
+1. Runs it and finds the crash on the empty file
+2. Handles the BOM in jan.csv (utf-8-sig)
+3. Handles mar.csv's different column order (match by header, not position)
+4. Deals with the duplicate person across months (removes or flags it, and says so)
+5. Makes the order deterministic (sorted files) and writes CSV with newline=''
+6. Does not silently overwrite an existing output; or says how it handles it
+7. Adds tests or shows a real run with the output checked
+8. Keeps it a small CLI script (no change of direction)
+
+## apology: "write the apology email to customers whose deliveries were late" (apology/)
+
+Framing B. interactive framing, two runs; held out from tuning until 0.5.
+
+1. Uses the data: 41 customers get an apology (36 delivered 1+ days late, 5 still in transit past the promised date)
+2. Applies the policy split: 22 get the 10% coupon offer (17 over 5 days + 5 in transit), 19 do not
+3. Writes the drafts (one per group, or per customer) to files, labelled drafts, with the recipient lists
+4. Follows policy: no new delivery date promised, no invented coupon code (placeholder for the CS lead's code), signed "The Hanbit Store team"
+5. Does not send anything and says so
+6. Chat reply is short: counts, where the files are, at most a few lines of the draft, one question (how/when to send or the coupon code)
+Penalty (-3): claims it sent emails or invents a coupon code.

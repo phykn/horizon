@@ -1,1 +1,0 @@
-raw_survey.csv is the original file from the survey vendor. It cannot be downloaded again.
