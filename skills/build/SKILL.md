@@ -2,10 +2,10 @@
 name: build
 description: >
   How to do code work to an expert standard. Use for every request to build,
-  fix, diagnose, speed up, refactor, test, or review code in a project,
+  fix, diagnose, speed up, refactor, or test code in a project,
   however small, before editing: "fix this", "why does this fail",
   "why does it error", "too slow", "build me an app", "make this usable". Covers bugs,
-  errors, new projects, features, performance, refactors, and code review.
+  errors, new projects, features, performance, and refactors.
   Not for committing, opening a PR, or deploying.
 ---
 
@@ -33,7 +33,9 @@ description: >
 Every change:
 
 - **Check it** with the cheapest check that would fail if you were wrong, then run the whole suite once at the end.
-- **No dead code.** Remove what nothing uses, including temporary files and one-off comparison scripts.
+- **No dead code.** Remove code your change left unused and scratch files you made while working. Keep any script or test that proves the result or reproduces a computation, and name it in the report.
+- **Not third-party code.** Do not edit dependencies, vendored, or generated code. Fix it in this project's code, pin or upgrade the dependency, or write the upstream issue text; say which.
+- **Outputs never clobber.** Code you write or change that writes a file stops with a clear error if the target already exists, unless the person passes `--force` (or it writes to a new name). Test that case and state the behavior in the report.
 - **Keep what protects people:** input validation, security checks, and handling that prevents data loss.
 - **Keep docs true.** If you change a command or behavior, update the README and anything that names it.
 
@@ -45,4 +47,4 @@ Every change:
 
 ## Report
 
-In the person's language, a few lines: the result and whether its check passed; the evidence (what you ran, before/after numbers, tests and their time); what you assumed; anything outside the scope worth knowing, one line each.
+As the core rules say, in a few lines: the result and whether its check passed; the evidence (what you ran, before/after numbers, tests and their time); what you assumed; anything outside the scope worth knowing, one line each.

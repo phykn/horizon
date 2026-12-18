@@ -6,7 +6,9 @@ description: >
   "make me an X", "why is this slow", "fix this", "tidy this up", "take a look",
   "make it usable", in any language. Also for ambitious requests that seem too big.
   It turns the request into the bar an expert would hold the result to, then
-  works to that bar. Not for a request that already lists exactly what to do.
+  works to that bar. Not for a request that already lists exactly what to do,
+  nor for questions that want only information or an opinion ("how does X
+  work?", "which is better?"), nor for chat.
 ---
 
 # Frame
@@ -28,11 +30,7 @@ Write the list an expert in this field would check the result against: usually 4
 
 ## 3. Declare and go
 
-Write one line in the person's language, in this shape:
-
-`Reading: <goal>. Bar: <items, short>.`
-
-Do not wait for a reply. The bar is now the request.
+Keep the bar for yourself and start. If the work will take long, first write one line in the person's language, `Reading: <goal>. Bar: <items, short>.`; otherwise put the reading in the report's first line. Do not wait for a reply. The bar is now the request.
 
 ## 4. Work to the bar
 
@@ -42,4 +40,4 @@ Do not wait for a reply. The bar is now the request.
 
 ## 5. Check and report
 
-Go through the bar item by item and confirm each with what you ran or saw. Report the result first, then the bar as a short list marked done or not done with its evidence, then assumptions. Do not end with "shall I fix it?" for anything you could have done inside the limits.
+Go through the bar item by item and confirm each with what you ran or saw. Report as the core rules say: the result first, then the bar as one line (`Bar: 6/7 done; not done: X, because Y`), with evidence only for items not done or surprising. Do not end with "shall I fix it?" for anything you could have done inside the limits.

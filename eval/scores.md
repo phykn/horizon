@@ -46,3 +46,7 @@ Limit: graded by me; a test set where the model alone scores under half is still
 ## Conversation tests
 
 See `conv/scores.md`: no plugin 0.67, 0.3 0.95, 0.4 0.95 (interactive framing, blind grading).
+
+## Held-out tests (0.5)
+
+See `eval/heldout/scores.md`: no plugin 0.89, 0.4 0.89, 0.5 0.86 over four tests kept out of tuning.

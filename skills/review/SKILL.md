@@ -2,11 +2,11 @@
 name: review
 description: >
   Independent review loop for work that matters: code, documents, data, plans,
-  reports. Use when the person asks to review, check, or improve something
-  until it is solid ("check this", "make sure it is right", "review until clean"),
+  reports. Use when the person asks for a thorough or repeated review
+  ("review this properly", "review until clean", "make sure it is solid"),
   and on your own once, before reporting, when you built something others will
   rely on (a new project, a report to be presented, a data deliverable).
-  Not for repeating a task on a time interval.
+  Not for a quick "is this right?", and not for repeating a task on a time interval.
 ---
 
 # Review
@@ -36,7 +36,7 @@ You judge your own work as you meant it. A fresh reviewer judges it as it is.
 2. **Triage.** Look at each critical or major finding yourself. Accept what is real and serves the goal; reject what is wrong or against a decision the person made, with a reason.
 3. **Fix** the accepted findings, then run the check and look at the actual change.
 
-Stop when a round has no accepted critical or major finding. When you run this on your own before a report, one round is enough unless it finds a critical problem.
+Stop when a round has no accepted critical or major finding, or after four rounds; then report what remains. When you run this on your own before a report, one round is enough unless it finds a critical problem.
 
 ## Finish
 
