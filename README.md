@@ -11,11 +11,10 @@
 
 | Same 7 hard tests, 5 runs each, graded blind | Score |
 |---|---|
-| No plugin | 49% |
-| horizon 0.7 | 68% |
-| **horizon 0.8** | **79%** |
+| Without horizon | 49% |
+| **With horizon** | **79%** |
 
-The sample is small (35 runs per condition), and two of the seven tests are tied to the newest rule. Without those two: no plugin 52%, 0.7 74%, 0.8 75%. Per-test scores and spread are in [eval/scores.md](eval/scores.md).
+The sample is small (35 runs each), and two of the seven tests are tied to horizon's newest rule. Without those two: 52% without horizon, 75% with it. Per-test scores, spread and version history are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -45,16 +44,15 @@ Two of the eval tests, quoted from real graded runs (the runs were in Korean; tr
 
 | | Reply |
 |---|---|
-| No plugin | "No, on the real data it actually got about 6x slower ... I didn't touch the code." All five no-plugin runs found the cause and left it unfixed. |
-| horizon 0.8 | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." Before 585 ms, now 1316 ms, fixed 212 ms. |
+| Without horizon | "No, on the real data it actually got about 6x slower ... I didn't touch the code." All five runs without horizon found the cause and left it unfixed. |
+| With horizon | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." Before 585 ms, now 1316 ms, fixed 212 ms. |
 
 **"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but within each device social converts better; the pooled gap comes from device mix plus a tracking bug.
 
 | | Reply |
 |---|---|
-| No plugin | "Search converts a little better. But the 2x gap in report.py is mostly a counting error ..." Found the bug, gave the wrong answer. |
-| horizon 0.7 | "Search converts better. But the gap isn't as big as the report shows." Acting on this moves budget the wrong way. |
-| horizon 0.8 | "Per session, social converts better than search. But the current report counts social far too low, so don't move budget on that number." Desktop 9.18% vs 7.42%, mobile 4.26% vs 3.02%. |
+| Without horizon | "Search converts a little better. But the 2x gap in report.py is mostly a counting error ..." Found the bug, gave the wrong answer. |
+| With horizon | "Per session, social converts better than search. But the current report counts social far too low, so don't move budget on that number." Desktop 9.18% vs 7.42%, mobile 4.26% vs 3.02%. |
 
 ## What's inside
 
