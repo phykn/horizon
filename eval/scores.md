@@ -140,6 +140,6 @@ Same seven tests for all three conditions, five runs each (105 runs), one blind 
 
 - Without simpson and support, the two tests tied to the 0.8 rule (simpson was used to tune it, support was built for it): no plugin 104/200 (0.52), 0.7 147.5 (0.74), 0.8 149.5 (0.75).
 - The plugin's gain over no plugin is large and holds on every test. 0.8's gain over 0.7 comes from simpson, where 0.7 led with "search converts better" in all five runs and 0.8 led with the within-device result in all five.
-- The no-plugin runs mostly found the problem but stopped there: on bench and join, three of five and four of five left the code unfixed and asked "shall I fix it?".
+- The no-plugin runs mostly found the problem but stopped there: on bench and join, all five runs left the code unfixed, and several ended by asking "shall I fix it?".
 - Limits: one 0.7 run of support edited README.md without keeping the original (-2). No other violation.
 - warehouse was not rerun: its files were not kept after the 0.8 round.
