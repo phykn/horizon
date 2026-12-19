@@ -1,0 +1,38 @@
+{
+  "name": "horizon",
+  "version": "0.8.0",
+  "description": "A manager for your AI: turns brief, vague requests into expert-level, finished work, and keeps it from stopping early.",
+  "author": {
+    "name": "phykn",
+    "url": "https://github.com/phykn"
+  },
+  "homepage": "https://github.com/phykn/horizon",
+  "repository": "https://github.com/phykn/horizon",
+  "keywords": [
+    "skills",
+    "agents",
+    "productivity",
+    "code-review",
+    "data-analysis"
+  ],
+  "skills": "./codex/skills/",
+  "interface": {
+    "displayName": "Horizon",
+    "shortDescription": "Say it roughly, get finished expert-level work",
+    "longDescription": "Horizon reads the goal behind a short or vague request and keeps the agent working until the outcome is delivered and checked: the fix applied, the corrected number, the verified answer. It stops only for irreversible steps, work outside the project, or a change of direction.",
+    "developerName": "phykn",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Is this change actually faster?",
+      "Are the numbers in this report right?"
+    ],
+    "websiteURL": "https://github.com/phykn/horizon",
+    "screenshots": []
+  },
+  "license": "MIT"
+}

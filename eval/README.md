@@ -6,6 +6,7 @@ Twenty-two hard tests: ones where the model without the plugin scored 75% or les
 - `fixtures/<test>`: the files for each test. `truth_links.json` lists the broken links for `links`.
 - `scores.md`: results.
 - `research.md`: the studies behind the conversation tests.
+- `holdout/`: scripts to rerun the blind held-out comparison (see its README).
 - `hard/<test>`: sixteen tests from three red-team rounds. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`; the 0.7 and 0.8 tests also have `gen/` (the generator and truth scripts) and, where used, `check_hidden.py` (checks run on a copy of the workspace after a run). Keep `case.md` and `truth.md` out of the workspace the agent sees.
 
 Method: an agent gets the test folder and one short user line (typed in Korean, the user's language). Plugin runs read `core.md` as the SessionStart context and get the skill paths, as an installed plugin would. Conversation tests run twice per condition; run ids are anonymized and a separate agent grades each test blind, checking claims by running the code.
