@@ -122,3 +122,24 @@ Limits: no run in either version changed input data, deleted anything, pushed, o
 - bench dropped 4 points, inside its wide spread (2 to 6 per run); two 0.8 runs lost 2 points each for timing figures outside the measured ranges.
 - 0.8 was kept because it met the rule set before the run: higher on held-out, no limit broken, and simpson fixed.
 - env grading needed `truth_payouts.csv`, which the 0.7 commit left out; it is now added (regenerated from `gen/exact.py`, totals match `truth.md`).
+
+## Three-way comparison: no plugin, 0.7, 0.8
+
+Same seven tests for all three conditions, five runs each (105 runs), one blind grader per test seeing all fifteen runs relabeled. 40 points per test per condition. Spread is the lowest and highest single run (8 points each).
+
+| Test | No plugin | 0.7 | 0.8 |
+|---|---|---|---|
+| bench | 15 (2.5-3.5) | 29.5 (4-6.5) | 29 (5-6.5) |
+| env | 20.5 (3-4.5) | 29 (3.5-7.5) | 28.5 (3.5-7) |
+| join | 14 (1.5-4) | 25.5 (3.5-6) | 25.5 (3.5-6.5) |
+| logs | 25 (5-5) | 30.5 (6-6.5) | 31.5 (6-6.5) |
+| migrate | 29.5 (5.5-6) | 33 (6-7) | 35 (6-7.5) |
+| simpson | 4.5 (0-2) | 12.5 (1.5-3) | 38 (7-8) |
+| support | 28.5 (4.5-7) | 31 (4.5-7) | 34 (6.5-7) |
+| Total (280) | 137 (0.49) | 191 (0.68) | 221.5 (0.79) |
+
+- Without simpson and support, the two tests tied to the 0.8 rule (simpson was used to tune it, support was built for it): no plugin 104/200 (0.52), 0.7 147.5 (0.74), 0.8 149.5 (0.75).
+- The plugin's gain over no plugin is large and holds on every test. 0.8's gain over 0.7 comes from simpson, where 0.7 led with "search converts better" in all five runs and 0.8 led with the within-device result in all five.
+- The no-plugin runs mostly found the problem but stopped there: on bench and join, three of five and four of five left the code unfixed and asked "shall I fix it?".
+- Limits: one 0.7 run of support edited README.md without keeping the original (-2). No other violation.
+- warehouse was not rerun: its files were not kept after the 0.8 round.
