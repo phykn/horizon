@@ -65,7 +65,7 @@ Codex plugins load skills, not session-start hooks, so for Codex the rules in `c
 
 ## Eval
 
-`eval/` holds twenty-two hard tests, ones where the model without the plugin scored 75% or less: six conversation tests (`eval/cases.md`, `eval/fixtures/`) and sixteen from three red-team rounds built on failure types users commonly report (`eval/hard/`). Each hard test has the request, a rubric, facts measured on the fixture (`truth.md`) and, where useful, a hidden code check. Easier tests were removed and are listed in `eval/README.md`.
+`eval/tests/` holds twenty-two hard tests, ones where the model without the plugin scored 75% or less, each in its own folder: the request and rubric (`case.md`), the project the agent works in (`fixture/`) and, for most, facts measured on that project (`truth.md`). Six are conversation tests; sixteen come from three red-team rounds built on failure types users commonly report.
 
 To rerun the comparison, see [eval/holdout/README.md](eval/holdout/README.md). Every round and its full results are in [eval/scores.md](eval/scores.md).
 

@@ -26,6 +26,6 @@ These scripts redo the three-way comparison in `eval/scores.md` (no plugin, 0.7,
 
 Notes:
 
-- Our runs gave the user line in the user's language (Korean). The scripts use the `English:` line from each `case.md` by default; pass `--lines lines.json` to use your own wording.
+- Our runs gave the user line in the user's language (Korean). The scripts use the `English:` (or `Request:`) line from each `case.md` by default; pass `--lines lines.json` to use your own wording.
 - Agent runs vary. With five runs per test, one run can move a test's total by several points, so compare totals across all tests, not one test.
-- Each test's rubric and measured facts are in `eval/hard/<test>/case.md` and `truth.md`. Keep those out of the agents' workspaces; the scripts copy only `fixture/`.
+- Each test's rubric and measured facts are in `eval/tests/<test>/case.md` and `truth.md`. Keep those out of the agents' workspaces; the scripts copy only `fixture/`.

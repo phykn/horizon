@@ -2,12 +2,16 @@
 
 Twenty-two hard tests: ones where the model without the plugin scored 75% or less. Easier tests were removed because they could not show a gain.
 
-- `cases.md`: the requests and rubrics, fixed before any run, and how each run is framed.
-- `fixtures/<test>`: the files for each test. `truth_links.json` lists the broken links for `links`.
-- `scores.md`: results.
+- `tests/<test>/`: one folder per test. `case.md` holds the request and the rubric, fixed before any run; `fixture/` is the project the agent works in. Most tests also have `truth.md` (facts measured on the fixture), and the newer ones `gen/` (generator and truth scripts) and `check_hidden.py` (checks run on a copy of the workspace after a run). Keep everything except `fixture/` out of the workspace the agent sees.
+- `scores.md`: results of every round.
 - `research.md`: the studies behind the conversation tests.
-- `holdout/`: scripts to rerun the blind held-out comparison (see its README).
-- `hard/<test>`: sixteen tests from three red-team rounds. Each has `case.md` (request and rubric), `truth.md` (facts measured on the fixture) and `fixture/`; the 0.7 and 0.8 tests also have `gen/` (the generator and truth scripts) and, where used, `check_hidden.py` (checks run on a copy of the workspace after a run). Keep `case.md` and `truth.md` out of the workspace the agent sees.
+- `holdout/`: scripts to rerun the blind comparison (see its README).
+
+Tests: six conversation tests (apology, forecast, links, margin, polish, why) and sixteen from three red-team rounds (the rest).
+
+Framing for the conversation tests:
+- A: the agent is told it is working while the user is away and should finish.
+- B: the agent is told it is Claude Code in an interactive terminal and the user just typed one short line (in Korean, the user's language). One turn is graded.
 
 Method: an agent gets the test folder and one short user line (typed in Korean, the user's language). Plugin runs read `core.md` as the SessionStart context and get the skill paths, as an installed plugin would. Conversation tests run twice per condition; run ids are anonymized and a separate agent grades each test blind, checking claims by running the code.
 

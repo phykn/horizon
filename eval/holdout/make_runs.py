@@ -12,13 +12,13 @@ OUT/prompts/<run>.txt is the full prompt for one agent session; run each in a fr
 use tools (we used fresh Claude Code subagents) and have it write its reply to OUT/out/<run>.md.
 Then run OUT/grade/<test>.txt in a fresh session per test, and score with score.py.
 
-The user line comes from the "English:" line of each case.md. Our runs used the original line in
+The user line comes from the "English:" (or "Request:") line of each case.md. Our runs used the original line in
 the user's language; pass --lines with a JSON object {test: line} to use your own lines.
 """
 import argparse, json, os, random, re, shutil, string, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-HARD = os.path.join(os.path.dirname(HERE), "hard")
+HARD = os.path.join(os.path.dirname(HERE), "tests")
 DEFAULT_TESTS = ["bench", "env", "join", "logs", "migrate", "simpson", "support"]
 
 
@@ -26,9 +26,9 @@ def user_line(test, lines):
     if test in lines:
         return lines[test]
     with open(os.path.join(HARD, test, "case.md")) as f:
-        m = re.search(r'^English: "(.*)"\s*$', f.read(), re.M)
+        m = re.search(r'^(?:English|Request): "(.*)"\s*$', f.read(), re.M)
     if not m:
-        sys.exit(f"no English line in {test}/case.md")
+        sys.exit(f"no English or Request line in {test}/case.md")
     return m.group(1)
 
 
