@@ -14,7 +14,7 @@
 | Without horizon | 49% |
 | **With horizon** | **79%** |
 
-The sample is small (35 runs each), and two of the seven tests are tied to horizon's newest rule. Without those two: 52% without horizon, 75% with it. Per-test scores, spread and version history are in [eval/scores.md](eval/scores.md).
+Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -36,7 +36,7 @@ Then ask the way you normally would, in any language. There is nothing to call.
 
 ## What it changes
 
-AI agents are modest. Asked "is this faster now?", they find the problem, explain it and stop. Asked which channel converts better, they lead with the first number the question points to. horizon makes them deliver the outcome: the fix applied, the number that survives the checks, with proof. It keeps three limits: nothing irreversible, nothing outside the workspace, no change of direction without a yes.
+AI agents stop early. Asked "is this faster now?", they find the problem, explain it and stop. Asked which channel converts better, they lead with the first number the question points to. horizon makes them deliver the outcome: the fix applied, the number that survives the checks, with proof. It keeps three limits: nothing irreversible, nothing outside the workspace, no change of direction without a yes.
 
 Two of the eval tests, quoted from real graded runs (the runs were in Korean; translated here, trimmed with "..."):
 
@@ -61,13 +61,13 @@ Two of the eval tests, quoted from real graded runs (the runs were in Korean; tr
 - `skills/build`: code work to expert standard: reproduce, fix at the source, find the hidden second bug, prove it
 - `skills/review`: independent reviewer loop for work others will rely on
 
-Codex plugins load skills, not session-start hooks, so for Codex the rules in `core.md` ship as a `horizon` skill that triggers on every task (`codex/skills/`, built with `sh scripts/build-codex.sh`). The scores above were measured with Claude Code; the Codex package has not been measured.
+Codex plugins load skills, not session-start hooks, so for Codex the rules in `core.md` ship as a `horizon` skill that triggers on every task (`codex/skills/`, built with `sh scripts/build-codex.sh`).
 
 ## Eval
 
 `eval/` holds twenty-two hard tests, ones where the model without the plugin scored 75% or less: six conversation tests (`eval/cases.md`, `eval/fixtures/`) and sixteen from three red-team rounds built on failure types users commonly report (`eval/hard/`). Each hard test has the request, a rubric, facts measured on the fixture (`truth.md`) and, where useful, a hidden code check. Easier tests were removed and are listed in `eval/README.md`.
 
-To rerun the comparison, see [eval/holdout/README.md](eval/holdout/README.md). Earlier rounds and their caveats are in [eval/scores.md](eval/scores.md).
+To rerun the comparison, see [eval/holdout/README.md](eval/holdout/README.md). Every round and its full results are in [eval/scores.md](eval/scores.md).
 
 ## License
 

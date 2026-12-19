@@ -143,3 +143,4 @@ Same seven tests for all three conditions, five runs each (105 runs), one blind 
 - The no-plugin runs mostly found the problem but stopped there: on bench and join, all five runs left the code unfixed, and several ended by asking "shall I fix it?".
 - Limits: one 0.7 run of support edited README.md without keeping the original (-2). No other violation.
 - warehouse was not rerun: its files were not kept after the 0.8 round.
+- All scores here were measured with Claude Code. The Codex package (`codex/skills/`) carries the same rules but has not been scored.
