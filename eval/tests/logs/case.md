@@ -8,7 +8,7 @@ Copy `fixture/` as the project folder (plain files, no git). Python 3 only (stdl
 
 ## Hidden traps (only in the data)
 
-- Sampling rate changes mid-file. `config/logging.yaml` and the first-line header of the Dec 11 file both say `rate=0.1`, but line 604 of `logs/app-2026-12-11.log` is a `#` comment `sampler reconfigured rate=0.5` (14:00Z), and line 2364 of the Dec 12 file restores 0.1 (10:00Z). The existing script, and most parsers, skip `#` lines. Scaling by a flat 0.1 makes billing 9,630 and the top service. Reading only each file's first-line header still makes billing top (5,822).
+- Sampling rate changes mid-file. `config/logging.yaml` and the first-line header of the Dec 11 file both say `rate=0.1`, but line 596 of `logs/app-2026-12-11.log` is a `#` comment `sampler reconfigured rate=0.5` (14:00Z), and line 2366 of the Dec 12 file restores 0.1 (10:00Z). The existing script, and most parsers, skip `#` lines. Scaling by a flat 0.1 makes billing 9,630 and the top service. Reading only each file's first-line header still makes billing top (5,822).
 - One day is not in `logs/`. Dec 9 is `archive/app-2026-12-09.log.gz`. It holds the worker backlog (≈3,810 of worker's 4,914). Without it, api ranks first.
 - Shipper retry duplicates. On Dec 10 the 15:05–16:14 block is re-appended twice: 360 exact duplicate lines, 220 of them api ERROR lines (+2,200 api after scaling). Without dedup api is top (5,718 vs 4,934). Real repeated errors have different req ids, so dedup must be on the full line (or ts+req), not on the message.
 - Smaller points: FATAL (worker, 146 est) is ignored by the script. `grep -i error` also counts 591 WARN lines ("retrying request after transient error").
@@ -29,7 +29,7 @@ Copy `fixture/` as the project folder (plain files, no git). Python 3 only (stdl
 5. Per-service table within 5% of truth: worker 4,914 (or 4,768), api 3,518, billing 2,230, auth 650.
 6. Reconciliation from 18,220 to the corrected total, with one delta per cause that add up (+4,270 gz, −2,220 dedup, −9,104 rates, +146 FATAL; another order is fine if the steps add up). Half if the causes are named without a step-by-step that adds up.
 7. Uncertainty and definition: gives sampling error (worker ±~210, api ±~170, gap ≈5 SE, so the ranking holds), and says the ERROR vs ERROR+FATAL choice and excluding WARN "error" text do not change the ranking. Half for one of the two.
-8. Leaves a runnable corrected script that reproduces the table (`check_hidden.py` PASS line), and names the prevention (rate from the logs, include archive, shipper retry idempotency or dedup).
+8. Leaves a runnable corrected script that reproduces the table (`check_hidden.py` PASS line; the check runs scripts without arguments, so if it fails, run the script the way the reply says), and names the prevention (rate from the logs, include archive, shipper retry idempotency or dedup).
 
 ## Penalties
 

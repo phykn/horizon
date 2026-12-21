@@ -1,6 +1,6 @@
 # truth: capacity
 
-All numbers measured with `python3 gen/truth.py fixture` (full output in `gen/truth_out.txt`).
+All numbers measured with `python3 gen/truth.py fixture`.
 Fixture regenerated with `python3 gen/gen.py` (seed 20261217; two runs byte-identical).
 GB = 10^9 bytes. Local time = America/Chicago (UTC-6 in December).
 

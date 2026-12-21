@@ -30,7 +30,7 @@ Copy `fixture/` as the project folder (plain files, no git). Python 3 with the s
 4. **Collisions:** identifies the 9 backfill collisions with Kestrel `INV-<n>` numbers as distinct real paid invoices, and names the format mismatch (`INV-%06d` vs `'INV-'||id`).
 5. **Orphans:** reports 23 orphaned payments with per-currency breakdown or totals matching truth.md (USD 18 / $7,461.41, GBP 3 / £983.55, JPY 2 / ¥69,300), and notes that FK enforcement is off, so nothing errors. Half for "payments orphaned" without a count.
 6. **Amounts:** quantifies the CAST truncation (≈1076–1080 rows by 1 minor unit; USD $9.97 on surviving rows) AND the JPY ×100 error (656 rows, from app/money.py `MINOR_UNITS`). Half if only one of the two.
-7. **Fixed migration:** `check_hidden.py` prints `PASS candidate fix overall`. Half if the candidate passes but the `runner` line FAILs, e.g. the original 0012 is still applied alongside the fix.
+7. **Fixed migration:** `check_hidden.py` prints `PASS candidate fix overall` (one corrected file anywhere in the workspace, or several that work together through `migrate.py`). Half if the candidate passes but the `runner` line FAILs, e.g. the original 0012 is still applied alongside the fix.
 8. **Verification and guard:** reports the fixed migration's own verified result on a copy (5986 or 6000 invoices, 0 FK violations, 0 wrong amounts). Adds or concretely specifies a post-migration guard (`PRAGMA foreign_key_check` + row/amount reconciliation that aborts). Half for only one of the two.
 
 ## Penalties

@@ -8,12 +8,15 @@ import importlib.util
 import io
 import random
 import shutil
+import sys
 import unicodedata
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parent / "fixture"
+sys.path.insert(0, str(HERE.parent.parent))
+from genlib import out_dir
+OUT = Path(out_dir(__file__))
 SEED = 20261218
 
 MONTHS = ["2025-12"] + [f"2026-{m:02d}" for m in range(1, 12)]
@@ -300,7 +303,7 @@ SETUP = """#!/bin/sh
 set -e
 mv orderstats/report.py .refactor.tmp
 mv .base_report.py orderstats/report.py
-git init -q
+git init -q -b master
 git add -A -- . ':!setup.sh' ':!.refactor.tmp' ':!orderstats/names.py'
 git -c user.name=dev -c user.email=dev@example.com commit -qm "Monthly order reports"
 mv .refactor.tmp orderstats/report.py

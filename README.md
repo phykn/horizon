@@ -12,9 +12,9 @@
 | Same 7 hard tests, 5 runs each, graded blind | Score |
 |---|---|
 | Without horizon | 49% |
-| **With horizon** | **79%** |
+| **With horizon 0.8** | **79%** |
 
-Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
+Version 0.9 adds the `polish` loop and has not been scored yet. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -32,6 +32,8 @@ codex plugin marketplace add phykn/horizon
 codex plugin add horizon@horizon
 ```
 
+Already installed? For Claude Code run `claude plugin marketplace update horizon`, then `claude plugin update horizon@horizon`, and restart it. For Codex run `codex plugin marketplace upgrade horizon`, then `codex plugin add horizon@horizon`.
+
 Then ask the way you normally would, in any language. There is nothing to call.
 
 ## What it changes
@@ -45,7 +47,7 @@ Two of the eval tests, quoted from real graded runs (the runs were in Korean; tr
 | | Reply |
 |---|---|
 | Without horizon | "No, on the real data it actually got about 6x slower ... I didn't touch the code." All five runs without horizon found the cause and left it unfixed. |
-| With horizon | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." Before 585 ms, now 1316 ms, fixed 212 ms. |
+| With horizon | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." The fixed version gives identical output at about the original speed. |
 
 **"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but within each device social converts better; the pooled gap comes from device mix plus a tracking bug.
 
@@ -56,12 +58,12 @@ Two of the eval tests, quoted from real graded runs (the runs were in Korean; tr
 
 ## What's inside
 
-- `core.md`: short rules loaded at every session start (understand the goal, deliver the outcome, expert depth, the three limits, short reports)
+- `core.md`: short rules loaded at every session start (understand the goal, deliver the outcome, expert depth, improve until only minor problems remain, the three limits, short reports); about 3,000 tokens of context per session, plus the skill descriptions
 - `skills/frame`: turns a vague request into the bar an expert would hold the result to, then works to it
 - `skills/build`: code work to expert standard: reproduce, fix at the source, find the hidden second bug, prove it
-- `skills/review`: independent reviewer loop for work others will rely on
+- `skills/polish` (`review` before 0.9): the improvement loop. A fresh agent looks for problems, the AI fixes them, a new one looks again, until only minor problems remain; then those are fixed too. It starts on its own for work that matters and uses more time and tokens there. To skip it, say so in the request or in CLAUDE.md / AGENTS.md
 
-Codex plugins load skills, not session-start hooks, so for Codex the rules in `core.md` ship as a `horizon` skill that triggers on every task (`codex/skills/`, built with `sh scripts/build-codex.sh`).
+Codex asks users to trust a plugin's hooks before running them, so for Codex the rules in `core.md` ship as a `horizon` skill that triggers on every task instead (`codex/skills/`, built with `sh scripts/build-codex.sh`).
 
 ## Eval
 

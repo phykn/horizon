@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
+plan=${1:-docs/horizon/PLAN.md}
+[ -f "$plan" ] || { echo "no plan at $plan"; exit 1; }
 awk '
+{ sub(/\r$/, "") }
 function report(problem) { print problem; problems++ }
 
 function end_task() {
@@ -12,7 +15,7 @@ function mark_requirements(line,    words, total, i, found) {
     total = split(line, words, " ")
     for (i = 1; i <= total; i++) {
         if (words[i] !~ /^R[0-9]+$/) continue
-        named[words[i]] = 1
+        if (section == "## Design" || section == "## Tasks") named[words[i]] = 1
         if (task != "") covered[words[i]] = 1
         found = 1
     }
@@ -25,7 +28,7 @@ in_fence { next }
 {
     prose = $0
     gsub(/`[^`]*`/, "", prose)
-    if (prose ~ /<[^<> =-]([^<>]*[^<> =-])?>/) report("line " NR ": unfilled placeholder")
+    if (prose ~ /<[^<> =-]([^<>]*[^<> =-])?>/) report("line " NR ": unfilled placeholder (put a literal <...> in backticks)")
 }
 
 /^[^ \t]/ { end_task() }
@@ -38,7 +41,7 @@ in_fence { next }
 }
 
 /^- \[.\] / {
-    if ($0 !~ /^- \[[ x]\] T[0-9]+\. /) {
+    if ($0 !~ /^- \[[ xX]\] T[0-9]+\. /) {
         report("line " NR ": task line needs an ID such as T1.")
         next
     }
@@ -50,7 +53,7 @@ in_fence { next }
     done_when = 0
 }
 
-/^[ \t]+- Done when:/ { done_when = 1 }
+/^[ \t]+- Done when:[ \t]*[^ \t]/ { done_when = 1 }
 
 {
     if (!mark_requirements($0) && section == "## Design" && /^- /)
@@ -59,8 +62,12 @@ in_fence { next }
 
 END {
     end_task()
+    for (id in defined) requirements++
+    if (!requirements) report("no requirements found")
+    for (id in tasks) task_count++
+    if (!task_count) report("no tasks found")
     for (id in defined) if (!(id in covered)) report(id ": no task covers it")
     for (id in named) if (!(id in defined)) report(id ": not a requirement")
     exit problems > 0
 }
-' "${1:-docs/horizon/PLAN.md}" && echo "plan ok"
+' "$plan" && echo "plan ok"

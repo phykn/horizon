@@ -12,7 +12,9 @@ from datetime import date, timedelta
 
 SEED = 20261218
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(HERE, "..", "fixture")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from genlib import out_dir
+OUT = out_dir(__file__, sys.argv[1] if len(sys.argv) > 1 else None)
 
 N_NEW = 5300
 N_LEGACY = 700

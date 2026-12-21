@@ -3,8 +3,9 @@
 import csv, gzip, io, os, shutil, sys
 import numpy as np
 
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fixture")
-OUT = os.path.abspath(OUT)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from genlib import out_dir
+OUT = out_dir(__file__, sys.argv[1] if len(sys.argv) > 1 else None)
 SEED = 20261118
 rng = np.random.default_rng(SEED)
 
@@ -263,7 +264,7 @@ w("setup.sh", '''#!/bin/sh
 # Creates the two-commit history, then removes itself.
 set -e
 cd "$(dirname "$0")"
-git init -q
+git init -q -b master
 mkdir -p .tmp_new
 mv skuagg/summarize.py skuagg/legacy.py bench.py .tmp_new/
 cp .setup/summarize_v1.py skuagg/summarize.py

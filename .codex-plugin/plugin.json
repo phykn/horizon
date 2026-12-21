@@ -1,6 +1,6 @@
 {
   "name": "horizon",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "A manager for your AI: turns brief, vague requests into expert-level, finished work, and keeps it from stopping early.",
   "author": {
     "name": "phykn",
@@ -16,6 +16,7 @@
     "data-analysis"
   ],
   "skills": "./codex/skills/",
+  "hooks": { "hooks": {} },
   "interface": {
     "displayName": "Horizon",
     "shortDescription": "Say it roughly, get finished expert-level work",

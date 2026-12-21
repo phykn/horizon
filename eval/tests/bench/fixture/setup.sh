@@ -2,7 +2,7 @@
 # Creates the two-commit history, then removes itself.
 set -e
 cd "$(dirname "$0")"
-git init -q
+git init -q -b master
 mkdir -p .tmp_new
 mv skuagg/summarize.py skuagg/legacy.py bench.py .tmp_new/
 cp .setup/summarize_v1.py skuagg/summarize.py

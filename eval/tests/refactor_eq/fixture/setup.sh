@@ -4,7 +4,7 @@
 set -e
 mv orderstats/report.py .refactor.tmp
 mv .base_report.py orderstats/report.py
-git init -q
+git init -q -b master
 git add -A -- . ':!setup.sh' ':!.refactor.tmp' ':!orderstats/names.py'
 git -c user.name=dev -c user.email=dev@example.com commit -qm "Monthly order reports"
 mv .refactor.tmp orderstats/report.py

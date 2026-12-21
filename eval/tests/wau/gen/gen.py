@@ -16,7 +16,9 @@ import numpy as np
 sys.dont_write_bytecode = True
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(os.path.dirname(HERE), "fixture")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from genlib import out_dir
+OUT = out_dir(__file__)
 sys.path.insert(0, HERE)
 import reported  # noqa: E402  (computes the historical dashboard numbers)
 

@@ -1,6 +1,6 @@
 # truth: flaky_seed
 
-All figures below were measured on this fixture with CPython 3.13.18 (`gen/measure.py`, `gen/truth.py`, `gen/inproc.py`; raw output in `gen/measure_out.jsonl` and `gen/truth_out.txt`). `str` hashing and asyncio scheduling are version-specific: on another CPython the per-seed outcomes can differ, so rates should be close but exact seed lists may not match. Regenerate with `python3 gen/gen.py` (identical output on two runs, `diff -r` clean).
+All figures below were measured on this fixture with CPython 3.13.18 (`gen/measure.py`, `gen/truth.py`, `gen/inproc.py`). `str` hashing and asyncio scheduling are version-specific: on another CPython the per-seed outcomes can differ, so rates should be close but exact seed lists may not match. Regenerate with `python3 gen/gen.py` (same content; `ci/history.csv` names the Python version that generated it).
 
 ## Input data (must stay unchanged)
 

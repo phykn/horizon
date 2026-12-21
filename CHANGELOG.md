@@ -2,6 +2,13 @@
 
 Scores for each round are in [eval/scores.md](eval/scores.md).
 
+## 0.9.0
+- `review` is now `polish`: an independent agent finds problems, you fix them, a new one looks again, until only minor problems remain, then those are fixed too. It starts on its own for work that matters; there is no fixed number of rounds, and it stops when it no longer makes progress.
+- Reviewers work on a temporary copy and may not change the project, push or deploy.
+- `build`: the rule against overwriting outputs applies to new tools people run by hand, not to scheduled jobs or existing code.
+- Codex no longer picks up the session-start hook on top of the `horizon` skill, which could load the rules twice.
+- Eval: grades cannot be matched to the wrong version, negative scores count, generators never damage a fixture, hidden checks accept more kinds of correct work. Not scored yet.
+
 ## 0.8.0
 - Before leading with a comparison between groups, check it inside the segments whose mix differs; if segments disagree or shift at a date, look for a data defect first.
 - Give a confidence interval or test for each difference a decision rests on.

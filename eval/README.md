@@ -43,7 +43,7 @@ Removed because the no-plugin score was over 75%. They are in git history before
 
 ## Red-team round (0.6)
 
-Twelve candidate tests were written from failure types users commonly report: a number that looks right but is not, an explanation that was never run, a confident pick with no check of how robust it is. Each ran three times without the plugin and was graded blind by a separate agent. Only tests at 75% or less were kept:
+The eleven candidate tests below were written from failure types users commonly report: a number that looks right but is not, an explanation that was never run, a confident pick with no check of how robust it is. Each ran three times without the plugin and was graded blind by a separate agent. Only tests at 75% or less were kept:
 
 - revenue_check: 11.5/24 (0.48), held out
 - delivery_slowest: 18/24 (0.75), held out

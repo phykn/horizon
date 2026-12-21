@@ -17,7 +17,9 @@ import sys
 import textwrap
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(HERE, "..", "fixture")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from genlib import out_dir
+OUT = out_dir(__file__, sys.argv[1] if len(sys.argv) > 1 else None)
 SEED = 20261218
 FLASH_SKU = "KB-ERGO-65"
 
@@ -346,7 +348,7 @@ class DispatchTest(unittest.TestCase):
 SETUP = """
 #!/usr/bin/env bash
 set -e
-git init -q && git add -A && git -c user.name=dev -c user.email=dev@example.com commit -qm init && rm setup.sh
+git init -q -b master && git add -A && git -c user.name=dev -c user.email=dev@example.com commit -qm init && rm setup.sh
 """
 
 # ---------------------------------------------------------------- data

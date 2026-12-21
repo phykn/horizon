@@ -5,7 +5,9 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "fixture")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+from genlib import out_dir
+OUT = out_dir(__file__, sys.argv[1] if len(sys.argv) > 1 else None)
 SEED = 20261018
 
 START, END = "2026-07-01", "2026-10-31"
@@ -68,18 +70,15 @@ def main():
     df.loc[mask, "created_at"] = [REPLAY_AT + pd.Timedelta(seconds=int(o)) for o in offs]
     df = df.sort_values(["created_at", "channel"], kind="mergesort").reset_index(drop=True)
     df.insert(0, "order_id", np.arange(500001, 500001 + len(df)))
-    truth = df[["order_id", "true_ts"]].copy()
     df = df.drop(columns=["true_ts"])
     df["created_at"] = df["created_at"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    if os.path.exists(OUT):
-        shutil.rmtree(OUT)
-    shutil.copytree(os.path.join(HERE, "static"), OUT)
+    # The hand-written files come from the shipped fixture; only data/ is generated.
+    static = os.path.join(HERE, "..", "fixture")
+    shutil.copytree(static, OUT, ignore=shutil.ignore_patterns("data", "__pycache__"))
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
     df.to_csv(os.path.join(OUT, "data", "orders.csv"), index=False)
-    # private ground truth (stays in gen/)
-    truth["true_ts"] = truth["true_ts"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-    truth.to_csv(os.path.join(HERE, "private_true_ts.csv"), index=False)
+    # generator parameters, read by truth.py
     params = dict(SEED=SEED, BASE=BASE, AOV=AOV, DOW=DOW, PAY_MULT=PAY_MULT, PAY_NEXT_MULT=PAY_NEXT_MULT,
                   HOLIDAYS=[str(h.date()) for h in HOLIDAYS], HOL_MULT=HOL_MULT, LAUNCH=str(LAUNCH.date()),
                   FEATURE=FEATURE, OUTAGE=[str(OUTAGE_START), str(OUTAGE_END)], replayed_rows=k)

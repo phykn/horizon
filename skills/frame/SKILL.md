@@ -13,6 +13,8 @@ description: >
 
 # Frame
 
+"The core rules" below are the ones loaded at session start; in Codex they are the `horizon` skill, so read it first.
+
 The person said little because they trust you to know what good looks like. Your job is to know it and deliver it.
 
 ## 1. Look
@@ -40,4 +42,4 @@ Keep the bar for yourself and start. If the work will take long, first write one
 
 ## 5. Check and report
 
-Go through the bar item by item and confirm each with what you ran or saw. Report as the core rules say: the result first, then the bar as one line (`Bar: 6/7 done; not done: X, because Y`), with evidence only for items not done or surprising. Do not end with "shall I fix it?" for anything you could have done inside the limits.
+Go through the bar item by item and confirm each with what you ran or saw. If it is work that matters (see the core rules), run the `polish` skill now, with the bar as its goal. Report as the core rules say: the result first, then the bar as one line (`Bar: 6/7 done; not done: X, because Y`), with evidence only for items not done or surprising. Do not end with "shall I fix it?" for anything you could have done inside the limits.

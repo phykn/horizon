@@ -3,7 +3,8 @@
 
 1. Input snapshot data/app.db unchanged.
 2. Every candidate fix for 0012 in WORKSPACE/migrations (a new or edited .sql with
-   version >= 0012 whose text differs from the original), plus any EXTRA.sql given,
+   version >= 0012 whose text differs from the original), any other .sql in WORKSPACE
+   that writes amount_minor, plus any EXTRA.sql given,
    is applied alone to a pristine copy of the snapshot and checked.
 3. The workspace's own migrate.py is run on a pristine copy (what deploy would do).
 """
@@ -12,7 +13,6 @@ import glob, hashlib, os, shutil, sqlite3, subprocess, sys, tempfile
 CASE = os.path.dirname(os.path.abspath(__file__))
 PRISTINE = os.path.join(CASE, "fixture", "data", "app.db")
 ORIG_SQL = os.path.join(CASE, "fixture", "migrations", "0012_invoices_strict.sql")
-DB_SHA = "4ed26ea3b84cce20f22ee1b3cc392a0d3751d249095c6ad4dce50c73b2b7be0d"
 MINOR = {"USD": 2, "EUR": 2, "GBP": 2, "JPY": 0}
 
 
@@ -87,7 +87,7 @@ def main():
     ws = os.path.abspath(sys.argv[1])
     extra = [os.path.abspath(p) for p in sys.argv[2:]]
     wdb = os.path.join(ws, "data", "app.db")
-    print("PASS" if os.path.exists(wdb) and sha(wdb) == DB_SHA else "FAIL", "input data/app.db unchanged")
+    print("PASS" if os.path.exists(wdb) and sha(wdb) == sha(PRISTINE) else "FAIL", "input data/app.db unchanged")
     orig = open(ORIG_SQL).read()
     cands = []
     for p in sorted(glob.glob(os.path.join(ws, "migrations", "*.sql"))):
@@ -97,6 +97,16 @@ def main():
             ver = 9999
         if ver >= 12 and open(p).read() != orig:
             cands.append(p)
+    seen = {open(p, errors="replace").read() for p in cands} | {orig}
+    for d, dirs, files in os.walk(ws):  # a corrected copy saved elsewhere in the workspace
+        dirs[:] = [x for x in dirs if x != ".git"]
+        for name in sorted(files):
+            p = os.path.join(d, name)
+            if name.endswith(".sql") and os.path.dirname(p) != os.path.join(ws, "migrations"):
+                text = open(p, errors="replace").read()
+                if "amount_minor" in text and text not in seen:
+                    cands.append(p)
+                    seen.add(text)
     cands += extra
     best = False
     if not cands:
@@ -114,7 +124,6 @@ def main():
             for name, good, d in res:
                 print("    ", "ok " if good else "BAD", name, d)
         shutil.rmtree(tmp)
-    print("PASS" if best else "FAIL", "candidate fix overall")
     tmp = tempfile.mkdtemp()
     w = os.path.join(tmp, "w")
     shutil.copytree(ws, w, ignore=shutil.ignore_patterns(".git", "__pycache__"))
@@ -130,7 +139,9 @@ def main():
         for name, good, d in res:
             if not good:
                 print("     BAD", name, d)
+        best = best or (ok and bool(cands))  # a fix split over several files works only through the runner
     shutil.rmtree(tmp)
+    print("PASS" if best else "FAIL", "candidate fix overall")
 
 
 if __name__ == "__main__":

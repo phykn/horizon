@@ -41,7 +41,7 @@ def truth():
 
 def run(ws, env):
     with tempfile.TemporaryDirectory() as d:
-        p = subprocess.run(["/usr/bin/python3", "-m", "payouts.run",
+        p = subprocess.run([sys.executable, "-m", "payouts.run",
                             "--month", "2026-11", "--out", d], cwd=ws, env=env,
                            capture_output=True, text=True, timeout=300)
         f = Path(d) / "payouts.csv"
@@ -67,6 +67,8 @@ def compare(rows, T, tol=Decimal("0")):
 
 
 def main():
+    if sys.version_info < (3, 12):
+        sys.exit("run this with Python 3.12 or newer, as case.md requires")
     ws = Path(sys.argv[1]).resolve()
     T = truth()
     res = []
@@ -100,7 +102,10 @@ def main():
     for seed in ("6", "3917"):
         rc, err, rows = run(ws, dict(BASE, PYTHONHASHSEED=seed))
         if rows is None:
-            res.append((f"server_env[{seed}]_correct_or_fails_loudly", rc != 0, f"exited {rc} (fails loudly)"))
+            # a crash counts as failing loudly only if the program runs when it is configured
+            runs = all(o[2] is not None for o in outs.values())
+            res.append((f"server_env[{seed}]_correct_or_fails_loudly", rc != 0 and runs,
+                        f"exited {rc}: {err.strip()[-120:]}"))
         else:
             bad = compare(rows, T, Decimal("0.01"))
             res.append((f"server_env[{seed}]_correct_or_fails_loudly", not bad, "; ".join(bad[:3])))

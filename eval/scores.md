@@ -1,5 +1,7 @@
 # Scores
 
+The model, effort setting and Claude Code version behind these runs, and the grader's model, were not recorded. Compare versions within one table, not across tables, and record all four for new runs.
+
 ## Kept tests
 
 Points per test. why and forecast: one run, graded by me. The others: two runs summed, graded blind.

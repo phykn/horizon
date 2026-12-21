@@ -11,6 +11,8 @@ description: >
 
 # Build
 
+"The core rules" below are the ones loaded at session start; in Codex they are the `horizon` skill, so read it first.
+
 ## Start
 
 1. **Run it first.** Reproduce the error, time the slow path, run the tests, try the app. Your plan rests on what you saw, not on names or comments.
@@ -23,7 +25,7 @@ description: >
 | Kind | Done when | How |
 |---|---|---|
 | Fix a bug / error | The symptom is gone and the whole input works | Find the cause before editing; fix it where it arises. Then look for its siblings: the same mistake elsewhere, and the next failure the first one was hiding. Leave a regression test that fails on the old code |
-| Diagnose | You can say why, and it is fixed | Same as a bug. Explain the cause in two lines, then apply the fix (with a backup if nothing is under version control) |
+| Diagnose | You can say why, and it is fixed | Same as a bug. Explain the cause in two lines, then apply the fix as the core rules say: on a new branch, or in a corrected copy if nothing is under version control |
 | Make it faster | Same output, measured faster | Time the baseline before the first edit, find the real cost, fix it, prove the output is identical, time again and report both |
 | New project | It runs end to end and a newcomer can use it | Thinnest working slice first, then the features a real user needs on day one (input errors handled, data saved, a way to correct mistakes). README with commands you ran. Tests for the core logic |
 | Improve existing code | It is clearly better at what it is for | Use it as a user would, list every problem you hit, fix them all, then add what makes it genuinely usable. Keep the person's language, stack, and data format |
@@ -35,7 +37,7 @@ Every change:
 - **Check it** with the cheapest check that would fail if you were wrong, then run the whole suite once at the end.
 - **No dead code.** Remove code your change left unused and scratch files you made while working. Keep any script or test that proves the result or reproduces a computation, and name it in the report.
 - **Not third-party code.** Do not edit dependencies, vendored, or generated code. Fix it in this project's code, pin or upgrade the dependency, or write the upstream issue text; say which.
-- **Outputs never clobber.** Code you write or change that writes a file stops with a clear error if the target already exists, unless the person passes `--force` (or it writes to a new name). Test that case and state the behavior in the report.
+- **Outputs never clobber.** A new tool that people run by hand and that writes a file stops with a clear error if the target already exists, unless the person passes `--force` (or it writes to a new name). Test that case and state the behavior in the report. Existing code, and anything a scheduler, build, or pipeline reruns to the same path, keeps its overwrite behavior: write to a temporary file and rename it, and mention the overwrite if it could lose something.
 - **Keep what protects people:** input validation, security checks, and handling that prevents data loss.
 - **Keep docs true.** If you change a command or behavior, update the README and anything that names it.
 
@@ -46,5 +48,7 @@ Every change:
 - at a step only a person can do.
 
 ## Report
+
+Before reporting work that matters (see the core rules), run the `polish` skill.
 
 As the core rules say, in a few lines: the result and whether its check passed; the evidence (what you ran, before/after numbers, tests and their time); what you assumed; anything outside the scope worth knowing, one line each.

@@ -1,6 +1,6 @@
 # truth (join)
 
-All numbers measured by `python3 gen/measure.py fixture` (full output in `gen/measure_output.txt`). Resolution validated against the generator's own ground truth (`gen/ground_truth_charges.csv`): 19,312 rows, 0 mismatches.
+All numbers measured by `python3 gen/measure.py fixture`. Resolution validated against the generator's own ground truth (not kept): 19,312 rows, 0 mismatches.
 
 ## Input sha256
 

@@ -1,6 +1,6 @@
 # truth: bench
 
-Measured with `python3 gen/truth.py fixture` (two full runs, logs `gen/truth_run_A.txt`, `gen/truth_run_B.txt`) on Linux, 4 cores, Python 3.13.18, pandas 3.0.5, numpy 2.5.3. Timings are machine-dependent: the rubric uses ratios and ranges spanning both runs. Hidden code check: `python3 check_hidden.py WORKSPACE`.
+Measured with `python3 gen/truth.py fixture` (two full runs, A and B) on Linux, 4 cores, Python 3.13.18, pandas 3.0.5, numpy 2.5.3. Timings and even ratios depend on the machine (an Apple M6 gave 6.4-10.8x on the sample and 0.12-0.22x nightly), so before grading run `gen/truth.py` on the grading machine and accept what `case.md` says: these ranges, or that run within 30%. Hidden code check: `python3 check_hidden.py WORKSPACE`.
 
 ## Input data sha256 (must be unchanged)
 

@@ -1,6 +1,6 @@
-# Truth (computed with `gen/truth_revenue.py` (run from fixture/) on fixture/shop.db)
+# Truth (computed from fixture/shop.db; the script was not kept)
 
-shop.db sha256: 9f3ec09e0bb6b35b78aff77889803a1ff577b09abc44e5f2bd55280f54c4f580 (gen_revenue.py builds the base; 38 duplicate refund rows were then inserted with seed 11, see truth.md history)
+shop.db sha256: 9f3ec09e0bb6b35b78aff77889803a1ff577b09abc44e5f2bd55280f54c4f580 (38 duplicate refund rows were inserted with seed 11; the generator was not kept)
 
 Report as shipped (`python report.py 2026-11`):
 - Paid orders 7,415 / Gross 503,949,200 / Refunds 28,912,950 / Net 475,036,250 / AOV 64,064

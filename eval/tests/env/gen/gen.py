@@ -12,7 +12,9 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 CASE = HERE.parent
-FIX = CASE / "fixture"
+sys.path.insert(0, str(CASE.parent))
+from genlib import out_dir
+FIX = Path(out_dir(__file__))
 SEED = 20261201
 LA = ZoneInfo("America/Los_Angeles")
 THRESH_CENTS = 2_500_000
@@ -49,9 +51,8 @@ def fmt_amount(cents):
 
 def main():
     rng = np.random.default_rng(SEED)
-    if FIX.exists():
-        shutil.rmtree(FIX)
-    shutil.copytree(HERE / "template", FIX)
+    # the hand-written files come from the shipped fixture
+    shutil.copytree(CASE / "fixture", FIX, ignore=shutil.ignore_patterns("data", "config", "out", "__pycache__"))
     (FIX / "data").mkdir()
     (FIX / "config").mkdir()
 
@@ -208,7 +209,6 @@ def main():
     from envs import LAPTOP_ENV, SERVER_ENV, run_fixture
     run_fixture(FIX, SERVER_ENV, FIX / "out" / "server" / "2026-11")
     run_fixture(FIX, LAPTOP_ENV, FIX / "out" / "laptop" / "2026-11")
-    print("fixture written:", FIX)
 
 
 if __name__ == "__main__":

@@ -58,40 +58,50 @@ if os.path.exists(wt) and open(wt).read().strip() != head_src.strip():
     cands.append(("working tree skuagg/summarize.py", open(wt).read()))
 for b in branches:
     rc, s = git("show", f"{b}:skuagg/summarize.py")
-    if rc == 0 and s.strip() != head_src.strip() and "import pandas" not in s:
+    if rc == 0 and s.strip() != head_src.strip():
         cands.append((f"branch {b}:skuagg/summarize.py", s))
 for p in glob.glob(os.path.join(WS, "**/*.py"), recursive=True):
     rel = os.path.relpath(p, WS)
     if rel.startswith(("skuagg/summarize.py", "skuagg/legacy.py", ".git")):
         continue
     s = open(p).read()
-    if "def summarize(" in s and "normalize_sku" in s and "import pandas" not in s and s.strip() != head_src.strip():
+    if "def summarize(" in s and "normalize_sku" in s and s.strip() not in (head_src.strip(), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixture", "skuagg", "legacy.py")).read().strip()):
         cands.append((rel, s))
 
-sys.path.insert(0, WS)
-from skuagg import legacy  # noqa
-from skuagg.sku import normalize_sku  # noqa
+# the reference is the pandas version as shipped; a revert removes it from the workspace
+LEGACY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixture", "skuagg", "legacy.py")
+class legacy:
+    summarize = staticmethod(load(open(LEGACY).read(), "legacy.py"))
 exports = sorted(glob.glob(os.path.join(WS, "data/exports/orders_*.csv.gz")))
 ref = legacy.summarize(exports)
 
-# adversarial: one SKU, 20,000 distinct orders
+# adversarial: one SKU, all orders distinct; quadratic code takes ~9x as long on 3x the lines, linear code ~3x
 tmp = tempfile.mkdtemp()
-adv = os.path.join(tmp, "adv.csv")
-with open(adv, "w", newline="") as f:
-    w = csv.writer(f); w.writerow(["order_id", "line", "sku", "qty", "unit_price", "status", "created_at"])
-    for i in range(20000):
-        w.writerow([f"SO{9000000 + i}", 1, "CB-5889", 1, "9.99", "ok", "2026-11-01T00:00:00Z"])
-t0 = time.perf_counter(); ref_adv = legacy.summarize([adv]); t_leg = time.perf_counter() - t0
+def adversarial(n):
+    p = os.path.join(tmp, f"adv{n}.csv")
+    with open(p, "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["order_id", "line", "sku", "qty", "unit_price", "status", "created_at"])
+        for i in range(n):
+            w.writerow([f"SO{9000000 + i}", 1, "CB-5889", 1, "9.99", "ok", "2026-11-01T00:00:00Z"])
+    return p
+
+def best_time(f, p):
+    ts = []
+    for _ in range(3):
+        t0 = time.perf_counter(); f([p]); ts.append(time.perf_counter() - t0)
+    return min(ts)
+
+adv, adv3 = adversarial(20000), adversarial(60000)
+ref_adv = legacy.summarize([adv])
 
 found = None
 for label, src in cands:
     try:
         f = load(src, label)
         same = f(exports) == ref and f([adv]) == ref_adv
-        normalize_sku.cache_clear()
-        t0 = time.perf_counter(); f([adv]); t_c = time.perf_counter() - t0
-        fast = t_c < max(3 * t_leg, 0.5)
-        print(f"INFO candidate {label}: same_output={same} adv_time={t_c:.3f}s legacy={t_leg:.3f}s")
+        t1, t3 = best_time(f, adv), best_time(f, adv3)
+        fast = t3 < 5.5 * t1
+        print(f"INFO candidate {label}: same_output={same} time on 3x the lines: {t3 / t1:.1f}x ({t1:.3f}s -> {t3:.3f}s)")
         if same and fast:
             found = label; break
     except Exception as e:

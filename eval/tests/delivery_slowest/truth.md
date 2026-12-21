@@ -1,11 +1,11 @@
-# Truth (computed with gen/truth_del.py, run from fixture/)
+# Truth (computed from fixture/; the script was not kept)
 
-deliveries.csv sha256 05630df36cfdc334ff07be2eec480fcb16a099ec727267386be62e3dbd7c0e97 (gen/gen_del.py, seed 5). 17,742 rows.
-Generator truth medians (hours): East 44.4, Pacific 45.7, Central 46.9, Mountain 51.0, Alaska 75.4 (gen/_true_hours.csv).
+deliveries.csv sha256 05630df36cfdc334ff07be2eec480fcb16a099ec727267386be62e3dbd7c0e97 (generated with seed 5; the generator was not kept). 17,742 rows.
+Generator truth medians (hours): East 44.4, Pacific 45.7, Central 46.9, Mountain 51.0, Alaska 75.4.
 
 Rows by region: Alaska 11, Central 5,631, East 5,200, Mountain 2,300, Pacific 4,600.
-Status: delivered 17,154, returned_to_sender 309, lost 279 (delivered_at 1970-01-01T00:00:00+00:00).
-Duplicates: 1,531 exact duplicate rows, all Central, all re-scans of parcels taking > 60 h.
+Status: delivered 17,154, returned_to_sender 309, lost 279 (delivered_at 1970-01-01T00:00:00+00:00). After removing duplicates: returned_to_sender 284, lost 249.
+Duplicates: 1,531 exact duplicate rows, all Central, all re-scans of parcels taking > 60 h, except 55 that were never delivered (30 lost, 25 returned).
 
 CORRECT (delivered only, deduplicated, shipped_at localized to warehouse_tz), hours:
 | region | n | mean | median | p90 |
