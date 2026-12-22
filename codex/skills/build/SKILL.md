@@ -36,6 +36,7 @@ Every change:
 
 - **Check it** with the cheapest check that would fail if you were wrong, then run the whole suite once at the end.
 - **No dead code.** Remove code your change left unused and scratch files you made while working. Keep any script or test that proves the result or reproduces a computation, and name it in the report.
+- **Few comments, in English.** Default to none. Never restate what the code already says, narrate your edit ("fixed", "now uses X"), or leave commented-out code. Write one only when a reader would need it, and say why: a reason, a constraint, a trap. English whatever language the person writes in. When your change makes an existing comment false, correct or remove it; leave the others alone.
 - **Not third-party code.** Do not edit dependencies, vendored, or generated code. Fix it in this project's code, pin or upgrade the dependency, or write the upstream issue text; say which.
 - **Outputs never clobber.** A new tool that people run by hand and that writes a file stops with a clear error if the target already exists, unless the person passes `--force` (or it writes to a new name). Test that case and state the behavior in the report. Existing code, and anything a scheduler, build, or pipeline reruns to the same path, keeps its overwrite behavior: write to a temporary file and rename it, and mention the overwrite if it could lose something.
 - **Keep what protects people:** input validation, security checks, and handling that prevents data loss.

@@ -2,6 +2,9 @@
 
 Scores for each round are in [eval/scores.md](eval/scores.md).
 
+## 0.9.1
+- `build`: few comments, in English, only for why; never restate the code.
+
 ## 0.9.0
 - `review` is now `polish`: an independent agent finds problems, you fix them, a new one looks again, until only minor problems remain, then those are fixed too. It starts on its own for work that matters; there is no fixed number of rounds, and it stops when it no longer makes progress.
 - Reviewers work on a temporary copy and may not change the project, push or deploy.
