@@ -1,15 +1,15 @@
 # Rerunning the held-out comparison
 
-These scripts redo the comparison in `eval/scores.md` (no plugin, 0.7, 0.8; seven tests, five runs each, blind grading), now with the current version as well.
+These scripts redo the blind comparisons in `eval/scores.md`: no plugin against this checkout, and older versions if you want them.
 
-1. Check out the versions you want to compare, one checkout per version: `git worktree add ../horizon-0.7 503e50d` and `git worktree add ../horizon-0.8 a221e8e`, next to this checkout, which the command below calls `new`.
+1. To compare an older version too, check it out next to this one (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old` to the command below. `new` is this checkout.
 2. Set up the runs:
 
    ```sh
-   python3 eval/holdout/make_runs.py /tmp/hz --runs 5 --kit none --kit 0.7=../horizon-0.7 --kit 0.8=../horizon-0.8 --kit new=.
+   python3 eval/holdout/make_runs.py /tmp/hz --runs 5 --kit none --kit new=.
    ```
 
-   This copies each test's fixture into its own workspace (running `setup.sh` where a test has one), writes one prompt per run to `/tmp/hz/prompts/`, with each skill's name and description listed as an installed plugin lists them, and gives each run a random id; the key to which kit made it is `/tmp/hz/.kitkey`. This example makes 140 sessions; to try the steps first, use `--runs 1 --tests logs`. The python3 that runs the sessions needs pandas (bench, join, simpson, support).
+   This copies each test's fixture into its own workspace (running `setup.sh` where a test has one), writes one prompt per run to `/tmp/hz/prompts/`, with each skill's name and description listed as an installed plugin lists them, and gives each run a random id; the key to which kit made it is `/tmp/hz/.kitkey`. This example makes 70 sessions; to try the steps first, use `--runs 1 --tests logs`. The python3 that runs the sessions needs pandas (bench, join, simpson, support).
 3. Run every prompt in a fresh agent session with tools, one session per prompt, started in that run's own folder (`/tmp/hz/run/<id>`). Horizon must not be installed in these sessions or in the graders': its hook would add `core.md` to every run, the no-plugin ones included. Leave out other plugins and your personal CLAUDE.md too. With Claude Code, `claude -p --setting-sources project` skips user settings, plugins and memory; check once by asking a session in an empty folder whether it sees any horizon rules. Use top-level sessions that can start subagents, and let them run Python and git, write to `/tmp/hz/out`, and read the skills in `/tmp/hz/kits`; without that they save no reply, or work without the skills:
 
    ```sh

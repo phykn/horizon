@@ -3,7 +3,7 @@
 
 Usage:
   python3 eval/holdout/make_runs.py OUT --runs 5 \
-      --kit none --kit 0.8=PATH_TO_0.8_CHECKOUT --kit new=. \
+      --kit none [--kit old=PATH_TO_OLDER_CHECKOUT] --kit new=. \
       [--tests bench env join logs migrate simpson support] [--lines LINES.json]
 
 Each run gets a random id that says nothing about its kit; the key is written to OUT/.kitkey and must

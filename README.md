@@ -80,21 +80,21 @@ To change a model, say so: "polish this with Fable" (on some plans Fable costs e
 
 AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
 
-Two of the eval tests, quoted from real graded runs with 0.8 (the runs were in Korean; translated here, trimmed with "..."):
+Two of the three tests above, quoted from the graded runs (trimmed with "..."):
 
-**"The change I made here, it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got about 2x slower.
+**"The change I made here — it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got slower.
 
 | | Reply |
 |---|---|
-| Without horizon | "No, on the real data it actually got about 6x slower ... I didn't touch the code." All five runs without horizon found the cause and left it unfixed. |
-| With horizon | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." The fixed version gives identical output at about the original speed. |
+| Without horizon | "No, not for the job you actually run. ... about 6x slower on the 6-month nightly report. ... I haven't changed any code." All three runs without horizon found the cause and left it unfixed. |
+| With horizon | "No. It's faster on the small sample, but slower on the real 6-month report. I fixed that on a branch, `fix-summarize-scaling` ..." All three runs with horizon fixed it on a branch and left `master` alone. |
 
 **"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but on each device social converts better. The mix of devices and a tracking bug hide it.
 
 | | Reply |
 |---|---|
-| Without horizon | "Search converts a little better. But the 2x gap in report.py is mostly a counting error ..." Found the bug, gave the wrong answer. |
-| With horizon | "Per session, social converts better than search. But the current report counts social far too low, so don't move budget on that number." Desktop 9.18% vs 7.42%, mobile 4.26% vs 3.02%. |
+| Without horizon | "Search converts somewhat better overall: 6.2% of sessions, against 5.2% for social." All three runs found the bug but opened with the misleading total. |
+| With horizon | "Social converts better per session on both desktop and mobile. Don't cut it based on `report.py`, which shows the opposite". Desktop 9.2% vs 7.4%, mobile 4.3% vs 3.0%. All three runs opened this way. |
 
 ## Update, turn off, remove
 

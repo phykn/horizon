@@ -160,7 +160,7 @@ Three tests, three runs each (18 runs), one blind grader per test seeing all six
 | Mean time | 56 s | | 227 s | |
 | Mean output tokens | 5,700 | | 15,700 | |
 
-- Most of the gap (15 of 23 points) comes from simpson, which was used to tune the 0.8 rule. Without it: no plugin 25/48 (0.52), 0.10.0 33/48 (0.69).
+- Most of the gap (15 of 23 points) comes from simpson, which was used to tune the rules. Without it: no plugin 25/48 (0.52), 0.10.0 33/48 (0.69).
 - 0.10.0 started an independent reviewer in 4 of 9 runs: all three of simpson and one of join. The reviewed join run scored the same as the two others, so this round does not show what the review adds.
 - The round was planned with seven tests and five runs. It was cut to these three before any score was seen, to save usage.
 - Not comparable with the tables above: other tests, model and request language. The kit has no `agents/`, so the reviewer was `general-purpose` on Opus.
