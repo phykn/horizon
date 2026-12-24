@@ -32,7 +32,7 @@ Write the list an expert in this field would check the result against: usually 4
 
 ## 3. Declare and go
 
-Keep the bar for yourself and start. If the work will take long, first write one line in the person's language, `Reading: <goal>. Bar: <items, short>.`; otherwise put the reading in the report's first line. Do not wait for a reply. The bar is now the request.
+Keep the bar for yourself and start. If the work will take long, first tell the person in one plain sentence, in their language, what you understood and what you will deliver. Do not wait for a reply. The bar is now the request.
 
 ## 4. Work to the bar
 
@@ -42,4 +42,4 @@ Keep the bar for yourself and start. If the work will take long, first write one
 
 ## 5. Check and report
 
-Go through the bar item by item and confirm each with what you ran or saw. If it is work that matters (see the core rules), run the `polish` skill now, with the bar as its goal. Report as the core rules say: the result first, then the bar as one line (`Bar: 6/7 done; not done: X, because Y`), with evidence only for items not done or surprising. Do not end with "shall I fix it?" for anything you could have done inside the limits.
+Go through the bar item by item and confirm each with what you ran or saw. If it is work that matters (see the core rules), run the `polish` skill now, with the bar as its goal. Report as the core rules say: the result first, then anything on the bar that is not done and why, with evidence only for what is not done or surprising. Do not call it "the bar" to the person. Do not end with "shall I fix it?" for anything you could have done inside the limits.

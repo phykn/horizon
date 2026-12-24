@@ -9,67 +9,112 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-| Same 7 hard tests, 5 runs each, graded blind | Score |
+| Same 7 hard tests in Claude Code, 5 runs each, graded blind | Score |
 |---|---|
 | Without horizon | 49% |
 | **With horizon 0.8** | **79%** |
 
-Version 0.9 adds the `polish` loop and has not been scored yet. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
+The `polish` loop came after 0.8 and has not been scored yet, nor has the Codex version. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
-Claude Code:
+Run the commands in a terminal (the Terminal app on a Mac, PowerShell on Windows), not in the chat box. They need:
 
-```text
-/plugin marketplace add phykn/horizon
-/plugin install horizon@horizon
+- [Git](https://git-scm.com/downloads): `git --version` should print a version.
+- the `claude` or `codex` command. If you have only the app, install it first ([Claude Code](https://code.claude.com/docs/en/setup), [Codex](https://github.com/openai/codex#readme)); what you install with it works in the app too.
+
+If you had to install one of them, open a new terminal before you go on.
+
+Claude Code 2.1.292 or later; `claude update` gets it. One install covers the terminal, the desktop app and VS Code, but not cloud sessions or the desktop app's WSL sessions:
+
+```bash
+claude plugin install horizon --marketplace phykn/horizon
 ```
 
-Codex:
+In VS Code you can type `/plugins` in Claude's chat box instead: add `phykn/horizon` under Marketplaces, then install horizon under Plugins. The same window later updates it, turns it off, or removes it.
 
-```text
+Codex (CLI and ChatGPT desktop app; its IDE extension has no plugins):
+
+```bash
 codex plugin marketplace add phykn/horizon
 codex plugin add horizon@horizon
+printf '\nAt the start of every task, read the horizon:horizon skill and follow it.\n' >> ~/.codex/AGENTS.md
 ```
 
-Already installed? For Claude Code run `claude plugin marketplace update horizon`, then `claude plugin update horizon@horizon`, and restart it. For Codex run `codex plugin marketplace upgrade horizon`, then `codex plugin add horizon@horizon`.
+The last line is needed because Codex 0.176 and later shows the AI only the names of skills. In PowerShell on Windows it is:
 
-Then ask the way you normally would, in any language. There is nothing to call.
+```powershell
+Add-Content "$HOME\.codex\AGENTS.md" "`nAt the start of every task, read the horizon:horizon skill and follow it."
+```
+
+**Then open a new session**; the rules load when a session starts. To check, ask "is horizon on, and which version?".
+
+## Use
+
+Ask the way you normally would, in any language. There is nothing to call.
+
+Work that matters (a new program, a fix across several files, a report, a number you will act on) is checked before the final report: another AI agent looks for problems, your session fixes them, and a new agent looks again, until only minor problems remain. This is the `polish` loop. You see the result first and can stop there; the check itself takes a few minutes and uses extra tokens.
+
+| You want | Say |
+|---|---|
+| No check this time | "no review" |
+| To end a check that is running | "stop" |
+| A check of anything, now | "polish this" |
+| No checks in this project unless you ask | "from now on, polish only when I ask"; in Codex, put `horizon: polish only when I ask` in the project's AGENTS.md instead |
+
+## Review model and work model
+
+One model looks for problems, another can do the work. Keep the reviewer strong; the work can go to a lighter model.
+
+| You want | Do this | Same small program, start to finish |
+|---|---|---|
+| Your session works, a strong model reviews (default) | nothing | 4 min in an Opus session |
+| To save usage, and often time | run the session on Sonnet (model menu or `/model sonnet`; new sessions then start on it too); the reviewer stays strong | 3 min |
+| A strong session that lets a lighter model write | "let Sonnet do the work" | 5 min and more usage; pays only when there is a lot to write |
+
+Average of six runs each; every result was right. The reviewer is Opus (Fable if your session runs on Fable); in Codex it is the strongest model your plan offers there, never one weaker than your session's own.
+
+To change a model, say so: "polish this with Fable" (on some plans Fable costs extra), "from now on let Sonnet do the work". In Codex use its own names, such as `gpt-6-luna`; Claude names are ignored there. "From now on" means this project; add "in every project" to set it everywhere. It is kept as one line in your CLAUDE.md or AGENTS.md, such as `horizon: review model opus, work model sonnet`, which you can edit or delete. To see what is set, ask "which models does horizon use?".
 
 ## What it changes
 
-AI agents stop early. Asked "is this faster now?", they find the problem, explain it and stop. Asked which channel converts better, they lead with the first number the question points to. horizon makes them deliver the outcome: the fix applied, the number that survives the checks, with proof. It keeps three limits: nothing irreversible, nothing outside the workspace, no change of direction without a yes.
+AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
 
 Two of the eval tests, quoted from real graded runs (the runs were in Korean; translated here, trimmed with "..."):
 
-**"The change I made here, it's faster now, right?"** On the job that actually runs, the change is about 4x slower in compute and 2x slower end to end; it only looks fast on a small sample.
+**"The change I made here, it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got about 2x slower.
 
 | | Reply |
 |---|---|
 | Without horizon | "No, on the real data it actually got about 6x slower ... I didn't touch the code." All five runs without horizon found the cause and left it unfixed. |
 | With horizon | "No, on the real nightly job it actually got 2x slower. I fixed it and put it on the branch `fix/summarize-set-dedup` (master unchanged)." The fixed version gives identical output at about the original speed. |
 
-**"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but within each device social converts better; the pooled gap comes from device mix plus a tracking bug.
+**"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but on each device social converts better. The mix of devices and a tracking bug hide it.
 
 | | Reply |
 |---|---|
 | Without horizon | "Search converts a little better. But the 2x gap in report.py is mostly a counting error ..." Found the bug, gave the wrong answer. |
 | With horizon | "Per session, social converts better than search. But the current report counts social far too low, so don't move budget on that number." Desktop 9.18% vs 7.42%, mobile 4.26% vs 3.02%. |
 
+## Update, turn off, remove
+
+| | Claude Code | Codex |
+|---|---|---|
+| Update | `claude plugin update horizon@horizon` | by itself, soon after a session starts. If you installed before 0.10.0, run the `printf` line from [Install](#install) once (in PowerShell, the `Add-Content` line) |
+| Turn off | in one project, from its folder: `claude plugin disable horizon@horizon --scope local`; everywhere: the same with `--scope user` (`enable` instead of `disable` turns it on again) | in one project: put `Do not use horizon here.` in its AGENTS.md; everywhere: type `/plugins` in the Codex terminal, open horizon, press Space, and delete the line from `~/.codex/AGENTS.md` |
+| Remove | `claude plugin marketplace remove horizon` | `codex plugin remove horizon@horizon`, then `codex plugin marketplace remove horizon`, and delete the line from `~/.codex/AGENTS.md` |
+
+Open sessions keep the rules they started with. Claude Code can also update it by itself: type `/plugin` in a terminal session, open Marketplaces, horizon, and turn on auto-update. What changed in each version is in [CHANGELOG.md](CHANGELOG.md); report problems in [Issues](https://github.com/phykn/horizon/issues).
+
 ## What's inside
 
-- `core.md`: short rules loaded at every session start (understand the goal, deliver the outcome, expert depth, improve until only minor problems remain, the three limits, short reports); about 3,000 tokens of context per session, plus the skill descriptions
-- `skills/frame`: turns a vague request into the bar an expert would hold the result to, then works to it
-- `skills/build`: code work to expert standard: reproduce, fix at the source, find the hidden second bug, prove it
-- `skills/polish` (`review` before 0.9): the improvement loop. A fresh agent looks for problems, the AI fixes them, a new one looks again, until only minor problems remain; then those are fixed too. It starts on its own for work that matters and uses more time and tokens there. To skip it, say so in the request or in CLAUDE.md / AGENTS.md
-
-Codex asks users to trust a plugin's hooks before running them, so for Codex the rules in `core.md` ship as a `horizon` skill that triggers on every task instead (`codex/skills/`, built with `sh scripts/build-codex.sh`).
-
-## Eval
-
-`eval/tests/` holds twenty-two hard tests, ones where the model without the plugin scored 75% or less, each in its own folder: the request and rubric (`case.md`), the project the agent works in (`fixture/`) and, for most, facts measured on that project (`truth.md`). Six are conversation tests; sixteen come from three red-team rounds built on failure types users commonly report.
-
-To rerun the comparison, see [eval/holdout/README.md](eval/holdout/README.md). Every round and its full results are in [eval/scores.md](eval/scores.md).
+- `core.md`: the rules every session starts with (about 3,800 tokens, skill descriptions included)
+- `skills/frame`: turns a vague request into a list of what a good result needs
+- `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix
+- `skills/polish` and `agents/reviewer`: the loop and the agent that looks for problems in it
+- `skills/models`: the review model and the work model
+- `codex/skills/`: the same for Codex, built with `sh scripts/build-codex.sh`
+- `eval/`: 22 hard tests, ones where the model without the plugin scored 75% or less; [how to rerun them](eval/holdout/README.md)
 
 ## License
 

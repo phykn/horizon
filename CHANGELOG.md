@@ -2,6 +2,19 @@
 
 Scores for each round are in [eval/scores.md](eval/scores.md).
 
+## 0.10.0
+- **Separate review and work models.** The reviewer runs on a strong model (Opus, or Fable when the session runs on Fable); the work stays with your session, or goes to a lighter model you name. Say which you want; "from now on" keeps it as one line in the project's CLAUDE.md or AGENTS.md: `horizon: review model opus, work model sonnet`. The new `models` skill shows what is set.
+- `polish` no longer picks Fable by itself; on some plans it costs extra. The reviewer is now an agent of its own that reads about half as much per review.
+- You see the result before the first review, "stop" also stops the running reviewer, and the report says what the review found (in Claude Code also which model did it).
+- The loop ends sooner: every reviewer gets the same goal, and a problem is "serious" only if it will happen, not if a reviewer can only imagine it. Reviewers first use the work on your own files.
+- Reviews no longer stop to ask for approval of a temporary folder.
+- Lighter models follow the rules more reliably: the loop is now the last step before the report, and Haiku loads `build` for a new program.
+- `build`: a new program gives a result on your real files even when a row is bad: it leaves that row out and lists it. Run again, it keeps the earlier result and still writes the new one. A single script no longer gets a plan file.
+- Ask "is horizon on, and which version?" and the session can answer. The comment rule applies in every session.
+- Claude Code: install in one command. The README covers updating, turning off and removing, also if you have only the app or use Windows.
+- Codex: reviewers start without the conversation history, on a model no weaker than your session's. Codex 0.176 and later lists skills by name only, so the rules need one line in `~/.codex/AGENTS.md`: see Install in the README, also if horizon is already installed.
+- For maintainers: `AGENTS.md` lists the release steps, and `scripts/check.sh` finds a forgotten one before a push, on Windows too.
+
 ## 0.9.1
 - `build`: few comments, in English, only for why; never restate the code.
 

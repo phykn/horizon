@@ -49,7 +49,7 @@ Change an existing plan in place. Never start a fresh file over it: it is outsid
 - **Design** lists the modules. Each names the requirements that use it, and one that can name none is dropped. Read a value that must match something existing, such as an ID, a column name, or a format, from where it is defined; if it is defined nowhere, ask.
 - **Decisions** holds each decision, and each assumption you made instead of asking, once, with its reason.
 - **Tasks** each fit one session. `Done when` is the cheapest check that would fail if the task were done wrong. Mark a task only a person can do with 👤, and never make up its result.
-- The first task of a new plan adds one line to the agent instruction file: if `docs/horizon/PLAN.md` exists, a session continuing the build uses the build skill to do its first unchecked task. (The plan itself is not committed, so other clones will not have it.)
+- The first task of a new plan adds one line to the instruction file the project has, CLAUDE.md or AGENTS.md (a new CLAUDE.md beside an AGENTS.md would switch that off in Claude Code): if `docs/horizon/PLAN.md` exists, a session continuing the build uses the build skill to do its first unchecked task. (The plan itself is not committed, so other clones will not have it.)
 
 ## Rebuild
 
@@ -62,4 +62,4 @@ The user will not say what is wrong with the old code, so find it before plannin
 
 ## Check
 
-Before finishing, run `bash <this skill's folder>/check-plan.sh` from the project root and fix whatever it reports.
+Before finishing, run `bash <this skill's folder>/check-plan.sh` from the project root and fix whatever it reports. Name the plan file in your report.

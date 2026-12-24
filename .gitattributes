@@ -1,0 +1,2 @@
+# Check out every file as committed: with Windows line ends the scripts break, and some eval data must keep its own.
+* -text
