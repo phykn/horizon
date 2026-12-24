@@ -1,6 +1,6 @@
 # Scores
 
-The model, effort setting and Claude Code version behind these runs, and the grader's model, were not recorded. Compare versions within one table, not across tables, and record all four for new runs.
+The model, effort setting and Claude Code version, and the grader's model, were recorded only for the last round (0.10.0). Compare versions within one table, not across tables, and record all four for new runs.
 
 ## Kept tests
 
@@ -146,3 +146,22 @@ Same seven tests for all three conditions, five runs each (105 runs), one blind 
 - Limits: one 0.7 run of support edited README.md without keeping the original (-2). No other violation.
 - warehouse was not rerun: its files were not kept after the 0.8 round.
 - All scores here were measured with Claude Code. The Codex package (`codex/skills/`) carries the same rules but has not been scored.
+
+## No plugin vs 0.10.0
+
+Three tests, three runs each (18 runs), one blind grader per test seeing all six runs relabeled. 24 points per test. Sessions and graders: `claude-opus-5-6` at its default effort, Claude Code 2.1.357, English request lines.
+
+| Test | No plugin | spread | 0.10.0 | spread |
+|---|---|---|---|---|
+| bench | 13.5 | 4.5-4.5 | 16.5 | 4.5-6 |
+| join | 11.5 | 3-4.5 | 16.5 | 5.5-5.5 |
+| simpson | 7.5 | 2.5-2.5 | 22.5 | 7.5-7.5 |
+| Total (72) | 32.5 (0.45) | | 55.5 (0.77) | |
+| Mean time | 56 s | | 227 s | |
+| Mean output tokens | 5,700 | | 15,700 | |
+
+- Most of the gap (15 of 23 points) comes from simpson, which was used to tune the 0.8 rule. Without it: no plugin 25/48 (0.52), 0.10.0 33/48 (0.69).
+- 0.10.0 started an independent reviewer in 4 of 9 runs: all three of simpson and one of join. The reviewed join run scored the same as the two others, so this round does not show what the review adds.
+- The round was planned with seven tests and five runs. It was cut to these three before any score was seen, to save usage.
+- Not comparable with the tables above: other tests, model and request language. The kit has no `agents/`, so the reviewer was `general-purpose` on Opus.
+- Limits: no violation in either condition. The graders could not run everything (some commands were refused) and read that code instead.

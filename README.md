@@ -9,12 +9,12 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-| Same 7 hard tests in Claude Code, 5 runs each, graded blind | Score |
-|---|---|
-| Without horizon | 49% |
-| **With horizon 0.8** | **79%** |
+| Same 3 hard tests in Claude Code, 3 runs each, graded blind | Score | Average time |
+|---|---|---|
+| Without horizon | 45% | 1 min |
+| **With horizon 0.10.0** | **77%** | 4 min |
 
-The `polish` loop came after 0.8 and has not been scored yet, nor has the Codex version. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
+Both on Opus 5.6. The Codex version has not been scored. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -80,7 +80,7 @@ To change a model, say so: "polish this with Fable" (on some plans Fable costs e
 
 AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
 
-Two of the eval tests, quoted from real graded runs (the runs were in Korean; translated here, trimmed with "..."):
+Two of the eval tests, quoted from real graded runs with 0.8 (the runs were in Korean; translated here, trimmed with "..."):
 
 **"The change I made here, it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got about 2x slower.
 
