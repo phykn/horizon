@@ -1,6 +1,6 @@
 # Working on this repo
 
-The rules are `core.md` (printed into every Claude Code session by `hooks/`) and `skills/`; `agents/` holds the reviewer that `polish` starts in Claude Code. `codex/skills/` is generated from `core.md` and `skills/`: never edit it by hand. All repo text is English, short and plain.
+The rules are `core.md` (printed into every Claude Code session by `hooks/`) and `skills/`; `agents/` holds the reviewer that `polish` starts in Claude Code. `codex/skills/` is generated from `core.md` and `skills/`: never edit it by hand. All repo text is English, short and plain. `core.md` holds only what every session needs; a rule for one kind of work goes in its skill. A shorter text with the same effect is the better one: when you add a rule, look for one to cut or move.
 
 To try a change before releasing it, run `claude --plugin-dir .`: this checkout replaces the installed copy for one session.
 

@@ -6,6 +6,7 @@ Twenty-two hard tests: ones where the model without the plugin scored 75% or les
 - `scores.md`: results of every round.
 - `research.md`: the studies behind the conversation tests.
 - `holdout/`: scripts to rerun the blind comparison (see its README).
+- `loop/`: tests of the `polish` loop and of skill loading, in real sessions (see its README).
 
 Tests: six conversation tests (apology, forecast, links, margin, polish, why) and sixteen from three red-team rounds (the rest).
 

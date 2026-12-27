@@ -2,6 +2,13 @@
 
 Scores for each round are in [eval/scores.md](eval/scores.md).
 
+## 0.11.0
+- `polish` stops after two reviews and tells you what is still open and which fixes no agent has seen. Before, it ran until a review found nothing serious, which on large work could take five reviews or more. For more, say so: "check it again", "until nothing serious is left".
+- A third review only when the second found lost data or a wrong amount of money. Between reviews only serious problems are fixed; minor ones once, at the end. A change you ask for meanwhile does not start the count again.
+- If only you can try the work for real (an install, a real device, your account), the report says what to try before it offers another review.
+- Less to read at session start: the six rules for number work moved, word for word, from `core.md` to a new `analyze` skill, read only for questions about numbers or data. `core.md` is a fifth shorter.
+- Code and documents no longer than the job needs: the shortest code that does it, each thing said once. Tests are not cut.
+
 ## 0.10.0
 - **Separate review and work models.** The reviewer runs on a strong model (Opus, or Fable when the session runs on Fable); the work stays with your session, or goes to a lighter model you name. Say which you want; "from now on" keeps it as one line in the project's CLAUDE.md or AGENTS.md: `horizon: review model opus, work model sonnet`. The new `models` skill shows what is set.
 - `polish` no longer picks Fable by itself; on some plans it costs extra. The reviewer is now an agent of its own that reads about half as much per review.

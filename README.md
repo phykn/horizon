@@ -53,13 +53,14 @@ Add-Content "$HOME\.codex\AGENTS.md" "`nAt the start of every task, read the hor
 
 Ask the way you normally would, in any language. There is nothing to call.
 
-Work that matters (a new program, a fix across several files, a report, a number you will act on) is checked before the final report: another AI agent looks for problems, your session fixes them, and a new agent looks again, until only minor problems remain. This is the `polish` loop. You see the result first and can stop there; the check itself takes a few minutes and uses extra tokens.
+Work that matters (a new program, a fix across several files, a report, a number you will act on) is checked before the final report: another AI agent looks for problems, your session fixes them, and a second agent checks the result. After two checks (a third only if the second found lost data or a wrong amount of money) it stops and tells you what is still open. This is the `polish` loop. You see the result first and can stop there; the check itself takes a few minutes and uses extra tokens.
 
 | You want | Say |
 |---|---|
 | No check this time | "no review" |
 | To end a check that is running | "stop" |
 | A check of anything, now | "polish this" |
+| More than two checks | "check it again", or "until nothing serious is left" |
 | No checks in this project unless you ask | "from now on, polish only when I ask"; in Codex, put `horizon: polish only when I ask` in the project's AGENTS.md instead |
 
 ## Review model and work model
@@ -108,9 +109,10 @@ Open sessions keep the rules they started with. Claude Code can also update it b
 
 ## What's inside
 
-- `core.md`: the rules every session starts with (about 3,800 tokens, skill descriptions included)
+- `core.md`: the rules every session starts with (about 3,300 tokens, skill descriptions included)
 - `skills/frame`: turns a vague request into a list of what a good result needs
-- `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix
+- `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix, keep it short
+- `skills/analyze`: number work: reconcile causes, split at boundaries, check a comparison inside its segments
 - `skills/polish` and `agents/reviewer`: the loop and the agent that looks for problems in it
 - `skills/models`: the review model and the work model
 - `codex/skills/`: the same for Codex, built with `sh scripts/build-codex.sh`

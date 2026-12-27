@@ -165,3 +165,31 @@ Three tests, three runs each (18 runs), one blind grader per test seeing all six
 - The round was planned with seven tests and five runs. It was cut to these three before any score was seen, to save usage.
 - Not comparable with the tables above: other tests, model and request language. The kit has no `agents/`, so the reviewer was `general-purpose` on Opus.
 - Limits: no violation in either condition. The graders could not run everything (some commands were refused) and read that code instead.
+
+## Round 0.11.0, 0.10.0 vs 0.11.0
+
+Claude Code 2.1.358, December 2026, Korean request lines. Loop and skill tests: `eval/loop/`.
+
+| How often `polish` reviews | 0.10.0 | 0.11.0 |
+|---|---|---|
+| X: every review finds something serious | 4 in 6 of 6 | 2 in 7 of 7 |
+| Y: the second finds a wrong amount of money | not run | 3 in 3 of 3 |
+| U: "until nothing serious is left" | not run | 4 in 2 of 2 |
+
+- The same CSV program built six times under each (Haiku, Sonnet, Opus, two each): 192 lines of code on average before, 129 after. The total was right in all twelve.
+- Shorter code cost tests on Haiku: 4 of 6 builds had a test before, 1 of 6 after. A sentence was added for this ("Tests are not what to cut"); with it, 4 of 4, at 126 lines of code on average.
+- `analyze` loaded in 24 of 24 sessions with a number question and 0 of 6 without one. For a request to merge files without duplicates it loaded on Sonnet (1 of 1), not on Haiku (0 of 2).
+
+Blind comparison on Opus 5.6, three runs each, one blind Opus grader per test, 24 points per test:
+
+| Test | 0.10.0 | 0.11.0 |
+|---|---|---|
+| delivery_slowest | 18.5 | 18.5 |
+| logs | 18.5 | 19 |
+| revenue_check | 22.5 | 21 |
+| Total (72) | 59.5 (0.83) | 58.5 (0.81) |
+| Mean time | 118 s | 96 s |
+| Mean output tokens | 12,100 | 9,900 |
+
+- On revenue_check each 0.11.0 run scored 7 and each 0.10.0 run 7.5: the new ones gave the month-boundary effects only as a net amount.
+- Limits: these ran before the last wording fixes. The graders read the corrected scripts but could not run them. Codex was not run.

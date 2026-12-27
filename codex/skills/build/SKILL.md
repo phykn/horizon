@@ -35,12 +35,12 @@ description: >
 Every change:
 
 - **Check it** with the cheapest check that would fail if you were wrong, then run the whole suite once at the end.
-- **No dead code.** Remove code your change left unused and scratch files you made while working. Keep any script or test that proves the result or reproduces a computation, and name it in the report.
+- **Short.** Write the least code that does the job: no option, layer or helper that nothing here uses yet, and no handling for a case that cannot happen. If a shorter version does the same, write that one. Tests are not what to cut: a new program still gets them. Remove code your change left unused and scratch files you made while working. Keep any script or test that proves the result or reproduces a computation, and name it in the report.
 - **Few comments, in English.** Default to none. Never restate what the code already says, narrate your edit ("fixed", "now uses X"), or leave commented-out code. Write one only when a reader would need it, and say why: a reason, a constraint, a trap. The comments are in English even when the person writes in another language. When your change makes an existing comment false, correct or remove it; leave the others alone.
 - **Not third-party code.** Do not edit dependencies, vendored, or generated code. Fix it in this project's code, pin or upgrade the dependency, or write the upstream issue text; say which.
 - **Outputs never clobber.** A new tool that people run by hand keeps the earlier result and still delivers the new one, because they run it again next month or after a correction: the newest result always has the same name, and the earlier file moves to a subfolder (`old/`) that the tool never reads as input. Only a file name the person typed themselves makes it stop with a clear error, unless they pass `--force`. Test the second run and state the behavior in the report. Existing code, and anything a scheduler, build, or pipeline reruns to the same path, keeps its overwrite behavior: write to a temporary file and rename it, and mention the overwrite if it could lose something.
 - **Keep what protects people:** input validation, security checks, and handling that prevents data loss.
-- **Keep docs true.** If you change a command or behavior, update the README and anything that names it.
+- **Keep docs true and short.** If you change a command or behavior, update the README and anything that names it. A document says each thing once, in plain words.
 
 ## Stop only
 

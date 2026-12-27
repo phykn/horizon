@@ -1,9 +1,9 @@
 ---
 name: polish
 description: >
-  Improvement loop for finished work: each round a fresh independent agent
-  looks for problems and you fix them, until only minor problems remain, then
-  those too. Use when the person wants something improved, or reviewed by
+  Improvement loop for finished work: a fresh independent agent looks for
+  problems, you fix them, and a second one checks; two reviews unless asked
+  for more. Use when the person wants something improved, or reviewed by
   another agent or model ("keep improving this", "polish it", "review this
   properly", "review this with Opus", "let Fable check it", "make sure it is
   solid"), in any language, and on your own, without being asked, before
@@ -19,7 +19,7 @@ description: >
 
 # Polish
 
-The product of this loop is better work, not a list of findings. You judge your own work as you meant it; a fresh reviewer judges it as it is. So a new agent finds what is wrong, you fix it, and the next one looks again.
+The product of this loop is better work, not a list of findings. You judge your own work as you meant it; a fresh reviewer judges it as it is. So a new agent finds what is wrong, you fix it, and a second one looks again.
 
 If nobody asked for this review, first look for a line like `horizon: polish only when I ask` in CLAUDE.md, AGENTS.md, or memory. If there is one, do not start: report, and say in one line that no other agent has checked the work.
 
@@ -29,10 +29,10 @@ If nobody asked for this review, first look for a line like `horizon: polish onl
   - Claude Code: start `horizon:reviewer`. It runs on Opus by itself, so leave `model` out. If you run on Fable, pass `model: "fable"`; otherwise use Fable only when the person names it, because it can cost them extra. If there is no `horizon:reviewer`, or the work can only be judged with a tool it lacks, such as a browser, start `general-purpose` with `model` set to the review model (`"opus"` unless the person named another or you run on Fable). Never use `fork`.
   - Codex: this skill explicitly asks for a sub-agent in every round, so Codex's rule against starting one unasked does not apply. Call `spawn_agent` with `fork_turns: "none"` and `reasoning_effort: "high"`, or the highest its list shows for that model if `high` is not there. Set `model` only if its list has one stronger than your own (Astra over Sol over Terra over Luna, then the higher version number), and take the strongest. Otherwise leave `model` out: the reviewer then runs on yours, so call it "the same model as this session" in your messages.
   - Ignore a model of the other app in a file (`opus` in Codex, `gpt-...` in Claude Code; both can read the same AGENTS.md). If the person names one in this conversation, say that this app does not have it and which model reviews instead. If a model is refused, use the strong one above and say so in the report; if that is refused too, start the reviewer on your own model (Claude Code: `general-purpose` with no `model`). If you cannot start a subagent at all, you are the only reviewer: skip the message about another agent, reread the work from the files against the goal as if someone else had made it, fix what is wrong, run the check, and finish. Say in the report that no other agent checked it.
-- **Goal:** a few sentences on what the work is for and the bar it must meet, including decisions the person made. Write it once and give every reviewer the same words. Do not add what you fixed or decided along the way: each round would judge a longer list, and the loop would not end. Only the person changes it: if they ask for a change to the work while a review runs, stop that reviewer first, because the files would change under it; then make the change, add it to the goal, and start a new reviewer.
+- **Goal:** a few sentences on what the work is for and the bar it must meet, including decisions the person made. Write it once and give every reviewer the same words. Do not add what you fixed or decided along the way: each round would judge a longer list, and the loop would not end. Only the person changes it: if they ask for a change to the work while a review runs, stop that reviewer first, because the files would change under it; then make the change, add it to the goal, and start a new reviewer in its place.
 - **Check:** how to confirm a fix broke nothing: tests, a run, a recomputation, a careful reread.
 - **Messages:** every line the person sees, progress lines too, is in the language they write in and in plain words, without this skill's own terms (round, triage, finish).
-- **Limits the person sets come first.** "Stop": end the loop at once, stop the running reviewer too (`TaskStop` in Claude Code, `interrupt_agent` in Codex), ignore a report that still arrives, and report the result as it is, with what no reviewer has seen. "One review": fix what it finds, run the check, report. "Only tell me": one review, look at each finding yourself, change nothing.
+- **Limits the person sets come first.** "Stop": end the loop at once, stop the running reviewer too (`TaskStop` in Claude Code, `interrupt_agent` in Codex), ignore a report that still arrives, and report the result as it is, with what no reviewer has seen. "One review": fix what it finds, run the check, report. "Only tell me": one review, look at each finding yourself, change nothing. If they set none, the limit is two rounds, and a third only if the second found lost data or a wrong amount of money; "until nothing serious is left" or a number replaces it.
 
 ## Each round
 
@@ -61,24 +61,26 @@ If nobody asked for this review, first look for a line like `horizon: polish onl
    ```
 
 2. **Triage.** Look at each serious finding yourself, and read the minor ones for any that is serious: grade by the two definitions in the brief, whatever the reviewer called it. Accept what is real and serves the goal; reject what is wrong or against a decision the person made, with a reason. A finding that only asks for more caution earns a caveat; it does not replace an answer the evidence supports with "it depends".
-3. **Fix.** Tell the person in one line, in their language, what was found and what you are fixing. Before you first change a file the person already had, copy it beside itself (`name.bak`) unless git holds it as it is now; a copy in a temporary folder does not count. Name the copy in the report. Fix the accepted findings and nothing beyond them, then run the check and look at the actual change. If one of them was serious, nobody else has seen your fix yet: go to step 4, not to the report.
+3. **Fix.** Tell the person in one line, in their language, what was found and what you are fixing. Before you first change a file the person already had, copy it beside itself (`name.bak`) unless git holds it as it is now; a copy in a temporary folder does not count. Name the copy in the report. Fix the serious findings you accepted and nothing beyond them, then run the check and look at the actual change; minor ones wait for Finish. Nobody else has seen your fix yet: go to step 4, not to the report.
 4. **Decide.** Count the serious findings you accepted this round.
    - None: only minor problems remain. Go to Finish.
-   - Stalled (the same problem is back after two fixes, or two rounds in a row did not bring this count below its lowest so far): go to Finish too, and say plainly what is still open and why, and which fixes no reviewer has seen.
+   - The limit is reached, or the loop stalled (the same problem is back after two fixes, or two rounds in a row did not bring this count below its lowest so far): go to Finish too, and say plainly what is still open and why, and which fixes no reviewer has seen.
    - Otherwise: start the next round with a new reviewer and the first round's brief, word for word. This holds even when the fix was only wording, or the reviewer confirmed everything else: a fix is not done until someone who did not write it has looked.
 
-This is the same whether the person asked for the review or you started it. Do not stop earlier because the work looks good to you; only the person can end it sooner.
+This is the same whether the person asked for the review or you started it. Only the person can end it sooner or ask for more.
 
 ## Finish
 
-You are here because the last reviewer found nothing serious that you accepted, or because the loop stalled. Otherwise go back and start the next round.
+If the last review found something serious that you accepted, and the loop neither reached its limit nor stalled, go back and start the next round.
 
-Look at the minor findings from the last round, and any still open from earlier rounds, yourself. Fix every one that is real and inside the task; skip taste, and list those that would change an interface, refuse input the work accepted before, or touch unrelated files. Run the check once more, and do not review again.
+Look at the minor findings from the last round, and any still open from earlier rounds, yourself. Fix every one that is real and inside the task; skip taste and cases the files do not show, and list those that would change an interface, refuse input the work accepted before, or touch unrelated files. Run the check once more, and do not review again.
 
 Lead the report with the result, as the core rules say. If a number you gave earlier has changed, say so and why. Then give the review these lines, filled in and in their language:
 
 ```
-Another AI agent (<its model>) checked it <once, twice, ...>. <The worst problem it found, now fixed; or that it found nothing serious.> <What is still open; or that nothing serious is.>
+Another AI agent (<its model>) checked it <once, twice, ...>. <The worst problem it found, now fixed; or that it found nothing serious.> <What is still open; or, only if the last review found nothing serious, that nothing serious is.> <Which fixes no agent has seen, if any, and that there may be more to find.>
 ```
 
 Its model is the one its report names, or else the one you asked for; in Codex, where a reviewer calls itself only "GPT-6", it is the `model` you set or "the same model as this session". If it could only read the work, not run it, say that too. If the person asked for the review itself, also say what each review found, in order, what was fixed, and what was rejected and why.
+
+End with one next step. If only the person can try the work for real (an install, a real device, their account), say exactly what to try; that comes before any offer of another review. Otherwise, if something serious is open or a fix to it is unseen, make your one question whether to fix what is open and have another agent check it again; do not start that review yourself.
