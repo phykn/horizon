@@ -9,13 +9,17 @@ description: >
 ---
 # Polish
 
-You judge your own work as you meant it; a fresh reviewer judges it as it is. So another agent looks for problems once, you fix them, and you prove each fix on the case the reviewer found.
+You judge your own work as you meant it; a fresh reviewer judges it as it is. So another agent looks for problems, you fix them, and you prove each fix on the case the reviewer found.
 
 If nobody asked for this review and CLAUDE.md, AGENTS.md or memory has a line like `horizon: polish only when I ask`, do not start: report, and say in one line that no other agent has checked the work.
 
-**What the person says comes first.** "Stop": stop the reviewer (`TaskStop` in Claude Code, `interrupt_agent` in Codex), ignore a report that still arrives, and report what you have. "Only tell me": review, check each finding yourself, change nothing. "Check it again", a number, or "until nothing serious is left": repeat the round with a new reviewer and the same brief that often; stop early when the same problem is back after two fixes or two rounds in a row bring no improvement.
+**What the person says comes first.** "Stop": stop the reviewer (`TaskStop` in Claude Code, `interrupt_agent` in Codex), ignore a report that still arrives, and report what you have. "Only tell me": review, check each finding yourself, change nothing.
+
+**How many reviews.** The person decides. If they gave a number or an end ("check it twice", "until nothing serious is left"), here or as a line like `horizon: 2 reviews` in CLAUDE.md or AGENTS.md, do that and do not ask. Otherwise ask once, in the message below, while the first review already runs. Their answer is the most there will be, the running review included. No answer means one: never wait for it, and never ask with a tool that holds up the work. If it comes after your report, do the reviews that are missing then. "From now on" keeps it as that line, in the file the `models` skill names.
 
 ## 1. Start the reviewer
+
+Run the work on the person's files first and read what it prints, in a step of its own: the message below quotes that number. Then start the reviewer.
 
 A new subagent with no conversation history, on the model the person named (here, or in CLAUDE.md or AGENTS.md), otherwise a strong one:
 
@@ -28,6 +32,7 @@ When it runs, send this once, in the person's language, so that they can stop th
 ```
 <The result so far: the main number from the last run on the person's own files, and the file to open or the command to run>
 Nobody has reviewed it yet. Another AI agent (<its model>) is checking it now, which can take a few minutes. Say "stop" to keep it as it is.
+<Only if the number is open: How many reviews do you want: 1, 2, 3, or until only minor problems are left? Without an answer it stays at 1.>
 ```
 
 In Claude Code that message ends your turn and the report wakes you; if you have to wait instead, send it in the same step as the start. In Codex stay in the turn: send it as `commentary`, then `wait_agent`.
@@ -52,14 +57,15 @@ If nothing is serious, say so plainly; do not invent issues. Write the report in
 - Fix what is serious, and what is minor but real and inside the task. List what would change an interface or touch unrelated files.
 - Before you change a file the person already had, copy it beside itself (`name.bak`) unless git holds it as it is now.
 - Repeat the reviewer's steps for each serious finding and see the right result, then run the whole check once.
-- Start one more review, unasked, only if a serious fix changed how money is computed or how data is stored or deleted and its result cannot be proved by such a run.
+- **More reviews wanted:** if this one found something serious, start a new reviewer with the same brief and fix again, up to that number. A review that finds nothing serious is the last one, whatever the number; say so in the report. Stop too when the same problem is back after two fixes, or two reviews in a row bring no improvement.
+- Only one wanted, or no answer: start one more, unasked, only if a serious fix changed how money is computed or how data is stored or deleted and its result cannot be proved by such a run.
 
 ## 3. Report
 
 As the core rules say: the result first; if a number you gave earlier changed, say so and why. Then, in the person's language and without words like "round" or "triage":
 
 ```
-Another AI agent (<its model>) checked it. <The worst problem it found, now fixed and tried on the case it found; or that it found nothing serious.> <What is still open.>
+Another AI agent (<its model>) checked it <N times, if more than once>. <The worst problem it found, now fixed and tried on the case it found; or that it found nothing serious.> <What is still open.>
 ```
 
 If they asked for the review themselves, also say what it found, what you fixed, and what you rejected and why. If only the person can try the work for real (an install, a device, their account), end with exactly what to try.

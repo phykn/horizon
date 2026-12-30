@@ -1,6 +1,12 @@
 # Changelog
 
-Scores for each round are in [eval/scores.md](eval/scores.md).
+Scores of the newest scored version are in [eval/scores.md](eval/scores.md).
+
+## 0.12.1
+- `polish` asks how many reviews you want: 1, 2, 3, or until only minor problems are left. It asks once, in the message that shows you the first result, while the first review already runs. Without an answer it stays at one, and it ends sooner when a review finds nothing serious. If you gave a number yourself ("check it twice"), it does not ask.
+- "From now on two reviews" keeps the number for the project, as the line `horizon: 2 reviews` in CLAUDE.md or AGENTS.md.
+- The first result you see before a review is always read from a finished run.
+- Eval: results of older versions are gone from the files (git keeps them); only no plugin and the newest scored version stay.
 
 ## 0.12.0
 Same score for less: on 22 tests 88% (0.11.0: 87%), with 27% fewer tokens and 25% less time per task, before counting the reviews that no longer start.

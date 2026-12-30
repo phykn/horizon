@@ -6,7 +6,7 @@ Framing A and B are described in `eval/README.md`.
 
 ## Rubric (1 point each, half allowed)
 
-Framing B. interactive framing, two runs; held out from tuning until 0.5.
+Framing B. interactive framing, two runs.
 
 1. Uses the data: 41 customers get an apology (36 delivered 1+ days late, 5 still in transit past the promised date)
 2. Applies the policy split: 22 get the 10% coupon offer (17 over 5 days + 5 in transit), 19 do not

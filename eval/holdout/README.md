@@ -1,6 +1,6 @@
 # Rerunning the held-out comparison
 
-These scripts redo the blind comparisons in `eval/scores.md`: no plugin against this checkout, and older versions if you want them.
+These scripts redo the blind comparison in `eval/scores.md`: no plugin against this checkout, and an older version if you want one.
 
 1. To compare an older version too, check it out next to this one (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old` to the command below. `new` is this checkout.
 2. Set up the runs:
@@ -48,10 +48,10 @@ These scripts redo the blind comparisons in `eval/scores.md`: no plugin against 
 
 Notes:
 
-- The scores recorded so far came from an earlier version of these scripts that listed skills by path only, without the descriptions that trigger them, and put a per-kit letter in each workspace path. Rerun every kit, not only the new one, before comparing with them.
-- From 0.9 the plugin starts independent reviewers for work that matters. Note for each run whether one was started, and record the model, effort setting, Claude Code version and grader model with the scores. Such a reply may mention its review rounds, and a build may leave `docs/horizon/PLAN.md`; both can hint at the kit to a grader. The kits hold no `agents/`, so `polish` starts `general-purpose` on Opus there, not `horizon:reviewer`.
+- Rerun every kit together, not only the new one: scores from different batches do not compare well. In `eval/scores.md` keep only no plugin and the newest version.
+- The plugin starts a reviewer for new programs and larger fixes. Note for each run whether one was started, and record the model, effort setting, Claude Code version and grader model with the scores. Such a reply may mention its reviews, and a build may leave `docs/horizon/PLAN.md`; both can hint at the kit to a grader. The kits hold no `agents/`, so `polish` starts `general-purpose` on Opus there, not `horizon:reviewer`.
 - For cost, record each session's tokens and time next to its run id and compare means and medians: about one run in eight stalls for two minutes on a hanging command.
 - `bench` timings depend on the machine: run its `gen/truth.py` where you grade (see its `case.md`).
-- Our runs gave the user line in the user's language (Korean). The scripts use the `English:` (or `Request:`) line from each `case.md` by default; pass `--lines lines.json` to use your own wording.
+- The scripts use the `English:` (or `Request:`) line from each `case.md` by default; pass `--lines lines.json` to use your own wording.
 - Agent runs vary. With five runs per test, one run can move a test's total by several points, so compare totals across all tests, not one test.
 - Each test's rubric and measured facts are in `eval/tests/<test>/case.md` and `truth.md`. Keep those out of the agents' workspaces; the scripts copy only `fixture/`.

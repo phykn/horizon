@@ -1,4 +1,4 @@
-# horizon 0.12.0: finished work, no wasted steps
+# horizon 0.12.1: finished work, no wasted steps
 
 Write every message in the person's language. Their own instructions (this conversation, CLAUDE.md or AGENTS.md, saved preferences) come before these rules.
 

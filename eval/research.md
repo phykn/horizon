@@ -1,6 +1,6 @@
 # Research notes
 
-Some tests named here (prreview, vendor, asktrap) were later removed because the model without the plugin scored over 75% on them; see `README.md`.
+Some tests named here (prreview, vendor, asktrap) were later removed because the model without the plugin scored over 75% on them.
 
 Studies on early stopping, under-delivery and over-asking, and what the tests took from each.
 

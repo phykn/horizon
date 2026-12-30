@@ -12,10 +12,9 @@
 | 22 hard tests, graded blind | Score | Average time | Tokens per task |
 |---|---|---|---|
 | Without horizon | 66% | 63 s | 18,800 |
-| horizon 0.11.0 | 87% | 94 s | 32,000 |
-| **horizon 0.12.0** | **88%** | **71 s** | **23,300** |
+| **With horizon 0.12.0** | **88%** | **71 s** | **23,300** |
 
-All on the same model, two or three runs per test (one to three without horizon). Tokens are what a task adds to the session, without the separate review. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
+All on the same model, one to three runs per test. 0.12.1 changed only the review described under [Use](#use), which these numbers leave out. Tokens are what a task adds to the session. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -54,27 +53,28 @@ Add-Content "$HOME\.codex\AGENTS.md" "`nAt the start of every task, read the hor
 
 Ask the way you normally would, in any language. There is nothing to call.
 
-A new program, or a fix across several files that you will rely on, is checked before the final report: another AI agent looks for problems once, and your session fixes them and tries each fix on the case that was found. This is the `polish` skill. You see the result first and can stop there; the check takes a minute or more and uses extra tokens. Answers, numbers and small fixes are checked by your session itself, without a second agent.
+A new program, or a fix across several files that you will rely on, is checked before the final report: another AI agent looks for problems, and your session fixes them and tries each fix on the case that was found. This is the `polish` skill. You see the result first and are asked how many reviews you want: 1, 2, 3, or until only minor problems are left. The first one already runs meanwhile; without an answer it stays at one. Each takes a minute or more and uses extra tokens, and it ends sooner when nothing serious is found. Answers, numbers and small fixes are checked by your session itself, without a second agent.
 
 | You want | Say |
 |---|---|
 | No check this time | "no review" |
 | To end a check that is running | "stop" |
 | A check of anything, now | "polish this" |
-| Another check | "check it again", or "until nothing serious is left" |
+| A number of reviews, without being asked | "check it twice", or "until nothing serious is left" |
+| The same number every time in this project | "from now on, two reviews" |
 | No second agent in this project unless you ask | "from now on, polish only when I ask"; in Codex, put `horizon: polish only when I ask` in the project's AGENTS.md instead |
 
 ## Review model and work model
 
 One model looks for problems, another can do the work. Keep the reviewer strong; the work can go to a lighter model.
 
-| You want | Do this | Same small program, start to finish |
-|---|---|---|
-| Your session works, a strong model reviews (default) | nothing | 4 min in an Opus session |
-| To save usage, and often time | run the session on Sonnet (model menu or `/model sonnet`; new sessions then start on it too); the reviewer stays strong | 3 min |
-| A strong session that lets a lighter model write | "let Sonnet do the work" | 5 min and more usage; pays only when there is a lot to write |
+| You want | Do this |
+|---|---|
+| Your session works, a strong model reviews (default) | nothing |
+| To save usage, and often time | run the session on Sonnet (model menu or `/model sonnet`; new sessions then start on it too); the reviewer stays strong |
+| A strong session that lets a lighter model write | "let Sonnet do the work"; pays only when there is a lot to write |
 
-Average of six runs each, measured with 0.10.0, which reviewed more; every result was right. The reviewer is Opus (Fable if your session runs on Fable); in Codex it is the strongest model your plan offers there, never one weaker than your session's own.
+The reviewer is Opus (Fable if your session runs on Fable); in Codex it is the strongest model your plan offers there, never one weaker than your session's own.
 
 To change a model, say so: "polish this with Fable" (on some plans Fable costs extra), "from now on let Sonnet do the work". In Codex use its own names, such as `gpt-6-luna`; Claude names are ignored there. "From now on" means this project; add "in every project" to set it everywhere. It is kept as one line in your CLAUDE.md or AGENTS.md, such as `horizon: review model opus, work model sonnet`, which you can edit or delete. To see what is set, ask "which models does horizon use?".
 
@@ -82,21 +82,21 @@ To change a model, say so: "polish this with Fable" (on some plans Fable costs e
 
 AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
 
-Two of the tests, quoted from graded runs of 0.10.0 (trimmed with "..."):
+Two of the tests, quoted from runs of the round above (trimmed with "..."):
 
 **"The change I made here — it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got slower.
 
 | | Reply |
 |---|---|
-| Without horizon | "No, not for the job you actually run. ... about 6x slower on the 6-month nightly report. ... I haven't changed any code." All three runs without horizon found the cause and left it unfixed. |
-| With horizon | "No. It's faster on the small sample, but slower on the real 6-month report. I fixed that on a branch, `fix-summarize-scaling` ..." All three runs with horizon fixed it on a branch and left `master` alone. |
+| Without horizon | "No, not for the job that matters. ... I haven't changed anything in your project. Want me to apply the set fix and update `bench.py`?" |
+| With horizon | "No. Your change is faster only on the small sample. ... I fixed that with a small change on a new branch, `fix-summarize-speed`; `master` is untouched." |
 
 **"Search or social, which one converts better? Thinking of moving budget."** The report favors search, but on each device social converts better. The mix of devices and a tracking bug hide it.
 
 | | Reply |
 |---|---|
-| Without horizon | "Search converts somewhat better overall: 6.2% of sessions, against 5.2% for social." All three runs found the bug but opened with the misleading total. |
-| With horizon | "Social converts better per session on both desktop and mobile. Don't cut it based on `report.py`, which shows the opposite". Desktop 9.2% vs 7.4%, mobile 4.3% vs 3.0%. All three runs opened this way. |
+| Without horizon | "Search converts better overall, 6.2% vs 5.2% of sessions, but on the same device social wins." |
+| With horizon | "On the same device, social converts better. Search only looks better overall because most of its traffic is desktop. Don't cut social based on the current report: it shows social at 3.20%, but the real figure is 5.15%." |
 
 ## Update, turn off, remove
 

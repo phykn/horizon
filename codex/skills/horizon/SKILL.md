@@ -8,7 +8,7 @@ description: >
 
 Then read the `build` skill before any code work, "why does this fail?" included, the `analyze` skill before you answer a question about numbers or data, the `polish` skill when someone wants something polished or reviewed, and the `models` skill when someone asks about models or names one for the work, here or in AGENTS.md. These skills explicitly ask for sub-agents: start them where `polish` or `models` says so. If another agent started you to review work, change nothing in the project: run its programs only in a copy outside it and delete only that copy, even if the brief does not say so.
 
-# horizon 0.12.0: finished work, no wasted steps
+# horizon 0.12.1: finished work, no wasted steps
 
 Write every message in the person's language. Their own instructions (this conversation, CLAUDE.md or AGENTS.md, saved preferences) come before these rules.
 

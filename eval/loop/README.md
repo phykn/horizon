@@ -19,7 +19,9 @@ python3 eval/loop/run.py /tmp/loop --kit new=. --run new:X:haiku:3 --run new:X:s
 | U | as X, "until nothing serious is left" | 4: three with findings, one clean |
 | N | build a program for the CSV files; the real reviewer checks it | 1; `code_lines` shows how long the program is |
 
-To compare with an older version (0.10.0 or later), check it out (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old --run old:X:sonnet:2`. Results are in `eval/scores.md`; the expected numbers here are for 0.12.0 and have not been run yet.
+Nobody answers in these sessions, so `polish` asks how many reviews to do (not in U) and stays at one.
+
+To compare with an older version (0.10.0 or later), check it out (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old --run old:X:sonnet:2`. These sessions have not been run since 0.12.0; what was tried instead is in `eval/scores.md`.
 
 ## Does a session load a skill?
 
