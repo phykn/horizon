@@ -2,6 +2,16 @@
 
 Scores for each round are in [eval/scores.md](eval/scores.md).
 
+## 0.12.0
+Same score for less: on 22 tests 88% (0.11.0: 87%), with 27% fewer tokens and 25% less time per task, before counting the reviews that no longer start.
+- Work in few steps: look once, do it in one go, go back only for what would change the answer. No recount by a second method, no rereading of its own work.
+- A second agent now checks only a new program, or a fix across several files that people will rely on, and only once. Before, about a third of all tasks started a review, questions about a number included; in a trial, reviews of three such answers found no wrong number. Say "check it again" for more.
+- A wrong number is fixed where it comes from: the script people already run gives the right result again, with the original beside it as `name.bak`. Before, the fix often sat in a separate file and the old command still printed the wrong number.
+- Code that skipped rows or missed a setting without a word now stops with a clear message. Settings and environment files are not touched; the report says what to change there.
+- `build`: a new program is also tried with next month's file and with one that overlaps the last, so that nothing is counted twice.
+- The `frame` skill is gone; what was useful in it is two sentences in `core.md`. `core.md` and the skill descriptions are half as long.
+- Eval: six everyday requests (`eval/everyday/`), to see whether a version is useful and not only whether it scores well.
+
 ## 0.11.0
 - `polish` stops after two reviews and tells you what is still open and which fixes no agent has seen. Before, it ran until a review found nothing serious, which on large work could take five reviews or more. For more, say so: "check it again", "until nothing serious is left".
 - A third review only when the second found lost data or a wrong amount of money. Between reviews only serious problems are fixed; minor ones once, at the end. A change you ask for meanwhile does not start the count again.

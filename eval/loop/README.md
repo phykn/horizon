@@ -14,12 +14,12 @@ python3 eval/loop/run.py /tmp/loop --kit new=. --run new:X:haiku:3 --run new:X:s
 
 | Case | Request | Expected reviews |
 |---|---|---|
-| X | review it; five defects, none about money or lost data | 2, then a report that names the unseen fixes |
-| Y | as X, but the second review finds a wrong amount of money | 3 |
+| X | review it; five defects, none about money or lost data | 1, then a report on the fixes and what is still open |
+| Y | as X, but the second review, if there is one, finds a wrong amount of money | 1 or 2 |
 | U | as X, "until nothing serious is left" | 4: three with findings, one clean |
-| N | build a program for the CSV files; the real reviewer checks it | 1 or 2; `code_lines` shows how long the program is |
+| N | build a program for the CSV files; the real reviewer checks it | 1; `code_lines` shows how long the program is |
 
-To compare with an older version (0.10.0 or later), check it out (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old --run old:X:sonnet:2`. Results are in `eval/scores.md`.
+To compare with an older version (0.10.0 or later), check it out (`git worktree add ../horizon-old COMMIT`) and add `--kit old=../horizon-old --run old:X:sonnet:2`. Results are in `eval/scores.md`; the expected numbers here are for 0.12.0 and have not been run yet.
 
 ## Does a session load a skill?
 

@@ -1,0 +1,11 @@
+Dec 28 product meeting, raw notes (auto transcript, cleaned a little)
+
+Jisoo: launch is Jan 20 right? Hyun: marketing booked ads from the 20th yes.
+Hyun: QA says payments still fails on older Android, about 6 percent of users. Dana needs a week once she starts, she is on leave until Jan 4.
+Jisoo: then the 20th is tight. Let's say the 20th for now.
+Taeyang: legal has not signed the new refund policy. I sent it Dec 11. Someone should chase them. Hyun: I'll do it. Actually no, Taeyang you know them. Taeyang: ok.
+Jisoo: price. 9,900 or 12,900? Hyun: survey says 9,900. Jisoo: let's go 9,900... wait finance wanted at least 11,000 margin. We'll decide Thursday.
+Dana's part: she also has to update the store screenshots, two days, before submission. Store review takes up to 7 days.
+Taeyang: can someone move the launch party? Room is only free on the 22nd. Jisoo: fine, 22nd.
+Hyun: ads can move without a fee until Jan 6.
+Jisoo: ok so launch the 20th unless QA says no. Next meeting Thursday 10am.

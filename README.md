@@ -9,12 +9,13 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-| Same 3 hard tests in Claude Code, 3 runs each, graded blind | Score | Average time |
-|---|---|---|
-| Without horizon | 45% | 1 min |
-| **With horizon 0.10.0** | **77%** | 4 min |
+| 22 hard tests, graded blind | Score | Average time | Tokens per task |
+|---|---|---|---|
+| Without horizon | 66% | 63 s | 18,800 |
+| horizon 0.11.0 | 87% | 94 s | 32,000 |
+| **horizon 0.12.0** | **88%** | **71 s** | **23,300** |
 
-Both on Opus 5.6. The Codex version has not been scored. Per-test scores and the full method are in [eval/scores.md](eval/scores.md).
+All on the same model, two or three runs per test (one to three without horizon). Tokens are what a task adds to the session, without the separate review. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -53,15 +54,15 @@ Add-Content "$HOME\.codex\AGENTS.md" "`nAt the start of every task, read the hor
 
 Ask the way you normally would, in any language. There is nothing to call.
 
-Work that matters (a new program, a fix across several files, a report, a number you will act on) is checked before the final report: another AI agent looks for problems, your session fixes them, and a second agent checks the result. After two checks (a third only if the second found lost data or a wrong amount of money) it stops and tells you what is still open. This is the `polish` loop. You see the result first and can stop there; the check itself takes a few minutes and uses extra tokens.
+A new program, or a fix across several files that you will rely on, is checked before the final report: another AI agent looks for problems once, and your session fixes them and tries each fix on the case that was found. This is the `polish` skill. You see the result first and can stop there; the check takes a minute or more and uses extra tokens. Answers, numbers and small fixes are checked by your session itself, without a second agent.
 
 | You want | Say |
 |---|---|
 | No check this time | "no review" |
 | To end a check that is running | "stop" |
 | A check of anything, now | "polish this" |
-| More than two checks | "check it again", or "until nothing serious is left" |
-| No checks in this project unless you ask | "from now on, polish only when I ask"; in Codex, put `horizon: polish only when I ask` in the project's AGENTS.md instead |
+| Another check | "check it again", or "until nothing serious is left" |
+| No second agent in this project unless you ask | "from now on, polish only when I ask"; in Codex, put `horizon: polish only when I ask` in the project's AGENTS.md instead |
 
 ## Review model and work model
 
@@ -73,7 +74,7 @@ One model looks for problems, another can do the work. Keep the reviewer strong;
 | To save usage, and often time | run the session on Sonnet (model menu or `/model sonnet`; new sessions then start on it too); the reviewer stays strong | 3 min |
 | A strong session that lets a lighter model write | "let Sonnet do the work" | 5 min and more usage; pays only when there is a lot to write |
 
-Average of six runs each; every result was right. The reviewer is Opus (Fable if your session runs on Fable); in Codex it is the strongest model your plan offers there, never one weaker than your session's own.
+Average of six runs each, measured with 0.10.0, which reviewed more; every result was right. The reviewer is Opus (Fable if your session runs on Fable); in Codex it is the strongest model your plan offers there, never one weaker than your session's own.
 
 To change a model, say so: "polish this with Fable" (on some plans Fable costs extra), "from now on let Sonnet do the work". In Codex use its own names, such as `gpt-6-luna`; Claude names are ignored there. "From now on" means this project; add "in every project" to set it everywhere. It is kept as one line in your CLAUDE.md or AGENTS.md, such as `horizon: review model opus, work model sonnet`, which you can edit or delete. To see what is set, ask "which models does horizon use?".
 
@@ -81,7 +82,7 @@ To change a model, say so: "polish this with Fable" (on some plans Fable costs e
 
 AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
 
-Two of the three tests above, quoted from the graded runs (trimmed with "..."):
+Two of the tests, quoted from graded runs of 0.10.0 (trimmed with "..."):
 
 **"The change I made here — it's faster now, right?"** It only looks fast on a small sample. The job that actually runs got slower.
 
@@ -109,14 +110,13 @@ Open sessions keep the rules they started with. Claude Code can also update it b
 
 ## What's inside
 
-- `core.md`: the rules every session starts with (about 3,300 tokens, skill descriptions included)
-- `skills/frame`: turns a vague request into a list of what a good result needs
+- `core.md`: the rules every session starts with (about 1,700 tokens, skill descriptions included)
 - `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix, keep it short
 - `skills/analyze`: number work: reconcile causes, split at boundaries, check a comparison inside its segments
-- `skills/polish` and `agents/reviewer`: the loop and the agent that looks for problems in it
+- `skills/polish` and `agents/reviewer`: the check by a second agent
 - `skills/models`: the review model and the work model
 - `codex/skills/`: the same for Codex, built with `sh scripts/build-codex.sh`
-- `eval/`: 22 hard tests, ones where the model without the plugin scored 75% or less; [how to rerun them](eval/holdout/README.md)
+- `eval/`: 22 hard tests, ones where the model without the plugin scored 75% or less; [how to rerun them](eval/holdout/README.md); and 6 everyday requests
 
 ## License
 

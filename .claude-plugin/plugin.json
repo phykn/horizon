@@ -1,6 +1,6 @@
 {
   "name": "horizon",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "A manager for your AI: turns brief, vague requests into expert-level, finished work, and keeps it from stopping early.",
   "author": {
     "name": "phykn",

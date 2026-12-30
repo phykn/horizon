@@ -108,9 +108,6 @@ def main():
     unknown = [t for t in a.tests if not os.path.exists(os.path.join(HARD, t, "case.md"))]
     if unknown:
         sys.exit("no such test: " + " ".join(unknown))
-    with_other_max = [t for t in a.tests if rubric_items(t) != 8]
-    if with_other_max:
-        sys.exit("score.py counts 8 points per run; these rubrics differ: " + " ".join(with_other_max))
     kits = []
     for k in a.kit:
         name, _, path = k.partition("=")

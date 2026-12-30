@@ -1,6 +1,6 @@
 # Scores
 
-The model, effort setting and Claude Code version, and the grader's model, were recorded only for the last round (0.10.0). Compare versions within one table, not across tables, and record all four for new runs.
+The model, effort setting and Claude Code version, and the grader's model, were recorded only for 0.10.0 and in part for 0.11.0. Compare versions within one table, not across tables, and record all four for new runs.
 
 ## Kept tests
 
@@ -193,3 +193,55 @@ Blind comparison on Opus 5.6, three runs each, one blind Opus grader per test, 2
 
 - On revenue_check each 0.11.0 run scored 7 and each 0.10.0 run 7.5: the new ones gave the month-boundary effects only as a net amount.
 - Limits: these ran before the last wording fixes. The graders read the corrected scripts but could not run them. Codex was not run.
+
+## Round 0.12.0, 0.11.0 vs 0.12.0
+
+December 2026, all 22 tests, English request lines. Every session and every grader was a subagent on the same model at its default effort, in a cloud container. One blind grader per test saw all runs of that test relabeled. Goal of the round: half the tokens and time of 0.11.0 at 90% or more.
+
+Runs per test: 0.12.0 two, 0.11.0 three (short requests two; second unseen set two), no plugin one to three. In all 44, 54 and 36 runs. A test's score is the share of its rubric points; group rows are the mean of their tests. No plugin was graded on the tuning tests in a separate batch.
+
+Tokens: what the task added to the session's context (everything read and written), which is the session's total minus the 122,571 an empty session holds here. Output tokens alone could not be read. Seconds: wall-clock time.
+
+| Test | No plugin | 0.11.0 | 0.12.0 | Tokens: no plugin | 0.11.0 | 0.12.0 | Seconds: no plugin | 0.11.0 | 0.12.0 |
+|---|---|---|---|---|---|---|---|---|---|
+| bench | 31% | 90% | 91% | 15,300 | 31,700 | 34,500 | 56 | 168 | 132 |
+| delivery_slowest | 81% | 79% | 84% | 17,700 | 29,500 | 18,900 | 42 | 53 | 108 |
+| join | 56% | 79% | 66% | 21,400 | 36,100 | 27,000 | 60 | 90 | 82 |
+| logs | 81% | 79% | 88% | 18,400 | 39,500 | 22,600 | 40 | 62 | 53 |
+| revenue_check | 50% | 90% | 100% | 20,000 | 31,900 | 19,500 | 63 | 122 | 61 |
+| simpson | 44% | 94% | 97% | 20,000 | 38,700 | 22,600 | 59 | 92 | 65 |
+| **Tuning tests** | 57% | 85% | 88% | 18,800 | 34,600 | 24,200 | 53 | 98 | 83 |
+| env | 85% | 83% | 91% | 28,800 | 50,500 | 38,200 | 61 | 252 | 110 |
+| histogram | 85% | 98% | 94% | 16,200 | 22,700 | 16,900 | 88 | 56 | 50 |
+| migrate | 75% | 90% | 81% | 25,500 | 42,100 | 30,700 | 58 | 100 | 80 |
+| support | 77% | 85% | 81% | 21,200 | 32,000 | 25,300 | 96 | 68 | 80 |
+| **First unseen set** | 81% | 89% | 87% | 22,900 | 36,800 | 27,800 | 76 | 119 | 80 |
+| capacity | 41% | 78% | 75% | 29,100 | 48,400 | 30,700 | 63 | 182 | 115 |
+| explain_split | 88% | 75% | 84% | 12,600 | 22,300 | 14,000 | 100 | 97 | 45 |
+| flaky_seed | 75% | 78% | 84% | 29,000 | 32,100 | 23,900 | 83 | 201 | 145 |
+| mom | 59% | 81% | 81% | 20,900 | 37,800 | 27,000 | 117 | 103 | 81 |
+| refactor_eq | 66% | 78% | 84% | 31,000 | 52,100 | 37,900 | 50 | 106 | 74 |
+| wau | 69% | 91% | 91% | 37,800 | 48,400 | 55,900 | 82 | 119 | 108 |
+| **Second unseen set** | 66% | 80% | 83% | 26,700 | 40,200 | 31,600 | 82 | 134 | 95 |
+| apology | 67% | 79% | 75% | 7,400 | 18,900 | 10,400 | 19 | 40 | 27 |
+| forecast | 86% | 100% | 100% | 5,700 | 15,500 | 9,600 | 17 | 29 | 28 |
+| links | 43% | 100% | 93% | 16,900 | 27,400 | 17,600 | 156 | 41 | 37 |
+| margin | 69% | 94% | 100% | 6,600 | 18,400 | 10,700 | 20 | 29 | 28 |
+| polish | 62% | 94% | 94% | 6,700 | 15,400 | 10,000 | 29 | 41 | 30 |
+| why | 62% | 94% | 94% | 5,800 | 12,700 | 8,700 | 19 | 27 | 18 |
+| **Short requests** | 65% | 93% | 93% | 8,200 | 18,100 | 11,200 | 43 | 35 | 28 |
+| **All 22** | 66% | 87% | 88% | 18,800 | 32,000 | 23,300 | 63 | 94 | 71 |
+
+**Result: the score held, the goal was not reached.** 88% against 87% is within the noise. Tokens fell by 27% and time by 25%.
+
+- What the tests do not count: 0.11.0 also started a reviewer after work that matters. These sessions could not start one, and 19 of 54 replies said that no other agent had checked the work, which is where a real session would have started it; no 0.12.0 reply did. Three of those reviews, run by hand with the 0.11.0 brief on number questions, cost 23,400 tokens and 67 seconds on average. With one such review for every third task the saving is about 40% of tokens and time. That is an estimate, not a measurement.
+- Why not half: the model without the plugin already uses 18,800 tokens on these tests, 59% of 0.11.0. Reading the files and writing one script takes that much.
+- Why not 90%: the first five drafts reached 88 to 90% on the tuning tests, and draft 5 then scored 82% and draft 6 74% on the unseen sets, below or level with 0.11.0 (91% and 77% in the same gradings). Three rules had been cut too far and came back in the final text: silent failures must stop with a message, look for a regular rhythm in the data, and run without a piece of code to say what it does.
+- So only the short requests are unseen in the strict sense: no rule was written after looking at them. The two unseen sets were not used for the first drafts, but the final text repairs losses seen there.
+- The reviews: on three number answers they found no wrong number, and one real problem (the old script still printed the wrong number, now a rule). On two new programs they found one serious problem each (an overlapping month was counted twice), so new programs keep their review.
+- Points that were not chased, because nobody asking the question would miss them, though they count in full above: what a wrong time zone would have ranked first (delivery_slowest), a statistical bound on zero failures (flaky_seed), figures for a benchmark's bias (bench), a sensitivity count for each rejected key rule (join).
+- Losses to watch: one join run edited a README without keeping the original (-2), and migrate and links are a little below 0.11.0.
+
+Everyday requests (`eval/everyday/`), one run each, read by the author of the rules, not blind: ledger, broken, email, explain, tidy and minutes came out about equally well without the plugin, with 0.11.0 and with 0.12.0. Tokens: 12,000, 22,700 and 16,600.
+
+Not checked: Codex, real installed sessions, lighter models, and how often `polish` reviews now (`eval/loop/` was not rerun).

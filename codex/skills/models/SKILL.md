@@ -1,12 +1,9 @@
 ---
 name: models
 description: >
-  The review model and the work model: which one checks finished work and
-  which one does it. Use when the person asks which models horizon uses or
-  wants to change one; before you hand work of any size to another model
-  because they named it ("let Sonnet fix this", "have Opus do it"); and before
-  a large piece of writing when a line such as "horizon: work model sonnet" in
-  CLAUDE.md or AGENTS.md names a work model other than yours.
+  Which model checks finished work and which one does it. Use when the person
+  asks about or wants to change these models, before you hand work to a model
+  they named, and when CLAUDE.md or AGENTS.md has a "horizon: work model" line.
 ---
 
 # Models

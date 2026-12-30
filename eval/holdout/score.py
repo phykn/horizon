@@ -2,7 +2,8 @@
 """Unblind and total the grades. Usage: python3 eval/holdout/score.py OUT"""
 import os, re, sys
 
-MAX = 8  # points per run; every rubric in the default tests has eight items
+from make_runs import rubric_items  # one point per rubric item
+
 SCORE = r"[-\u2212]?\d+(?:\.\d+)?"
 
 out = os.path.abspath(sys.argv[1])
@@ -24,8 +25,8 @@ for t in tests:
     want = sorted(lab for tt, lab in key if tt == t)
     if sorted(lab for lab, _ in pairs) != want:  # a dropped run would raise the average unseen
         sys.exit(f"{t}: need one score for each of {' '.join(want)}, got: {lines[-1]}")
-    if max(sc for _, sc in pairs) > MAX:
-        sys.exit(f"{t}: a score is above {MAX}: {lines[-1]}")
+    if max(sc for _, sc in pairs) > rubric_items(t):
+        sys.exit(f"{t}: a score is above {rubric_items(t)}: {lines[-1]}")
     totals = re.findall(rf"^TOTAL:\s*({SCORE})\s*$", text, re.M)
     if not totals or abs(float(totals[-1].replace("\u2212", "-")) - sum(sc for _, sc in pairs)) > 0.01:
         sys.exit(f"{t}: TOTAL is missing or is not the sum of: {lines[-1]}")
@@ -33,8 +34,8 @@ for t in tests:
         res.setdefault(kit[key[(t, lab)]], {}).setdefault(t, []).append(sc)
 for name, d in res.items():
     total = sum(sum(v) for v in d.values())
-    n = sum(len(v) for v in d.values())
-    print(f"{name}: {total} of {MAX * n} ({total / (MAX * n):.2f})")
+    most = sum(len(v) * rubric_items(t) for t, v in d.items())
+    print(f"{name}: {total} of {most} ({total / most:.2f})")
     for t in tests:
         v = d.get(t, [])
         print(f"  {t:10} {sum(v):5}  runs {min(v)}-{max(v)}")
