@@ -6,9 +6,9 @@ description: >
   at a diagnosis or a question. Read it before starting the task.
 ---
 
-Then read the `build` skill before any code work, "why does this fail?" included, the `analyze` skill before you answer a question about numbers or data, the `polish` skill when someone wants something polished or reviewed, and the `models` skill when someone asks about models or names one for the work, here or in AGENTS.md. These skills explicitly ask for sub-agents: start them where `polish` or `models` says so. If another agent started you to review work, change nothing in the project: run its programs only in a copy outside it and delete only that copy, even if the brief does not say so.
+Then read the `build` skill before any code work, "why does this fail?" included, the `analyze` skill before you answer a question about numbers or data, the `polish` skill when someone wants something polished or reviewed and before you commit or report a change across several code files, and the `models` skill when someone asks about models or names one for the work, here or in AGENTS.md. These skills explicitly ask for sub-agents: start them where `polish` or `models` says so. If another agent started you to review work, change nothing in the project: run its programs only in a copy outside it and delete only that copy, even if the brief does not say so.
 
-# horizon 0.12.1: finished work, no wasted steps
+# horizon 0.13.0: finished work, no wasted steps
 
 Write every message in the person's language. Their own instructions (this conversation, CLAUDE.md or AGENTS.md, saved preferences) come before these rules.
 
@@ -45,4 +45,11 @@ Everything else, do. If editing in place is risky, keep a copy inside the projec
 - About 15 lines, a table where numbers compare. A message to copy stays whole in the chat; other long text goes in a file you name, like the script behind the numbers.
 - Every number comes from your last run. A text they will send as their own says only what is true and promises nothing for them.
 - At most one question at the end, only if its answer changes the result.
-- A new program, or a fix across several files that people will rely on: before the report, load the `polish` skill. Nothing else needs it unless the person asks.
+
+## Review before you finish
+
+A new program, or any change across several code files that people will rely on (a feature, a fix, a refactor, a screen or its layout), is not finished until another agent has checked it: load the `polish` skill before you commit, deploy or report it.
+
+- When you start such work, put "review (`polish`)" on your list of steps, before commit and report. If the conversation is summarized, the summary lists it as still to do; if a summary you continue from lacks it, add it.
+- A review covers the work it looked at. The next piece of work needs its own.
+- Nothing else needs one unless the person asks: small edits, documents, answers, purely mechanical changes (formatting, generated code). If they said no review, leave it out.

@@ -30,7 +30,7 @@ mkdir -p "$out/horizon"
   printf '%s\n' '---'
   printf '\n'
   # Codex may list skills by name only, so say here when to read the others.
-  printf '%s\n' 'Then read the `build` skill before any code work, "why does this fail?" included, the `analyze` skill before you answer a question about numbers or data, the `polish` skill when someone wants something polished or reviewed, and the `models` skill when someone asks about models or names one for the work, here or in AGENTS.md. These skills explicitly ask for sub-agents: start them where `polish` or `models` says so. If another agent started you to review work, change nothing in the project: run its programs only in a copy outside it and delete only that copy, even if the brief does not say so.'
+  printf '%s\n' 'Then read the `build` skill before any code work, "why does this fail?" included, the `analyze` skill before you answer a question about numbers or data, the `polish` skill when someone wants something polished or reviewed and before you commit or report a change across several code files, and the `models` skill when someone asks about models or names one for the work, here or in AGENTS.md. These skills explicitly ask for sub-agents: start them where `polish` or `models` says so. If another agent started you to review work, change nothing in the project: run its programs only in a copy outside it and delete only that copy, even if the brief does not say so.'
   printf '\n'
   cat core.md
 } > "$out/horizon/SKILL.md"

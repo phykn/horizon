@@ -14,7 +14,7 @@
 | Without horizon | 66% | 63 s | 18,800 |
 | **With horizon 0.12.0** | **88%** | **71 s** | **23,300** |
 
-All on the same model, one to three runs per test. 0.12.1 changed only the review described under [Use](#use), which these numbers leave out. Tokens are what a task adds to the session. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
+All on the same model, one to three runs per test. Later versions changed only the review described under [Use](#use), which these numbers leave out. Tokens are what a task adds to the session. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -53,7 +53,9 @@ Add-Content "$HOME\.codex\AGENTS.md" "`nAt the start of every task, read the hor
 
 Ask the way you normally would, in any language. There is nothing to call.
 
-A new program, or a fix across several files that you will rely on, is checked before the final report: another AI agent looks for problems, and your session fixes them and tries each fix on the case that was found. This is the `polish` skill. You see the result first and are asked how many reviews you want: 1, 2, 3, or until only minor problems are left. The first one already runs meanwhile; without an answer it stays at one. Each takes a minute or more and uses extra tokens, and it ends sooner when nothing serious is found. Answers, numbers and small fixes are checked by your session itself, without a second agent.
+A new program, or a change across several code files that you will rely on (a feature, a fix, a refactor, a screen), is checked before the final report: another AI agent looks for problems, and your session fixes them and tries each fix on the case that was found. This is the `polish` skill. You see the result first and are asked how many reviews you want: 1, 2, 3, or until only minor problems are left. The first one already runs meanwhile; without an answer it stays at one. Each takes a minute or more and uses extra tokens, and it ends sooner when nothing serious is found. Answers, numbers and small fixes are checked by your session itself, without a second agent.
+
+In Claude Code the check is not left to memory. When the session is about to finish after changing three or more code files (30 or more lines, tests not counted) that no other agent has reviewed, a small script sends it back, once, to have them reviewed. You may see that as a line starting "Stop hook". It uses no AI, runs on your machine and needs Python 3.7 or later; without Python there is no reminder. Your own edits, pulled changes, documents and data do not count; larger requests (60 or more lines each) add up until there is a review. Codex has only the rule, without the script.
 
 | You want | Say |
 |---|---|
@@ -110,13 +112,14 @@ Open sessions keep the rules they started with. Claude Code can also update it b
 
 ## What's inside
 
-- `core.md`: the rules every session starts with (about 1,700 tokens, skill descriptions included)
+- `core.md`: the rules every session starts with (about 1,850 tokens, skill descriptions included)
+- `hooks/`: loads the rules, and reminds the session of a forgotten review
 - `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix, keep it short
 - `skills/analyze`: number work: reconcile causes, split at boundaries, check a comparison inside its segments
 - `skills/polish` and `agents/reviewer`: the check by a second agent
 - `skills/models`: the review model and the work model
 - `codex/skills/`: the same for Codex, built with `sh scripts/build-codex.sh`
-- `eval/`: 22 hard tests, ones where the model without the plugin scored 75% or less; [how to rerun them](eval/holdout/README.md); and 6 everyday requests
+- `eval/`: tests of the reminder (`eval/hook/`); 22 hard tests, ones where the model without the plugin scored 75% or less; [how to rerun them](eval/holdout/README.md); and 6 everyday requests
 
 ## License
 

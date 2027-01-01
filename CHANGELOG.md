@@ -2,6 +2,13 @@
 
 Scores of the newest scored version are in [eval/scores.md](eval/scores.md).
 
+## 0.13.0
+- **A large change no longer ends without a review by oversight.** In one long session the rules were loaded every time, yet 26 commits in a row, a refactor of the whole project among them, went out unreviewed: nothing checked. Now, in Claude Code, a small script runs when the session is about to finish. If the session changed three or more code files (30 or more lines, tests not counted) and no other agent has reviewed them since, it sends the session back once to load `polish`. Work that is committed, on another branch or done by a subagent counts too; a review of earlier work does not. Requests that change 60 or more lines each add up; small ones do not.
+- It stays silent for small edits, tests, documents and data, your own edits, pulled changes, a review or another agent still at work, "no review", and `horizon: polish only when I ask`. It uses no AI and no network, and if it fails, nothing is held back. It needs Python 3.7 or later; without it there is no reminder.
+- The rule now names every kind of change across several code files, refactors and screens included; it used to say "a fix". Sessions write the review on their list of steps, so that it is still there after a long conversation is summarized.
+- Codex gets the new wording, not the script: there the person would have to approve a plugin's hook again after every update.
+- Tests for it that need no model: `eval/hook/`.
+
 ## 0.12.1
 - `polish` asks how many reviews you want: 1, 2, 3, or until only minor problems are left. It asks once, in the message that shows you the first result, while the first review already runs. Without an answer it stays at one, and it ends sooner when a review finds nothing serious. If you gave a number yourself ("check it twice"), it does not ask.
 - "From now on two reviews" keeps the number for the project, as the line `horizon: 2 reviews` in CLAUDE.md or AGENTS.md.

@@ -4,14 +4,17 @@ description: >
   A fresh agent looks for problems in finished work and you fix them. Use when
   the person wants work improved or reviewed by another agent or model ("polish
   it", "review this properly", "let Opus check it"), and unasked before you
-  report a new program, or a fix across several files, that people will rely
-  on. Not for a question or a number, nor when you are a subagent.
+  commit or report a new program, or any change across several code files that
+  people will rely on: a feature, a fix, a refactor, a screen or its layout.
+  Not for a question or a number, nor when you are a subagent.
 ---
 # Polish
 
 You judge your own work as you meant it; a fresh reviewer judges it as it is. So another agent looks for problems, you fix them, and you prove each fix on the case the reviewer found.
 
-If nobody asked for this review and CLAUDE.md, AGENTS.md or memory has a line like `horizon: polish only when I ask`, do not start: report, and say in one line that no other agent has checked the work.
+If nobody asked for this review and CLAUDE.md, AGENTS.md or memory has a line like `horizon: polish only when I ask`, do not start: report, and say in one line that no other agent has checked the work. The same if they said no review for this work.
+
+Work that is already committed is reviewed all the same: name the commits in the brief, and put the fixes in a new commit if the work was committed.
 
 **What the person says comes first.** "Stop": stop the reviewer (`TaskStop` in Claude Code, `interrupt_agent` in Codex), ignore a report that still arrives, and report what you have. "Only tell me": review, check each finding yourself, change nothing.
 

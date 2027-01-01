@@ -6,6 +6,7 @@ Twenty-two hard tests: ones where the model without the plugin scored 75% or les
 - `everyday/`: six short, vague requests of the kind people really type, to see whether a version is useful at all (see its README).
 - `scores.md`: no plugin against the newest scored version, with the method and its limits. Replace the old results when you score a new version; git keeps them.
 - `holdout/`: scripts to rerun the blind comparison (see its README).
+- `hook/`: tests of the script that reminds a session of a forgotten review. `cases.py` runs it on made-up session logs (under a minute, also part of `scripts/check.sh`); `engine.py` runs it in the real Claude Code program with a scripted stand-in for the model. Neither uses a model.
 - `loop/`: tests of the `polish` loop and of skill loading, in real sessions (see its README).
 - `research.md`: the studies behind the conversation tests.
 

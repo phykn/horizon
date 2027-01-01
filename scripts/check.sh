@@ -30,6 +30,10 @@ elif [ "$v" = "$old" ] && [ -n "$(git diff --name-only "$base" -- $parts; git ls
   fail "the plugin changed since $base but the version is still $v"
 fi
 
+if [ -n "$py" ]; then
+  out=$("$py" eval/hook/cases.py 2>&1) || fail "the review reminder: $out"
+fi
+
 for s in skills/*/; do
   n=$(basename "$s")
   grep -qx "name: $n" "${s}SKILL.md" || fail "${s}SKILL.md must say 'name: $n'"
