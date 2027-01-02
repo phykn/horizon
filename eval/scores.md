@@ -2,7 +2,7 @@
 
 No plugin against horizon 0.12.0, December 2026, on all 22 tests. Results of older versions are in the git history only.
 
-0.12.1 and 0.13.0 changed only the review: how `polish` asks for and counts its reviews, and when a session is reminded of one. These sessions could not start a reviewer, so the scores were not measured again and stand for 0.12.0.
+0.12.1 and 0.13.0 changed only the review: how `polish` asks for and counts its reviews, and when a session is reminded of one. These sessions could not start a reviewer, so the scores were not measured again and stand for 0.12.0. 0.14.0 added the wording rule, tried only as described in the changelog.
 
 ## Results
 

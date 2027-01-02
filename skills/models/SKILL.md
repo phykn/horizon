@@ -46,7 +46,7 @@ Decided: <names, formats, messages, rules and edge cases, with exact values>
 Examples: <inputs with the results you worked out yourself, the hard cases first>
 Done when: <command, and what it must print>
 
-Write exactly this, in the style of the code around it, with tests that hold the examples. Code comments: few, in English, only for a why the code cannot show.
+Write exactly this, in the style of the code around it, with tests that hold the examples. Code comments: few, in English, only for a why the code cannot show. Documents and messages: the words their readers use, no invented terms or odd comparisons.
 Change no other file. Do not delete anything, install, commit, push, deploy, or write to a remote service. Do not start another agent or a review.
 Never change an example or an expected value to make a check pass. If something is not decided here, do the rest and report it instead of guessing.
 Report in a few lines: the files, the last lines of the check's output, and anything missing or different from this brief.

@@ -2,6 +2,13 @@
 
 Scores of the newest scored version are in [eval/scores.md](eval/scores.md).
 
+## 0.14.0
+- **Replies and documents use the words people use.** A new part of `core.md`, "Wording", covers everything a person reads: messages, documents, commit messages, text on a screen. Use the usual word for a thing, neither a term the AI made up, nor one translated from English that nobody says, nor a homemade simple word for a usual technical term. Comparisons stay when people really make them and they help; the odd ones give way to what happens ("the same payment is booked only once", not "a gatekeeper guards the payments"). Numbers, conditions and "Not verified" stay. In an existing document the rule holds for the sentences that are added or changed; the others are left alone. Fiction and quotes are left out.
+- A lighter model that writes part of the work (`models`) is told the same in one line.
+- It adds about 300 tokens to every session.
+- How it was tried: sessions brought nine made-up drafts with odd words (eight Korean, one English) in line with the rules. With 0.13.0, which says nothing about words, nearly all odd phrases stayed. With the new rule they went, every number stayed, and so did comparisons such as the note on the desk for a cache. Two readers who did not know which was which chose the new text for all seven drafts they saw, with nearly the final wording of the rule. Four of the drafts had lent the rule its examples.
+- Not shown: how much it changes in everyday use. On six ordinary requests both versions wrote equally well, probably because the test sessions had writing instructions of their own. An installed session and Codex were not tried.
+
 ## 0.13.0
 - **A large change no longer ends without a review by oversight.** In one long session the rules were loaded every time, yet 26 commits in a row, a refactor of the whole project among them, went out unreviewed: nothing checked. Now, in Claude Code, a small script runs when the session is about to finish. If the session changed three or more code files (30 or more lines, tests not counted) and no other agent has reviewed them since, it sends the session back once to load `polish`. Work that is committed, on another branch or done by a subagent counts too; a review of earlier work does not. Requests that change 60 or more lines each add up; small ones do not.
 - It stays silent for small edits, tests, documents and data, your own edits, pulled changes, a review or another agent still at work, "no review", and `horizon: polish only when I ask`. It uses no AI and no network, and if it fails, nothing is held back. It needs Python 3.7 or later; without it there is no reminder.

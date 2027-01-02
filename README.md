@@ -14,7 +14,7 @@
 | Without horizon | 66% | 63 s | 18,800 |
 | **With horizon 0.12.0** | **88%** | **71 s** | **23,300** |
 
-All on the same model, one to three runs per test. Later versions changed only the review described under [Use](#use), which these numbers leave out. Tokens are what a task adds to the session. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
+All on the same model, one to three runs per test. Later versions changed only the review described under [Use](#use), which these numbers leave out, and the wording of what the AI writes, which adds about 300 tokens per session. Tokens are what a task adds to the session. Everyday requests such as "tidy up this folder" come out about as well without horizon; it pays off on questions where the obvious answer is wrong. The Codex version has not been scored. Per-test scores, the method and its limits are in [eval/scores.md](eval/scores.md).
 
 ## Install
 
@@ -82,7 +82,7 @@ To change a model, say so: "polish this with Fable" (on some plans Fable costs e
 
 ## What it changes
 
-AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction.
+AI agents stop early: they find the problem, explain it, and leave it there. horizon makes them finish: the fix applied, the numbers checked, with proof. It asks you first before anything that cannot be undone, anything outside the project, and any change of direction. It is also told to write the way people do, in replies and documents: no invented terms, no odd comparisons.
 
 Two of the tests, quoted from runs of the round above (trimmed with "..."):
 
@@ -112,7 +112,7 @@ Open sessions keep the rules they started with. Claude Code can also update it b
 
 ## What's inside
 
-- `core.md`: the rules every session starts with (about 1,850 tokens, skill descriptions included)
+- `core.md`: the rules every session starts with (about 2,150 tokens, skill descriptions included)
 - `hooks/`: loads the rules, and reminds the session of a forgotten review
 - `skills/build`: code work: reproduce, fix the cause, look for a second bug, prove the fix, keep it short
 - `skills/analyze`: number work: reconcile causes, split at boundaries, check a comparison inside its segments
